@@ -2,7 +2,6 @@ using UnityEngine;
 
 namespace ResearchUnified;
 
-// The settings' level table: a row per tier, each level's symbols with its cost box beside them.
 public static class LevelGrid
 {
     public const float RowHeight = 30f;

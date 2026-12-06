@@ -38,7 +38,7 @@ public static class CostDisplay
         return percentText;
     }
 
-    // Inserts a load of the method's argument named name before the call, and points the call at replacement
+    // Loads the original's parameter named argument before the call at index, and points that call at replacement
     public static bool RedirectCall(List<CodeInstruction> list, int index, MethodBase original, string argument, MethodInfo replacement)
     {
         int position = -1;

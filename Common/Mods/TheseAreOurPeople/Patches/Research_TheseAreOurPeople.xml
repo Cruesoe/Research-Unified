@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Diplomacy"]/researchViewX</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Diplomacy"]/researchViewX</xpath>
+      <value>
+        <researchViewX>1</researchViewX>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Diplomacy"]</xpath>
+      <value>
+        <researchViewX>1</researchViewX>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Diplomacy"]/researchViewY</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Diplomacy"]/researchViewY</xpath>
+      <value>
+        <researchViewY>4.9</researchViewY>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Diplomacy"]</xpath>
+      <value>
+        <researchViewY>4.9</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Diplomacy"]/tab</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Diplomacy"]/tab</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Diplomacy"]</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Diplomacy"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Diplomacy"]/baseCost</xpath>
+      <value>
+        <baseCost>400</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Diplomacy"]</xpath>
+      <value>
+        <baseCost>400</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

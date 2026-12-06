@@ -77,7 +77,6 @@ public class ResearchUnifiedMod : Mod
         listing.End();
     }
 
-    // Built when the menu opens
     private static List<FloatMenuOption> StyleOptions()
     {
         List<FloatMenuOption> options = new List<FloatMenuOption>();

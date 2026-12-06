@@ -1,6 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <!-- Loaded only with UI Rethemed - Core, so it may reference Core. -->
   <PropertyGroup>
+    <TargetFrameworks>net10.0</TargetFrameworks>
     <RootNamespace>ResearchUnifiedUIRethemed</RootNamespace>
     <AssemblyName>ResearchUnifiedUIRethemed</AssemblyName>
     <Nullable>disable</Nullable>

@@ -2,16 +2,14 @@ $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
 $failures = New-Object System.Collections.Generic.List[string]
 
-foreach ($version in '1.6', '1.7') {
-    if (-not (Test-Path (Join-Path $root "$version\Assemblies\ResearchUnified.dll"))) { $failures.Add("$version\Assemblies\ResearchUnified.dll is missing") }
-    # Core itself must not ship
-    $addOn = Join-Path $root "$version\Mods\UIRethemedCore\Assemblies"
-    if (-not (Test-Path (Join-Path $addOn 'ResearchUnifiedUIRethemed.dll'))) { $failures.Add("$version UI Rethemed add-on assembly is missing") }
-    if (Test-Path (Join-Path $addOn 'UIRethemedCore.dll')) { $failures.Add("$version ships UIRethemedCore.dll") }
-}
+if (-not (Test-Path (Join-Path $root '1.7\Assemblies\ResearchUnified.dll'))) { $failures.Add('1.7\Assemblies\ResearchUnified.dll is missing') }
+# Core itself must not ship
+$addOn = Join-Path $root '1.7\Mods\UIRethemedCore\Assemblies'
+if (-not (Test-Path (Join-Path $addOn 'ResearchUnifiedUIRethemed.dll'))) { $failures.Add('The UI Rethemed add-on assembly is missing') }
+if (Test-Path (Join-Path $addOn 'UIRethemedCore.dll')) { $failures.Add('The add-on ships UIRethemedCore.dll') }
 [xml]$about = [IO.File]::ReadAllText((Join-Path $root 'About\About.xml'))
 $versions = @($about.ModMetaData.supportedVersions.li)
-foreach ($version in '1.6', '1.7') { if ($versions -notcontains $version) { $failures.Add("About.xml supportedVersions does not list $version") } }
+if ($versions.Count -ne 1 -or $versions[0] -ne '1.7') { $failures.Add("About.xml supportedVersions should list only 1.7, not $($versions -join ', ')") }
 $incompatible = @($about.ModMetaData.incompatibleWith.li)
 foreach ($id in 'cruesoe.research.total', 'cruesoe.research.inflation') { if ($incompatible -notcontains $id) { $failures.Add("About.xml incompatibleWith does not list $id") } }
 if (@($about.ModMetaData.loadAfter.li) -notcontains 'LazyFridayStudio.UIRethemed.Core') { $failures.Add('About.xml loadAfter does not list UI Rethemed - Core') }

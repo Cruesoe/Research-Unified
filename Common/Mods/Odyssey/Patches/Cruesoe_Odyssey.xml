@@ -1,12 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <Operation Class="PatchOperationAdd">
+  <!-- Defined only with Ideology. -->
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="Plant_Fibercorn"]/plant</xpath>
-    <value>
-      <sowResearchPrerequisites>
-        <li>TreeSowing</li>
-      </sowResearchPrerequisites>
-    </value>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Plant_Fibercorn"]/plant</xpath>
+      <value>
+        <sowResearchPrerequisites>
+          <li>TreeSowing</li>
+        </sowResearchPrerequisites>
+      </value>
+    </match>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/ResearchProjectDef[defName="HeavyBridges"]/techLevel</xpath>

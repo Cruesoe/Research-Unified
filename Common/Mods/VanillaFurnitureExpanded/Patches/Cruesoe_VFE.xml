@@ -68,13 +68,17 @@
       </researchPrerequisites>
     </value>
   </Operation>
-  <Operation Class="PatchOperationReplace">
-    <xpath>/Defs/ThingDef[defName="Joy_Piano"]/researchPrerequisites</xpath>
-    <value>
-      <researchPrerequisites>
-        <li>Piano</li>
-      </researchPrerequisites>
-    </value>
+  <!-- Piano is a Royalty project. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Piano"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="Joy_Piano"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites>
+          <li>Piano</li>
+        </researchPrerequisites>
+      </value>
+    </match>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/ThingDef[defName="VFE_LongPlantPot"]/researchPrerequisites</xpath>

@@ -26,13 +26,17 @@
       </value>
     </match>
   </Operation>
-  <Operation Class="PatchOperationAdd" MayRequire="Ludeon.RimWorld.Ideology">
+  <!-- Defined only with Ideology. -->
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/TerrainDef[defName="RB_WoodPlankFloor_Transhumanist"]</xpath>
-    <value>
-      <researchPrerequisites>
-        <li>Cruesoe_Woodworking</li>
-      </researchPrerequisites>
-    </value>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/TerrainDef[defName="RB_WoodPlankFloor_Transhumanist"]</xpath>
+      <value>
+        <researchPrerequisites>
+          <li>Cruesoe_Woodworking</li>
+        </researchPrerequisites>
+      </value>
+    </match>
   </Operation>
   <Operation Class="PatchOperationAdd">
     <xpath>/Defs/TerrainDef[defName="RB_FinePlankWood"]</xpath>

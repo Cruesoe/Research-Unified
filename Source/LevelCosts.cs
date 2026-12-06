@@ -4,7 +4,6 @@ using Verse;
 
 namespace ResearchUnified;
 
-// The level costs, and the settings editor's text per level, saved as each valid set is typed.
 public static class LevelCosts
 {
     // The costs the levels were given at startup. Lifetime: session.

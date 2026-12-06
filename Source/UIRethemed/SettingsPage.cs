@@ -129,7 +129,6 @@ public static class SettingsPage
         }
     }
 
-    // Built when the menu opens
     private static List<ChoiceSection> BuildStyleChoices()
     {
         SettingsText text = ResearchUnifiedMod.Strings;

@@ -1,31 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
-  <v1.6>
-    <li>/</li>
-    <li>Common</li>
-    <li IfModNotActive="OskarPotocki.VFE.Tribals">Common/ResearchSpot</li>
-    <li IfModActive="Ludeon.RimWorld.Anomaly">Common/Mods/Anomaly</li>
-    <li IfModActive="Ludeon.RimWorld.Biotech">Common/Mods/Biotech</li>
-    <li IfModActive="sbz.Bookcase">Common/Mods/Bookcase</li>
-    <li IfModActive="Ludeon.RimWorld.Ideology">Common/Mods/Ideology</li>
-    <li IfModActive="sbz.NeatStorage">Common/Mods/NeatStorage</li>
-    <li IfModActive="Ludeon.RimWorld.Odyssey">Common/Mods/Odyssey</li>
-    <li IfModActiveAll="Ludeon.RimWorld.Odyssey,vanillaexpanded.gravship">Common/Mods/OdysseyAndVanillaGravshipExpandedChapter1</li>
-    <li IfModActive="ReBuild.COTR.DoorsAndCorners">Common/Mods/ReBuild</li>
-    <li IfModActive="ReGrowth.BOTR.Core">Common/Mods/ReGrowth</li>
-    <li IfModActive="forti.rimmarket">Common/Mods/RimMarket</li>
-    <li IfModActive="Ludeon.RimWorld.Royalty">Common/Mods/Royalty</li>
-    <li IfModActive="asunib.TheseAreOurPeople">Common/Mods/TheseAreOurPeople</li>
-    <li IfModActive="cyanobot.toddlers">Common/Mods/Toddlers</li>
-    <li IfModActive="smashphil.dropspot">Common/Mods/TradeShipsDropSpot</li>
-    <li IfModActive="VanillaExpanded.VEE">Common/Mods/VanillaEventsExpanded</li>
-    <li IfModActive="OskarPotocki.VanillaFactionsExpanded.Core">Common/Mods/VanillaExpandedFramework</li>
-    <li IfModActive="VanillaExpanded.VFECore">Common/Mods/VanillaFurnitureExpanded</li>
-    <li IfModActive="VanillaExpanded.VFEArchitect">Common/Mods/VanillaFurnitureExpandedArchitect</li>
-    <li IfModActive="VanillaExpanded.VHE">Common/Mods/VanillaHairExpanded</li>
-    <li>1.6</li>
-    <li IfModActive="LazyFridayStudio.UIRethemed.Core">1.6/Mods/UIRethemedCore</li>
-  </v1.6>
   <v1.7>
     <li>/</li>
     <li>Common</li>
@@ -42,10 +16,10 @@
     <li IfModActive="forti.rimmarket">Common/Mods/RimMarket</li>
     <li IfModActive="Ludeon.RimWorld.Royalty">Common/Mods/Royalty</li>
     <li IfModActive="asunib.TheseAreOurPeople">Common/Mods/TheseAreOurPeople</li>
+    <li IfModActiveAll="asunib.TheseAreOurPeople,smashphil.dropspot">Common/Mods/TheseAreOurPeopleAndTradeShipsDropSpot</li>
+    <li IfModActiveAll="asunib.TheseAreOurPeople,OskarPotocki.VanillaFactionsExpanded.Core">Common/Mods/TheseAreOurPeopleAndVanillaExpandedFramework</li>
     <li IfModActive="cyanobot.toddlers">Common/Mods/Toddlers</li>
-    <li IfModActive="smashphil.dropspot">Common/Mods/TradeShipsDropSpot</li>
     <li IfModActive="VanillaExpanded.VEE">Common/Mods/VanillaEventsExpanded</li>
-    <li IfModActive="OskarPotocki.VanillaFactionsExpanded.Core">Common/Mods/VanillaExpandedFramework</li>
     <li IfModActive="VanillaExpanded.VFECore">Common/Mods/VanillaFurnitureExpanded</li>
     <li IfModActive="VanillaExpanded.VFEArchitect">Common/Mods/VanillaFurnitureExpandedArchitect</li>
     <li IfModActive="VanillaExpanded.VHE">Common/Mods/VanillaHairExpanded</li>
