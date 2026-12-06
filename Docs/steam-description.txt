@@ -1,0 +1,36 @@
+[b]One research tree for all your mods: items from different mods are researched together in shared projects, and each project shows a level instead of a cost.[/b]
+
+Modded research trees grow a project for every mod, and many of them unlock one or two things. Research: Unified folds them into one tree that steps up gradually from the first campfire to the stars, and looks much the same whichever of its mods you run. With [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3832843406]UI Rethemed - Core[/url], the settings page takes on its look; it works without it.
+
+[h2]Features[/h2]
+[list]
+[*]Items from different mods are moved into shared projects, and a mod's own projects are replaced where its items fit elsewhere.
+[*]New early projects make the start of the tree a gradual climb: cooking, woodworking, animal husbandry, sculpting, defenses, basic weapons, basic clothing, crop cultivation, herbalism, gardening, basic furniture, storage, fine storage and fine furnishings.
+[*]A free research spot lets you start researching before the simple research bench, at a quarter of the speed. It's left out when Vanilla Factions Expanded - Tribals adds its own.
+[*]Overlapping content is removed: Vanilla Furniture Expanded's firepits leave the build menu, the barber's table from Vanilla Hair Expanded goes, and Vanilla Furniture Expanded - Architect's log wall and fine wooden floor are removed.
+[*]Research tabs left with no projects are hidden.
+[*]Every change loads only with the mods it touches, so it works with any mix of the mods it covers.
+[*]Research projects show a level instead of a cost: up to four stars in one of three tiers, twelve levels in all, so you can see at a glance how big a step a project is. The research bench and the active project bar show progress as a percentage.
+[*]When the game starts, every project's cost, whichever mod adds it, is rounded to the nearest level's cost.
+[*]A project costs the same whatever era you start in. Every cost includes 50% more for each tech level above Neolithic, as a tribal colony would pay it, so electricity costs a tribe, an industrial colony and a spacer colony the same, and each later era's research costs more than the last.
+[/list]
+
+[h2]Settings[/h2]
+[list]
+[*][b]Level symbols[/b]: bronze, silver and gold stars (the default); gray, blue and gold stars; outlined, filled and edged stars; or dots, stars and diamonds.
+[*][b]Level costs[/b]: type your own cost for each of the twelve levels. They apply when you restart the game.
+[/list]
+
+[h2]Compatibility[/h2]
+[list]
+[*]Covers the [url=https://store.steampowered.com/app/1149640]Royalty[/url], [url=https://store.steampowered.com/app/1392840]Ideology[/url], [url=https://store.steampowered.com/app/1826140]Biotech[/url], [url=https://store.steampowered.com/app/2380740]Anomaly[/url] and [url=https://store.steampowered.com/app/3022790]Odyssey[/url] DLCs.
+[*]Covers [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3789304104]Bookcase[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3416243474]Neat Storage[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3262718980]ReBuild: Doors and Corners[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2260097569]ReGrowth 2[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3817820660]RimMarket[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3840043127]These Are Our People[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2903359152]Toddlers[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1969732297]Trade Ships Drop Spot[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1938420742]Vanilla Events Expanded[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013]Vanilla Expanded Framework[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1718190143]Vanilla Furniture Expanded[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2608762624]Vanilla Furniture Expanded - Architect[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3609835606]Vanilla Gravship Expanded - Chapter 1[/url] and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1888705256]Vanilla Hair Expanded[/url].
+[*]Projects from other mods keep their place and get a level like any other.
+[*]Works with [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3710900933]Research: Organized[/url], which lays the tree out by tech level, and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3778002533]Semi Random Research Pfork Continued[/url]; both show the level symbols.
+[*]Not compatible with [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3786994038]Research: Total[/url] or [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3705261001]Research: Inflation[/url], which change research costs themselves.
+[*]Not compatible with ferny's [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3521297585]Progression[/url] mods or the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3809921502]ProgressionLESS[/url] forks, which reshape the same tree.
+[*]Safe to add to an existing save: research you've already finished stays finished.
+[/list]
+
+[h2]Discord[/h2]
+Questions, bug reports and suggestions are welcome on [url=https://discord.gg/3Sfwq5C7np]Discord[/url].
