@@ -635,13 +635,58 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/baseCost</xpath>
       <value>
-        <baseCost>500</baseCost>
+        <baseCost>1000</baseCost>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
       <value>
-        <baseCost>500</baseCost>
+        <baseCost>1000</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="HighMechtech"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="HighMechtech"]/baseCost</xpath>
+      <value>
+        <baseCost>2500</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="HighMechtech"]</xpath>
+      <value>
+        <baseCost>2500</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="StandardMechtech"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="StandardMechtech"]/baseCost</xpath>
+      <value>
+        <baseCost>1500</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="StandardMechtech"]</xpath>
+      <value>
+        <baseCost>1500</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="ToxifierGenerator"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="ToxifierGenerator"]/baseCost</xpath>
+      <value>
+        <baseCost>600</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="ToxifierGenerator"]</xpath>
+      <value>
+        <baseCost>600</baseCost>
       </value>
     </nomatch>
   </Operation>

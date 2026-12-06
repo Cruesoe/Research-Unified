@@ -46,6 +46,21 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="MF_ModernFurniture"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="MF_ModernFurniture"]/baseCost</xpath>
+      <value>
+        <baseCost>1000</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="MF_ModernFurniture"]</xpath>
+      <value>
+        <baseCost>1000</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="Seat_Cushion"]/researchPrerequisites</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ThingDef[defName="Seat_Cushion"]/researchPrerequisites</xpath>
