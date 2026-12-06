@@ -21,8 +21,6 @@ internal static class Patches
     private static readonly MethodInfo DrawLightHighlight = AccessTools.Method(typeof(Widgets), nameof(Widgets.DrawLightHighlight), new[] { typeof(Rect) });
     private static readonly MethodInfo DrawStrongHighlight = AccessTools.Method(typeof(Widgets), nameof(Widgets.DrawStrongHighlight), new[] { typeof(Rect), typeof(Color?) });
     private static readonly MethodInfo DrawHighlight = AccessTools.Method(typeof(Widgets), nameof(Widgets.DrawHighlight), new[] { typeof(Rect) });
-    private static readonly MethodInfo FillableBar = AccessTools.Method(typeof(Widgets), nameof(Widgets.FillableBar),
-        new[] { typeof(Rect), typeof(float), typeof(Texture2D), typeof(Texture2D), typeof(bool) });
     private static readonly MethodInfo ButtonText = AccessTools.Method(typeof(Widgets), nameof(Widgets.ButtonText),
         new[] { typeof(Rect), typeof(string), typeof(bool), typeof(bool), typeof(bool), typeof(TextAnchor?) });
     private static readonly MethodInfo GetLabel = AccessTools.Method(Window, "GetLabel", new[] { typeof(ResearchProjectDef) });
@@ -40,7 +38,7 @@ internal static class Patches
         Patch(harmony, Window, "DrawRightRect", transpiler: nameof(DrawRightRectTranspiler));
         Patch(harmony, Window, "DrawProjectInfo", transpiler: nameof(DrawProjectInfoTranspiler));
         Patch(harmony, Window, "DrawStartButton", transpiler: nameof(DrawStartButtonTranspiler));
-        Patch(harmony, Window, "DrawProjectProgress", transpiler: nameof(DrawProjectProgressTranspiler));
+        Patch(harmony, Window, "DrawProjectProgress", prefix: nameof(ActiveProject.DrawProjectProgressPrefix), owner: typeof(ActiveProject));
     }
 
     private static void Patch(Harmony harmony, Type type, string method, string prefix = null, string postfix = null,
@@ -69,9 +67,6 @@ internal static class Patches
         Redirect(instructions, "DrawStartButton",
             (ButtonText, Stand(typeof(ThemedWidgets), nameof(ThemedWidgets.StartButton))),
             (DrawHighlight, Stand(typeof(ThemedWidgets), nameof(ThemedWidgets.LockedHighlight))));
-
-    private static IEnumerable<CodeInstruction> DrawProjectProgressTranspiler(IEnumerable<CodeInstruction> instructions) =>
-        Redirect(instructions, "DrawProjectProgress", (FillableBar, Stand(typeof(ThemedWidgets), nameof(ThemedWidgets.ProgressBar))));
 
     private static IEnumerable<CodeInstruction> ListProjectsTranspiler(IEnumerable<CodeInstruction> instructions) =>
         Redirect(instructions, "ListProjects",

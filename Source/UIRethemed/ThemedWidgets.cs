@@ -160,32 +160,4 @@ internal static class ThemedWidgets
             Look.Fail(ex);
         }
     }
-
-    public static Rect ProgressBar(Rect rect, float fillPercent, Texture2D fillTex, Texture2D bgTex, bool doBorder)
-    {
-        if (!Look.On) return Widgets.FillableBar(rect, fillPercent, fillTex, bgTex, doBorder);
-        if (Event.current.type != EventType.Repaint) return rect;
-        try
-        {
-            Rounded.BeginBatch();
-            try
-            {
-                Rounded.Fill(rect, Theme.BGDark);
-                float width = Mathf.Round(rect.width * Mathf.Clamp01(fillPercent));
-                if (width >= 1f)
-                    Rounded.Fill(new Rect(rect.x, rect.y, width, rect.height), Theme.HighlightBlue,
-                        width >= rect.width - Rounded.Radius ? Corners.All : Corners.TopLeft | Corners.BottomLeft);
-                Rounded.Border(rect, Color.Lerp(Theme.BGDark, Theme.HighlightGray, 0.35f));
-            }
-            finally
-            {
-                Rounded.EndBatch();
-            }
-        }
-        catch (Exception ex)
-        {
-            Look.Fail(ex);
-        }
-        return rect;
-    }
 }
