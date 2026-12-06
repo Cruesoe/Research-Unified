@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <ResearchUnified_SowNeedsResearch>needs {0} researched</ResearchUnified_SowNeedsResearch>
   <ResearchUnified_SectionLevels>Research levels</ResearchUnified_SectionLevels>
   <ResearchUnified_Style>Level symbols</ResearchUnified_Style>
   <ResearchUnified_StyleTip>How a project's level is shown in place of its cost. Each style has three tiers of up to four symbols, one tier for each band of four levels.</ResearchUnified_StyleTip>

@@ -64,6 +64,8 @@ public static class ProjectRedirects
         }
         foreach (ResearchProjectDef from in map.Keys)
             remove.Invoke(null, new object[] { from });
+        // The game spread cards apart before the replaced projects were removed, so cards that shared a square with one sit off the grid
+        ResearchProjectDef.GenerateNonOverlappingCoordinates();
     }
 
     private static void Visit(object obj, Dictionary<ResearchProjectDef, ResearchProjectDef> map, HashSet<object> seen, int depth)
