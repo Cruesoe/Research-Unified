@@ -1,3 +1,5 @@
+[b]Work in progress:[/b] Research: Unified is in early development and far from finished. Expect the tree to change between updates as more mods and projects are brought in. Bug reports and suggestions are welcome on [url=https://discord.gg/3Sfwq5C7np]Discord[/url].
+
 [b]One research tree for all your mods: items from different mods are researched together in shared projects, and each project shows a level instead of a cost.[/b]
 
 Modded research trees grow a project for every mod, and many of them unlock one or two things. Research: Unified folds them into one tree that steps up gradually from the first campfire to the stars, and looks much the same whichever of its mods you run. With [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3832843406]UI Rethemed - Core[/url], the settings page takes on its look; it works without it.
