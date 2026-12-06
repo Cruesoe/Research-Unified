@@ -4664,36 +4664,6 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="MeleeWeapon_Club"]/recipeMaker</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="MeleeWeapon_Club"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="MeleeWeapon_Club"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite>Cruesoe_BasicWeapons</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="MeleeWeapon_Club"]/recipeMaker</xpath>
-            <value>
-              <researchPrerequisite>Cruesoe_BasicWeapons</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="MeleeWeapon_Club"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite>Cruesoe_BasicWeapons</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="MeleeWeapon_Knife"]/recipeMaker</xpath>
     <match Class="PatchOperationSequence">
       <operations>

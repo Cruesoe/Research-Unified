@@ -69,7 +69,7 @@
   <ResearchProjectDef>
     <defName>Cruesoe_BasicWeapons</defName>
     <label>basic weapons</label>
-    <description>Make clubs, knives and short bows.</description>
+    <description>Make knives and short bows.</description>
     <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
     <tags>
