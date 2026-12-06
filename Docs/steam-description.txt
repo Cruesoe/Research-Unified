@@ -8,7 +8,7 @@ Modded research trees grow a project for every mod, and many of them unlock one 
 [list]
 [*]Items from different mods are moved into shared projects, and a mod's own projects are replaced where its items fit elsewhere.
 [*]New early projects make the start of the tree a gradual climb: cooking, woodworking, animal husbandry, sculpting, defenses, basic weapons, basic clothing, crop cultivation, herbalism, gardening, basic furniture, storage, fine storage and fine furnishings.
-[*]A free research spot lets you start researching before the simple research bench, at a quarter of the speed. It's left out when Vanilla Factions Expanded - Tribals adds its own.
+[*]A free research spot lets you start researching before the simple research bench, at half the speed. It's left out when Vanilla Factions Expanded - Tribals adds its own.
 [*]Overlapping content is removed: Vanilla Furniture Expanded's firepits leave the build menu, the barber's table from Vanilla Hair Expanded goes, and Vanilla Furniture Expanded - Architect's log wall and fine wooden floor are removed.
 [*]Research tabs left with no projects are hidden.
 [*]Every change loads only with the mods it touches, so it works with any mix of the mods it covers.
