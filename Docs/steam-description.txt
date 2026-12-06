@@ -12,9 +12,10 @@ Modded research trees grow a project for every mod, and many of them unlock one 
 [*]Overlapping content is removed: Vanilla Furniture Expanded's firepits leave the build menu, the barber's table from Vanilla Hair Expanded goes, and Vanilla Furniture Expanded - Architect's log wall and fine wooden floor are removed.
 [*]Research tabs left with no projects are hidden.
 [*]Every change loads only with the mods it touches, so it works with any mix of the mods it covers.
-[*]Research projects show a level instead of a cost: up to four stars in one of three tiers, twelve levels in all, so you can see at a glance how big a step a project is. The research bench and the active project bar show progress as a percentage.
+[*]Research projects show a level instead of a cost: up to four stars in one of three tiers, twelve levels in all, so you can see at a glance how big a step a project is. The research bench shows progress as a percentage.
 [*]Double-click a project to start researching it.
-[*]With UI Rethemed - Core, the research window is drawn in its look: a themed title bar, tabs, panels and start button, a progress bar with the active project's name and percentage inside it, and project cards tinted by state (blue when you can start them, green when finished, dark when locked, filling as research progresses), all following the palette chosen in Core's settings.
+[*]The active project's bar holds its name on the left and its progress as a percentage on the right; hover over it to see the research points.
+[*]With UI Rethemed - Core, the research window is drawn in its look: a themed title bar, tabs, panels, start button and progress bar, and project cards tinted by state (blue when you can start them, green when finished, dark when locked, filling as research progresses), all following the palette chosen in Core's settings.
 [*]When the game starts, every project's cost, whichever mod adds it, is rounded to the nearest level's cost.
 [*]A project costs the same whatever era you start in. Every cost includes 50% more for each tech level above Neolithic, as a tribal colony would pay it, so electricity costs a tribe, an industrial colony and a spacer colony the same, and each later era's research costs more than the last.
 [/list]

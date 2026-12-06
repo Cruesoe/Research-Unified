@@ -38,7 +38,7 @@ internal static class Patches
         Patch(harmony, Window, "DrawRightRect", transpiler: nameof(DrawRightRectTranspiler));
         Patch(harmony, Window, "DrawProjectInfo", transpiler: nameof(DrawProjectInfoTranspiler));
         Patch(harmony, Window, "DrawStartButton", transpiler: nameof(DrawStartButtonTranspiler));
-        Patch(harmony, Window, "DrawProjectProgress", prefix: nameof(ActiveProject.DrawProjectProgressPrefix), owner: typeof(ActiveProject));
+        ResearchUnified.Patch_MainTabWindow_Research_DrawProjectProgress.ThemedBar = ActiveProject.Bar;
     }
 
     private static void Patch(Harmony harmony, Type type, string method, string prefix = null, string postfix = null,
