@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <ResearchUnified_WindowPart>Research window</ResearchUnified_WindowPart>
   <ResearchUnified_SowNeedsResearch>needs {0} researched</ResearchUnified_SowNeedsResearch>
   <ResearchUnified_SectionLevels>Research levels</ResearchUnified_SectionLevels>
   <ResearchUnified_Style>Level symbols</ResearchUnified_Style>
