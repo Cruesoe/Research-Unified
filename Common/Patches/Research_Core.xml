@@ -995,13 +995,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_FineStorage"]/researchViewX</xpath>
       <value>
-        <researchViewX>2</researchViewX>
+        <researchViewX>3</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_FineStorage"]</xpath>
       <value>
-        <researchViewX>2</researchViewX>
+        <researchViewX>3</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -1310,13 +1310,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="DrugProduction"]/researchViewX</xpath>
       <value>
-        <researchViewX>3</researchViewX>
+        <researchViewX>5</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="DrugProduction"]</xpath>
       <value>
-        <researchViewX>3</researchViewX>
+        <researchViewX>5</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -1715,13 +1715,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="GoJuiceProduction"]/researchViewX</xpath>
       <value>
-        <researchViewX>4</researchViewX>
+        <researchViewX>6</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="GoJuiceProduction"]</xpath>
       <value>
-        <researchViewX>4</researchViewX>
+        <researchViewX>6</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -2705,13 +2705,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="PenoxycylineProduction"]/researchViewX</xpath>
       <value>
-        <researchViewX>4</researchViewX>
+        <researchViewX>6</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="PenoxycylineProduction"]</xpath>
       <value>
-        <researchViewX>4</researchViewX>
+        <researchViewX>6</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -2930,13 +2930,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="PsychiteRefining"]/researchViewX</xpath>
       <value>
-        <researchViewX>4</researchViewX>
+        <researchViewX>6</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="PsychiteRefining"]</xpath>
       <value>
-        <researchViewX>4</researchViewX>
+        <researchViewX>6</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -3920,13 +3920,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="WakeUpProduction"]/researchViewX</xpath>
       <value>
-        <researchViewX>4</researchViewX>
+        <researchViewX>6</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="WakeUpProduction"]</xpath>
       <value>
-        <researchViewX>4</researchViewX>
+        <researchViewX>6</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -4006,17 +4006,47 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="AirConditioning"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="AirConditioning"]/baseCost</xpath>
+      <value>
+        <baseCost>600</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="AirConditioning"]</xpath>
+      <value>
+        <baseCost>600</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="Batteries"]/baseCost</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Batteries"]/baseCost</xpath>
       <value>
-        <baseCost>500</baseCost>
+        <baseCost>600</baseCost>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Batteries"]</xpath>
       <value>
-        <baseCost>500</baseCost>
+        <baseCost>600</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="BlowbackOperation"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="BlowbackOperation"]/baseCost</xpath>
+      <value>
+        <baseCost>600</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="BlowbackOperation"]</xpath>
+      <value>
+        <baseCost>600</baseCost>
       </value>
     </nomatch>
   </Operation>
@@ -4055,13 +4085,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="ColoredLights"]/baseCost</xpath>
       <value>
-        <baseCost>500</baseCost>
+        <baseCost>600</baseCost>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="ColoredLights"]</xpath>
       <value>
-        <baseCost>500</baseCost>
+        <baseCost>600</baseCost>
       </value>
     </nomatch>
   </Operation>
@@ -4171,6 +4201,51 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="GunTurrets"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="GunTurrets"]/baseCost</xpath>
+      <value>
+        <baseCost>600</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="GunTurrets"]</xpath>
+      <value>
+        <baseCost>600</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Gunsmithing"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Gunsmithing"]/baseCost</xpath>
+      <value>
+        <baseCost>600</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Gunsmithing"]</xpath>
+      <value>
+        <baseCost>600</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="IEDs"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="IEDs"]/baseCost</xpath>
+      <value>
+        <baseCost>600</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="IEDs"]</xpath>
+      <value>
+        <baseCost>600</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="MedicineProduction"]/baseCost</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="MedicineProduction"]/baseCost</xpath>
@@ -4220,13 +4295,28 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="NutrientPaste"]/baseCost</xpath>
       <value>
-        <baseCost>500</baseCost>
+        <baseCost>600</baseCost>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="NutrientPaste"]</xpath>
       <value>
-        <baseCost>500</baseCost>
+        <baseCost>600</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="PackagedSurvivalMeal"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="PackagedSurvivalMeal"]/baseCost</xpath>
+      <value>
+        <baseCost>600</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="PackagedSurvivalMeal"]</xpath>
+      <value>
+        <baseCost>600</baseCost>
       </value>
     </nomatch>
   </Operation>
@@ -4340,13 +4430,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SmokepopBelt"]/baseCost</xpath>
       <value>
-        <baseCost>500</baseCost>
+        <baseCost>600</baseCost>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SmokepopBelt"]</xpath>
       <value>
-        <baseCost>500</baseCost>
+        <baseCost>600</baseCost>
       </value>
     </nomatch>
   </Operation>
@@ -4370,11 +4460,26 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="TubeTelevision"]/baseCost</xpath>
       <value>
-        <baseCost>500</baseCost>
+        <baseCost>600</baseCost>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="TubeTelevision"]</xpath>
+      <value>
+        <baseCost>600</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="WakeUpProduction"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="WakeUpProduction"]/baseCost</xpath>
+      <value>
+        <baseCost>500</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="WakeUpProduction"]</xpath>
       <value>
         <baseCost>500</baseCost>
       </value>
@@ -4555,36 +4660,6 @@
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_Woodworking</li>
         </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="MeleeWeapon_Club"]/recipeMaker</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="MeleeWeapon_Club"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="MeleeWeapon_Club"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite>Cruesoe_BasicWeapons</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="MeleeWeapon_Club"]/recipeMaker</xpath>
-            <value>
-              <researchPrerequisite>Cruesoe_BasicWeapons</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="MeleeWeapon_Club"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite>Cruesoe_BasicWeapons</researchPrerequisite>
-        </recipeMaker>
       </value>
     </nomatch>
   </Operation>

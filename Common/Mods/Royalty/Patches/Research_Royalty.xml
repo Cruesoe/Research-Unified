@@ -871,17 +871,32 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Gunlink"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Gunlink"]/baseCost</xpath>
+      <value>
+        <baseCost>2500</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Gunlink"]</xpath>
+      <value>
+        <baseCost>2500</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="Piano"]/baseCost</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Piano"]/baseCost</xpath>
       <value>
-        <baseCost>2700</baseCost>
+        <baseCost>700</baseCost>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Piano"]</xpath>
       <value>
-        <baseCost>2700</baseCost>
+        <baseCost>700</baseCost>
       </value>
     </nomatch>
   </Operation>

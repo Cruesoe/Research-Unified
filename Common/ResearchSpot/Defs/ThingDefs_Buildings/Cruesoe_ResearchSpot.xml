@@ -13,7 +13,7 @@
     <altitudeLayer>FloorEmplacement</altitudeLayer>
     <statBases>
       <WorkToBuild>0</WorkToBuild>
-      <ResearchSpeedFactor>0.25</ResearchSpeedFactor>
+      <ResearchSpeedFactor>0.5</ResearchSpeedFactor>
     </statBases>
     <scatterableOnMapGen>false</scatterableOnMapGen>
     <useHitPoints>false</useHitPoints>
