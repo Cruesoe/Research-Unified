@@ -158,7 +158,7 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>Cruesoe_Lights</defName>
-    <label>lights</label>
+    <label>basic lights</label>
     <description>Build standing lamps, wall lamps, sun lamps and lightballs to light rooms with electricity.</description>
     <baseCost>500</baseCost>
     <techLevel>Industrial</techLevel>
