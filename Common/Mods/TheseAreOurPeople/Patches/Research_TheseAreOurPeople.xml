@@ -60,4 +60,23 @@
       </value>
     </nomatch>
   </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="TAOP_ChanceryDesk"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="TAOP_ChanceryDesk"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_Diplomacy</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="TAOP_ChanceryDesk"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_Diplomacy</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
 </Patch>

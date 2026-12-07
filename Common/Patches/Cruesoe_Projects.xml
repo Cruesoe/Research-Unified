@@ -17,14 +17,6 @@
     </value>
   </Operation>
   <Operation Class="PatchOperationAdd">
-    <xpath>/Defs/TerrainDef[defName="WoodPlankFloor"]</xpath>
-    <value>
-      <researchPrerequisites>
-        <li>Cruesoe_Woodworking</li>
-      </researchPrerequisites>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationAdd">
     <xpath>/Defs/ThingDef[defName="Fence" or defName="FenceGate" or defName="PenMarker" or defName="AnimalFlap" or defName="EggBox" or defName="AnimalSleepingBox" or defName="AnimalBed"]</xpath>
     <value>
       <researchPrerequisites>
@@ -106,6 +98,18 @@
       <researchPrerequisites>
         <li>Stonecutting</li>
       </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]/label</xpath>
+    <value>
+      <label>climate control</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]/description</xpath>
+    <value>
+      <description>Build passive coolers, vents and fireplaces to cool, warm and air rooms without electricity.</description>
     </value>
   </Operation>
 </Patch>

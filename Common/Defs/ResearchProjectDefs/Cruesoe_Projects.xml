@@ -13,26 +13,11 @@
     <researchViewY>7.00</researchViewY>
   </ResearchProjectDef>
   <ResearchProjectDef>
-    <defName>Cruesoe_Woodworking</defName>
-    <label>woodworking</label>
-    <description>Build wooden walls, doors and floors.</description>
-    <baseCost>300</baseCost>
-    <techLevel>Neolithic</techLevel>
-    <tags>
-      <li>ClassicStart</li>
-    </tags>
-    <researchViewX>1.00</researchViewX>
-    <researchViewY>7.00</researchViewY>
-  </ResearchProjectDef>
-  <ResearchProjectDef>
     <defName>Cruesoe_AnimalHusbandry</defName>
     <label>animal husbandry</label>
-    <description>Build fences, gates, pen markers, animal flaps, egg boxes and animal beds to keep animals.</description>
+    <description>Build animal beds, sleeping boxes, animal flaps and egg boxes, and make kibble.</description>
     <baseCost>400</baseCost>
     <techLevel>Neolithic</techLevel>
-    <prerequisites>
-      <li>Cruesoe_Woodworking</li>
-    </prerequisites>
     <tags>
       <li>ClassicStart</li>
     </tags>
@@ -45,9 +30,6 @@
     <description>Build an art bench to make sculptures.</description>
     <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
-    <prerequisites>
-      <li>Cruesoe_Woodworking</li>
-    </prerequisites>
     <tags>
       <li>ClassicStart</li>
     </tags>
@@ -57,7 +39,7 @@
   <ResearchProjectDef>
     <defName>Cruesoe_Defenses</defName>
     <label>defenses</label>
-    <description>Build barricades, sandbags and spike traps.</description>
+    <description>Build barricades and sandbags.</description>
     <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
     <tags>
@@ -67,21 +49,9 @@
     <researchViewY>7.70</researchViewY>
   </ResearchProjectDef>
   <ResearchProjectDef>
-    <defName>Cruesoe_BasicWeapons</defName>
-    <label>basic weapons</label>
-    <description>Make knives and short bows.</description>
-    <baseCost>300</baseCost>
-    <techLevel>Neolithic</techLevel>
-    <tags>
-      <li>ClassicStart</li>
-    </tags>
-    <researchViewX>0.00</researchViewX>
-    <researchViewY>9.10</researchViewY>
-  </ResearchProjectDef>
-  <ResearchProjectDef>
     <defName>Cruesoe_BasicClothing</defName>
     <label>basic clothing</label>
-    <description>Make tribalwear, tribal headdresses, veils and war masks.</description>
+    <description>Make tribal headdresses, veils and war masks.</description>
     <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
     <tags>
@@ -93,7 +63,7 @@
   <ResearchProjectDef>
     <defName>Cruesoe_CropCultivation</defName>
     <label>crop cultivation</label>
-    <description>Sow corn, cotton and haygrass.</description>
+    <description>Sow corn, cotton, haygrass and toxipotatoes.</description>
     <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
     <tags>
@@ -135,12 +105,9 @@
   <ResearchProjectDef>
     <defName>Cruesoe_BasicFurniture</defName>
     <label>basic furniture</label>
-    <description>Build stools, tables and other simple furniture.</description>
+    <description>Build simple beds, cribs and benches.</description>
     <baseCost>400</baseCost>
     <techLevel>Neolithic</techLevel>
-    <prerequisites>
-      <li>Cruesoe_Woodworking</li>
-    </prerequisites>
     <tags>
       <li>ClassicStart</li>
     </tags>
@@ -153,9 +120,6 @@
     <description>Build shelves, crates, pallets and weapon racks to keep goods off the ground.</description>
     <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
-    <prerequisites>
-      <li>Cruesoe_Woodworking</li>
-    </prerequisites>
     <tags>
       <li>ClassicStart</li>
     </tags>
@@ -180,7 +144,7 @@
   <ResearchProjectDef>
     <defName>Cruesoe_FineFurnishings</defName>
     <label>fine furnishings</label>
-    <description>Build ornate doors, royal beds, thrones, drapes, braziers, steles, sarcophagi and display cases.</description>
+    <description>Build ornate doors, royal beds, thrones, braziers, sarcophagi and display cases.</description>
     <baseCost>400</baseCost>
     <techLevel>Medieval</techLevel>
     <prerequisites>
@@ -191,5 +155,131 @@
     </tags>
     <researchViewX>3.00</researchViewX>
     <researchViewY>3.50</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_Lights</defName>
+    <label>basic lights</label>
+    <description>Build standing lamps, wall lamps, sun lamps and lightballs to light rooms with electricity.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Electricity</li>
+    </prerequisites>
+    <researchViewX>8.00</researchViewX>
+    <researchViewY>3.50</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_ComplexWorkshops</defName>
+    <label>complex workshops</label>
+    <description>Build tool cabinets, anvils, looms and other tools that link to work benches and speed up work.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites>
+      <li>Smithing</li>
+    </prerequisites>
+    <researchViewX>5.00</researchViewX>
+    <researchViewY>6.30</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_MedievalArchitecture</defName>
+    <label>medieval architecture</label>
+    <description>Lay fine stone tiles and raise steles, castle walls, castle doors and gates.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites>
+      <li>Stonecutting</li>
+    </prerequisites>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>4.20</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_Heraldry</defName>
+    <label>heraldry</label>
+    <description>Hang drapes and make heraldic banners, rugs, standards and tabards.</description>
+    <baseCost>700</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites>
+      <li>Cruesoe_MedievalArchitecture</li>
+    </prerequisites>
+    <researchViewX>4.00</researchViewX>
+    <researchViewY>3.50</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_ShortBlades</defName>
+    <label>short blades</label>
+    <description>Smith short blades and axes, such as the gladius, the ikwa and the breach axe, and throwing weapons such as the pila.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites>
+      <li>Smithing</li>
+    </prerequisites>
+    <researchViewX>5.00</researchViewX>
+    <researchViewY>4.90</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_BluntWeapons</defName>
+    <label>blunt weapons</label>
+    <description>Smith blunt weapons such as the mace.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites>
+      <li>Smithing</li>
+    </prerequisites>
+    <researchViewX>5.00</researchViewX>
+    <researchViewY>4.20</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_Grenades</defName>
+    <label>grenades</label>
+    <description>Make frag grenades and molotov cocktails at the machining table.</description>
+    <baseCost>600</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Machining</li>
+    </prerequisites>
+    <researchViewX>11.00</researchViewX>
+    <researchViewY>5.60</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_Launchers</defName>
+    <label>launchers</label>
+    <description>Make smoke and incendiary launchers that fire shells over a distance.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Gunsmithing</li>
+      <li>Cruesoe_Grenades</li>
+    </prerequisites>
+    <researchViewX>12.00</researchViewX>
+    <researchViewY>7.00</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_AdvancedGrenades</defName>
+    <label>advanced grenades</label>
+    <description>Make EMP grenades and the EMP launcher, which disable mechanoids, turrets and shields.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Cruesoe_Grenades</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>15.00</researchViewX>
+    <researchViewY>8.40</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_AdvancedChargeWeapons</defName>
+    <label>advanced charge weapons</label>
+    <description>Make heavier and longer-ranged pulse-charged weapons, such as the charge lance.</description>
+    <baseCost>6000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <prerequisites>
+      <li>ChargedShot</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <researchViewX>20.00</researchViewX>
+    <researchViewY>9.10</researchViewY>
   </ResearchProjectDef>
 </Defs>

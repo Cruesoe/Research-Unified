@@ -6,9 +6,6 @@
     <description>Set up a war room with a planning table and campaign maps to write the colony's charter, and build a runner's post and bulletin board to gather news of other factions.</description>
     <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
-    <prerequisites>
-      <li>Cruesoe_Woodworking</li>
-    </prerequisites>
     <tags>
       <li>ClassicStart</li>
     </tags>

@@ -1,44 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationAdd">
-    <xpath>/Defs/ThingDef[defName="RB_DoubleDoor" or defName="Wall"]</xpath>
-    <value>
-      <researchPrerequisites>
-        <li>Cruesoe_Woodworking</li>
-      </researchPrerequisites>
-    </value>
-  </Operation>
-  <!-- Defs that inherit from Wall keep only their own research prerequisites. -->
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[@ParentName="Wall"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationAttributeSet">
-      <xpath>/Defs/ThingDef[@ParentName="Wall"]/researchPrerequisites</xpath>
-      <attribute>Inherit</attribute>
-      <value>False</value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[@ParentName="Wall" and not(researchPrerequisites)]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[@ParentName="Wall" and not(researchPrerequisites)]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False" />
-      </value>
-    </match>
-  </Operation>
-  <!-- Defined only with Ideology. -->
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/TerrainDef[defName="RB_WoodPlankFloor_Transhumanist"]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>/Defs/TerrainDef[defName="RB_WoodPlankFloor_Transhumanist"]</xpath>
-      <value>
-        <researchPrerequisites>
-          <li>Cruesoe_Woodworking</li>
-        </researchPrerequisites>
-      </value>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationAdd">
     <xpath>/Defs/TerrainDef[defName="RB_FinePlankWood"]</xpath>
     <value>
       <researchPrerequisites>

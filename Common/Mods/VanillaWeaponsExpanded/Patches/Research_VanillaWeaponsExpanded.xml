@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_Bow_Compound"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_Bow_Compound"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_Bow_Compound"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Gunsmithing</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_Bow_Compound"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Gunsmithing</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_Bow_Compound"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Gunsmithing</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_FlashGrenade"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_FlashGrenade"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_FlashGrenade"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_AdvancedGrenades</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_FlashGrenade"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_AdvancedGrenades</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_FlashGrenade"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_AdvancedGrenades</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_Gun_AntiMaterialRifle"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_Gun_AntiMaterialRifle"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_Gun_AntiMaterialRifle"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>MultibarrelWeapons</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_Gun_AntiMaterialRifle"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>MultibarrelWeapons</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_Gun_AntiMaterialRifle"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>MultibarrelWeapons</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_Gun_ChargeLMG"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_Gun_ChargeLMG"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_Gun_ChargeLMG"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_AdvancedChargeWeapons</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_Gun_ChargeLMG"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_AdvancedChargeWeapons</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_Gun_ChargeLMG"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_AdvancedChargeWeapons</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_Gun_ChargeMinigun"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_Gun_ChargeMinigun"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_Gun_ChargeMinigun"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_AdvancedChargeWeapons</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_Gun_ChargeMinigun"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_AdvancedChargeWeapons</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_Gun_ChargeMinigun"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_AdvancedChargeWeapons</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_Gun_ChargeRocketLauncher"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_Gun_ChargeRocketLauncher"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_Gun_ChargeRocketLauncher"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_AdvancedChargeWeapons</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_Gun_ChargeRocketLauncher"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_AdvancedChargeWeapons</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_Gun_ChargeRocketLauncher"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_AdvancedChargeWeapons</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_Gun_ChargeSniperRifle"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_Gun_ChargeSniperRifle"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_Gun_ChargeSniperRifle"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_AdvancedChargeWeapons</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_Gun_ChargeSniperRifle"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_AdvancedChargeWeapons</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_Gun_ChargeSniperRifle"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_AdvancedChargeWeapons</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_Gun_Flamethrower"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_Gun_Flamethrower"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_Gun_Flamethrower"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_Launchers</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_Gun_Flamethrower"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_Launchers</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_Gun_Flamethrower"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_Launchers</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_Gun_GrenadeLauncher"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_Gun_GrenadeLauncher"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_Gun_GrenadeLauncher"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_Launchers</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_Gun_GrenadeLauncher"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_Launchers</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_Gun_GrenadeLauncher"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_Launchers</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_Gun_HMG"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_Gun_HMG"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_Gun_HMG"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>MultibarrelWeapons</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_Gun_HMG"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>MultibarrelWeapons</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_Gun_HMG"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>MultibarrelWeapons</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_Gun_RocketLauncher"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_Gun_RocketLauncher"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_Gun_RocketLauncher"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>MultibarrelWeapons</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_Gun_RocketLauncher"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>MultibarrelWeapons</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_Gun_RocketLauncher"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>MultibarrelWeapons</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Axe"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Axe"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Axe"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_ShortBlades</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Axe"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_ShortBlades</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Axe"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_ShortBlades</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Baton"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Baton"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Baton"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_BluntWeapons</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Baton"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_BluntWeapons</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Baton"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_BluntWeapons</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_CombatKnife"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_CombatKnife"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_CombatKnife"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_ShortBlades</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_CombatKnife"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_ShortBlades</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_CombatKnife"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_ShortBlades</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Hammer"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Hammer"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Hammer"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_BluntWeapons</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Hammer"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_BluntWeapons</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Hammer"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_BluntWeapons</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Shovel"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Shovel"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Shovel"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_BluntWeapons</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Shovel"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_BluntWeapons</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Shovel"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_BluntWeapons</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_SmokeGrenade"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_SmokeGrenade"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_SmokeGrenade"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_Grenades</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_SmokeGrenade"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_Grenades</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_SmokeGrenade"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_Grenades</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_Throwing_Knives"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_Throwing_Knives"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_Throwing_Knives"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_ShortBlades</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_Throwing_Knives"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_ShortBlades</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_Throwing_Knives"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_ShortBlades</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_TrenchGun"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_TrenchGun"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_TrenchGun"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>BlowbackOperation</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_TrenchGun"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>BlowbackOperation</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_TrenchGun"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>BlowbackOperation</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

@@ -191,63 +191,6 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/TerrainDef[defName="VFEArch_WoodPlankFloorBirch"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/TerrainDef[defName="VFEArch_WoodPlankFloorBirch"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_Woodworking</li>
-        </researchPrerequisites>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/TerrainDef[defName="VFEArch_WoodPlankFloorBirch"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_Woodworking</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/TerrainDef[defName="VFEArch_WoodPlankFloorMahogany"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/TerrainDef[defName="VFEArch_WoodPlankFloorMahogany"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_Woodworking</li>
-        </researchPrerequisites>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/TerrainDef[defName="VFEArch_WoodPlankFloorMahogany"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_Woodworking</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/TerrainDef[defName="VFEArch_WoodPlankFloorWalnut"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/TerrainDef[defName="VFEArch_WoodPlankFloorWalnut"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_Woodworking</li>
-        </researchPrerequisites>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/TerrainDef[defName="VFEArch_WoodPlankFloorWalnut"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_Woodworking</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/TerrainDef[defName="VFEArch_WoodenParquet"]/researchPrerequisites</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/TerrainDef[defName="VFEArch_WoodenParquet"]/researchPrerequisites</xpath>
@@ -324,25 +267,6 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFEArch_AnimalGate"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFEArch_AnimalGate"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_AnimalHusbandry</li>
-        </researchPrerequisites>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFEArch_AnimalGate"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_AnimalHusbandry</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="VFEArch_FineWall"]/researchPrerequisites</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ThingDef[defName="VFEArch_FineWall"]/researchPrerequisites</xpath>
@@ -376,63 +300,6 @@
       <value>
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_Gardening</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFEArch_InvisibleFence"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFEArch_InvisibleFence"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_AnimalHusbandry</li>
-        </researchPrerequisites>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFEArch_InvisibleFence"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_AnimalHusbandry</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFEArch_LowFence"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFEArch_LowFence"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_AnimalHusbandry</li>
-        </researchPrerequisites>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFEArch_LowFence"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_AnimalHusbandry</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFEArch_PicketFence"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFEArch_PicketFence"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_AnimalHusbandry</li>
-        </researchPrerequisites>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFEArch_PicketFence"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_AnimalHusbandry</li>
         </researchPrerequisites>
       </value>
     </nomatch>
