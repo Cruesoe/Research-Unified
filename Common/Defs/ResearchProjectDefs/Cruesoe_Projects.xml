@@ -57,7 +57,7 @@
   <ResearchProjectDef>
     <defName>Cruesoe_Defenses</defName>
     <label>defenses</label>
-    <description>Build barricades, sandbags and spike traps.</description>
+    <description>Build barricades and sandbags.</description>
     <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
     <tags>
@@ -65,18 +65,6 @@
     </tags>
     <researchViewX>0.00</researchViewX>
     <researchViewY>7.70</researchViewY>
-  </ResearchProjectDef>
-  <ResearchProjectDef>
-    <defName>Cruesoe_BasicWeapons</defName>
-    <label>basic weapons</label>
-    <description>Make knives and short bows.</description>
-    <baseCost>300</baseCost>
-    <techLevel>Neolithic</techLevel>
-    <tags>
-      <li>ClassicStart</li>
-    </tags>
-    <researchViewX>0.00</researchViewX>
-    <researchViewY>9.10</researchViewY>
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>Cruesoe_BasicClothing</defName>
