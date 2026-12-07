@@ -50,13 +50,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="TurretPack"]/researchViewX</xpath>
       <value>
-        <researchViewX>15</researchViewX>
+        <researchViewX>14</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="TurretPack"]</xpath>
       <value>
-        <researchViewX>15</researchViewX>
+        <researchViewX>14</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -65,13 +65,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="TurretPack"]/researchViewY</xpath>
       <value>
-        <researchViewY>7</researchViewY>
+        <researchViewY>6.3</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="TurretPack"]</xpath>
       <value>
-        <researchViewY>7</researchViewY>
+        <researchViewY>6.3</researchViewY>
       </value>
     </nomatch>
   </Operation>

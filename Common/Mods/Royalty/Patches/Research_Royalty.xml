@@ -20,13 +20,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="ArtificialMetabolism"]/researchViewY</xpath>
       <value>
-        <researchViewY>3.5</researchViewY>
+        <researchViewY>5.6</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="ArtificialMetabolism"]</xpath>
       <value>
-        <researchViewY>3.5</researchViewY>
+        <researchViewY>5.6</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -65,13 +65,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="BrainWiring"]/researchViewY</xpath>
       <value>
-        <researchViewY>2.8</researchViewY>
+        <researchViewY>2.1</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="BrainWiring"]</xpath>
       <value>
-        <researchViewY>2.8</researchViewY>
+        <researchViewY>2.1</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -110,13 +110,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="CataphractArmor"]/researchViewY</xpath>
       <value>
-        <researchViewY>7</researchViewY>
+        <researchViewY>7.7</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="CataphractArmor"]</xpath>
       <value>
-        <researchViewY>7</researchViewY>
+        <researchViewY>7.7</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -455,13 +455,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="JumpPack"]/researchViewX</xpath>
       <value>
-        <researchViewX>15</researchViewX>
+        <researchViewX>13</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="JumpPack"]</xpath>
       <value>
-        <researchViewX>15</researchViewX>
+        <researchViewX>13</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -470,13 +470,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="JumpPack"]/researchViewY</xpath>
       <value>
-        <researchViewY>6.3</researchViewY>
+        <researchViewY>7</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="JumpPack"]</xpath>
       <value>
-        <researchViewY>6.3</researchViewY>
+        <researchViewY>7</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -770,13 +770,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SpecializedLimbs"]/researchViewX</xpath>
       <value>
-        <researchViewX>15</researchViewX>
+        <researchViewX>14</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SpecializedLimbs"]</xpath>
       <value>
-        <researchViewX>15</researchViewX>
+        <researchViewX>14</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -1102,6 +1102,36 @@
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_FineFurnishings</li>
         </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="MeleeWeapon_Axe"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="MeleeWeapon_Axe"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="MeleeWeapon_Axe"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_ShortBlades</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="MeleeWeapon_Axe"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_ShortBlades</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="MeleeWeapon_Axe"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_ShortBlades</researchPrerequisite>
+        </recipeMaker>
       </value>
     </nomatch>
   </Operation>

@@ -65,13 +65,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Beekeeping"]/researchViewY</xpath>
       <value>
-        <researchViewY>0.7</researchViewY>
+        <researchViewY>0</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Beekeeping"]</xpath>
       <value>
-        <researchViewY>0.7</researchViewY>
+        <researchViewY>0</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -155,13 +155,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Wine"]/researchViewY</xpath>
       <value>
-        <researchViewY>1.4</researchViewY>
+        <researchViewY>0.7</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Wine"]</xpath>
       <value>
-        <researchViewY>1.4</researchViewY>
+        <researchViewY>0.7</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -177,6 +177,96 @@
       <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Wine"]</xpath>
       <value>
         <tab>Main</tab>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Flail"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Flail"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Flail"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_BluntWeapons</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Flail"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_BluntWeapons</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Flail"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_BluntWeapons</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_HeavyMace"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_HeavyMace"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_HeavyMace"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_BluntWeapons</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_HeavyMace"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_BluntWeapons</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_HeavyMace"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_BluntWeapons</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Shortsword"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Shortsword"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Shortsword"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_ShortBlades</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Shortsword"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_ShortBlades</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Shortsword"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_ShortBlades</researchPrerequisite>
+        </recipeMaker>
       </value>
     </nomatch>
   </Operation>

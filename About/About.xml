@@ -47,5 +47,6 @@ Not compatible with Research: Total or Research: Inflation, which change researc
     <li>VanillaExpanded.VFEArchitect</li>
     <li>VanillaExpanded.VFECore</li>
     <li>VanillaExpanded.VHE</li>
+    <li>VanillaExpanded.VWE</li>
   </loadAfter>
 </ModMetaData>

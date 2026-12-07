@@ -204,4 +204,82 @@
     <researchViewX>4.00</researchViewX>
     <researchViewY>3.50</researchViewY>
   </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_ShortBlades</defName>
+    <label>short blades</label>
+    <description>Smith short blades and axes, such as the gladius, the ikwa and the breach axe, and throwing weapons such as the pila.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites>
+      <li>Smithing</li>
+    </prerequisites>
+    <researchViewX>5.00</researchViewX>
+    <researchViewY>4.90</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_BluntWeapons</defName>
+    <label>blunt weapons</label>
+    <description>Smith blunt weapons such as the mace.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites>
+      <li>Smithing</li>
+    </prerequisites>
+    <researchViewX>5.00</researchViewX>
+    <researchViewY>4.20</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_Grenades</defName>
+    <label>grenades</label>
+    <description>Make frag grenades and molotov cocktails at the machining table.</description>
+    <baseCost>600</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Machining</li>
+    </prerequisites>
+    <researchViewX>11.00</researchViewX>
+    <researchViewY>5.60</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_Launchers</defName>
+    <label>launchers</label>
+    <description>Make smoke and incendiary launchers that fire shells over a distance.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Gunsmithing</li>
+      <li>Cruesoe_Grenades</li>
+    </prerequisites>
+    <researchViewX>12.00</researchViewX>
+    <researchViewY>7.00</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_AdvancedGrenades</defName>
+    <label>advanced grenades</label>
+    <description>Make EMP grenades and the EMP launcher, which disable mechanoids, turrets and shields.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Cruesoe_Grenades</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>15.00</researchViewX>
+    <researchViewY>8.40</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_AdvancedChargeWeapons</defName>
+    <label>advanced charge weapons</label>
+    <description>Make heavier and longer-ranged pulse-charged weapons, such as the charge lance.</description>
+    <baseCost>6000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <prerequisites>
+      <li>ChargedShot</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <researchViewX>20.00</researchViewX>
+    <researchViewY>9.10</researchViewY>
+  </ResearchProjectDef>
 </Defs>

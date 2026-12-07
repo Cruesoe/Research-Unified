@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchUnified.ReplacedProjectsDef>
+    <defName>Cruesoe_Emptied_VanillaWeaponsExpanded</defName>
+    <label>research projects with nothing left to unlock</label>
+    <replacements>
+      <li>
+        <from>VWE_HeavyWeapons</from>
+        <to>MultibarrelWeapons</to>
+      </li>
+      <li>
+        <from>VWE_LaserTargetingSystems</from>
+        <to>Cruesoe_AdvancedChargeWeapons</to>
+      </li>
+      <li>
+        <from>VWE_TrenchWarfare</from>
+        <to>Cruesoe_BluntWeapons</to>
+      </li>
+    </replacements>
+  </ResearchUnified.ReplacedProjectsDef>
+</Defs>

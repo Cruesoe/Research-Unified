@@ -24,6 +24,7 @@
     <li IfModActive="VanillaExpanded.VFECore">Common/Mods/VanillaFurnitureExpanded</li>
     <li IfModActive="VanillaExpanded.VFEArchitect">Common/Mods/VanillaFurnitureExpandedArchitect</li>
     <li IfModActive="VanillaExpanded.VHE">Common/Mods/VanillaHairExpanded</li>
+    <li IfModActive="VanillaExpanded.VWE">Common/Mods/VanillaWeaponsExpanded</li>
     <li>1.7</li>
     <li IfModActive="LazyFridayStudio.UIRethemed.Core">1.7/Mods/UIRethemedCore</li>
   </v1.7>
