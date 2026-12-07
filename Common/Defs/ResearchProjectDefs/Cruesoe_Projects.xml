@@ -63,7 +63,7 @@
   <ResearchProjectDef>
     <defName>Cruesoe_CropCultivation</defName>
     <label>crop cultivation</label>
-    <description>Sow haygrass and toxipotatoes.</description>
+    <description>Sow corn, cotton, haygrass and toxipotatoes.</description>
     <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
     <tags>
