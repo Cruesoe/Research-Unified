@@ -13,26 +13,11 @@
     <researchViewY>7.00</researchViewY>
   </ResearchProjectDef>
   <ResearchProjectDef>
-    <defName>Cruesoe_Woodworking</defName>
-    <label>woodworking</label>
-    <description>Carve drums, lecterns, pews, totemic and animalist slabs and Game-of-Ur boards.</description>
-    <baseCost>300</baseCost>
-    <techLevel>Neolithic</techLevel>
-    <tags>
-      <li>ClassicStart</li>
-    </tags>
-    <researchViewX>1.00</researchViewX>
-    <researchViewY>7.00</researchViewY>
-  </ResearchProjectDef>
-  <ResearchProjectDef>
     <defName>Cruesoe_AnimalHusbandry</defName>
     <label>animal husbandry</label>
     <description>Build animal beds, sleeping boxes, animal flaps and egg boxes, and make kibble.</description>
     <baseCost>400</baseCost>
     <techLevel>Neolithic</techLevel>
-    <prerequisites>
-      <li>Cruesoe_Woodworking</li>
-    </prerequisites>
     <tags>
       <li>ClassicStart</li>
     </tags>
@@ -45,9 +30,6 @@
     <description>Build an art bench to make sculptures.</description>
     <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
-    <prerequisites>
-      <li>Cruesoe_Woodworking</li>
-    </prerequisites>
     <tags>
       <li>ClassicStart</li>
     </tags>
@@ -126,9 +108,6 @@
     <description>Build simple beds, cribs and benches.</description>
     <baseCost>400</baseCost>
     <techLevel>Neolithic</techLevel>
-    <prerequisites>
-      <li>Cruesoe_Woodworking</li>
-    </prerequisites>
     <tags>
       <li>ClassicStart</li>
     </tags>
@@ -141,9 +120,6 @@
     <description>Build shelves, crates, pallets and weapon racks to keep goods off the ground.</description>
     <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
-    <prerequisites>
-      <li>Cruesoe_Woodworking</li>
-    </prerequisites>
     <tags>
       <li>ClassicStart</li>
     </tags>
