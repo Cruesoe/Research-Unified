@@ -156,4 +156,16 @@
     <researchViewX>3.00</researchViewX>
     <researchViewY>3.50</researchViewY>
   </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_Lights</defName>
+    <label>lights</label>
+    <description>Build standing lamps, wall lamps, sun lamps and lightballs to light rooms with electricity.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Electricity</li>
+    </prerequisites>
+    <researchViewX>8.00</researchViewX>
+    <researchViewY>3.50</researchViewY>
+  </ResearchProjectDef>
 </Defs>
