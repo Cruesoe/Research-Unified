@@ -15,7 +15,7 @@
   <ResearchProjectDef>
     <defName>Cruesoe_Woodworking</defName>
     <label>woodworking</label>
-    <description>Build wooden walls, doors and floors.</description>
+    <description>Carve drums, lecterns, pews, totemic and animalist slabs and Game-of-Ur boards.</description>
     <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
     <tags>
@@ -27,7 +27,7 @@
   <ResearchProjectDef>
     <defName>Cruesoe_AnimalHusbandry</defName>
     <label>animal husbandry</label>
-    <description>Build fences, gates, pen markers, animal flaps, egg boxes and animal beds to keep animals.</description>
+    <description>Build animal beds, sleeping boxes, animal flaps and egg boxes, and make kibble.</description>
     <baseCost>400</baseCost>
     <techLevel>Neolithic</techLevel>
     <prerequisites>
@@ -69,7 +69,7 @@
   <ResearchProjectDef>
     <defName>Cruesoe_BasicClothing</defName>
     <label>basic clothing</label>
-    <description>Make tribalwear, tribal headdresses, veils and war masks.</description>
+    <description>Make tribal headdresses, veils and war masks.</description>
     <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
     <tags>
@@ -81,7 +81,7 @@
   <ResearchProjectDef>
     <defName>Cruesoe_CropCultivation</defName>
     <label>crop cultivation</label>
-    <description>Sow corn, cotton and haygrass.</description>
+    <description>Sow haygrass and toxipotatoes.</description>
     <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
     <tags>
@@ -123,7 +123,7 @@
   <ResearchProjectDef>
     <defName>Cruesoe_BasicFurniture</defName>
     <label>basic furniture</label>
-    <description>Build stools, tables and other simple furniture.</description>
+    <description>Build simple beds, cribs and benches.</description>
     <baseCost>400</baseCost>
     <techLevel>Neolithic</techLevel>
     <prerequisites>
