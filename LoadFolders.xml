@@ -13,13 +13,14 @@
     <li IfModActiveAll="Ludeon.RimWorld.Odyssey,vanillaexpanded.gravship">Common/Mods/OdysseyAndVanillaGravshipExpandedChapter1</li>
     <li IfModActive="ReBuild.COTR.DoorsAndCorners">Common/Mods/ReBuild</li>
     <li IfModActive="ReGrowth.BOTR.Core">Common/Mods/ReGrowth</li>
+    <li IfModActive="Memegoddess.ReplaceStuff">Common/Mods/ReplaceStuffContinued</li>
     <li IfModActive="forti.rimmarket">Common/Mods/RimMarket</li>
     <li IfModActive="Ludeon.RimWorld.Royalty">Common/Mods/Royalty</li>
     <li IfModActive="asunib.TheseAreOurPeople">Common/Mods/TheseAreOurPeople</li>
     <li IfModActiveAll="asunib.TheseAreOurPeople,smashphil.dropspot">Common/Mods/TheseAreOurPeopleAndTradeShipsDropSpot</li>
     <li IfModActiveAll="asunib.TheseAreOurPeople,OskarPotocki.VanillaFactionsExpanded.Core">Common/Mods/TheseAreOurPeopleAndVanillaExpandedFramework</li>
-    <li IfModActive="cyanobot.toddlers">Common/Mods/Toddlers</li>
     <li IfModActive="VanillaExpanded.VEE">Common/Mods/VanillaEventsExpanded</li>
+    <li IfModActive="OskarPotocki.VFE.Medieval2">Common/Mods/VanillaFactionsExpandedMedieval2</li>
     <li IfModActive="VanillaExpanded.VFECore">Common/Mods/VanillaFurnitureExpanded</li>
     <li IfModActive="VanillaExpanded.VFEArchitect">Common/Mods/VanillaFurnitureExpandedArchitect</li>
     <li IfModActive="VanillaExpanded.VHE">Common/Mods/VanillaHairExpanded</li>

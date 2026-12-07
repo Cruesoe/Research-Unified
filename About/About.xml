@@ -32,10 +32,11 @@ Not compatible with Research: Total or Research: Inflation, which change researc
   </incompatibleWith>
   <loadAfter>
     <li>asunib.TheseAreOurPeople</li>
-    <li>cyanobot.toddlers</li>
     <li>forti.rimmarket</li>
     <li>LazyFridayStudio.UIRethemed.Core</li>
+    <li>Memegoddess.ReplaceStuff</li>
     <li>OskarPotocki.VanillaFactionsExpanded.Core</li>
+    <li>OskarPotocki.VFE.Medieval2</li>
     <li>ReBuild.COTR.DoorsAndCorners</li>
     <li>ReGrowth.BOTR.Core</li>
     <li>sbz.Bookcase</li>
