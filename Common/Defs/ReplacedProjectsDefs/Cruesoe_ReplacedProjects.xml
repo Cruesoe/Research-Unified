@@ -16,6 +16,18 @@
         <from>MF_WasteDisposal</from>
         <to>SterileMaterials</to>
       </li>
+      <li>
+        <from>VFEM2_ComplexWorkshops</from>
+        <to>Cruesoe_ComplexWorkshops</to>
+      </li>
+      <li>
+        <from>VFEM2_MedievalArchitecture</from>
+        <to>Cruesoe_MedievalArchitecture</to>
+      </li>
+      <li>
+        <from>VFEM2_Heraldry</from>
+        <to>Cruesoe_Heraldry</to>
+      </li>
     </replacements>
   </ResearchUnified.ReplacedProjectsDef>
 </Defs>

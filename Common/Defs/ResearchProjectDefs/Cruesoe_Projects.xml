@@ -144,7 +144,7 @@
   <ResearchProjectDef>
     <defName>Cruesoe_FineFurnishings</defName>
     <label>fine furnishings</label>
-    <description>Build ornate doors, royal beds, thrones, drapes, braziers, steles, sarcophagi and display cases.</description>
+    <description>Build ornate doors, royal beds, thrones, braziers, sarcophagi and display cases.</description>
     <baseCost>400</baseCost>
     <techLevel>Medieval</techLevel>
     <prerequisites>
@@ -166,6 +166,42 @@
       <li>Electricity</li>
     </prerequisites>
     <researchViewX>8.00</researchViewX>
+    <researchViewY>3.50</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_ComplexWorkshops</defName>
+    <label>complex workshops</label>
+    <description>Build tool cabinets, anvils, looms and other tools that link to work benches and speed up work.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites>
+      <li>Smithing</li>
+    </prerequisites>
+    <researchViewX>5.00</researchViewX>
+    <researchViewY>6.30</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_MedievalArchitecture</defName>
+    <label>medieval architecture</label>
+    <description>Lay fine stone tiles and raise steles, castle walls, castle doors and gates.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites>
+      <li>Stonecutting</li>
+    </prerequisites>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>4.20</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_Heraldry</defName>
+    <label>heraldry</label>
+    <description>Hang drapes and make heraldic banners, rugs, standards and tabards.</description>
+    <baseCost>700</baseCost>
+    <techLevel>Medieval</techLevel>
+    <prerequisites>
+      <li>Cruesoe_MedievalArchitecture</li>
+    </prerequisites>
+    <researchViewX>4.00</researchViewX>
     <researchViewY>3.50</researchViewY>
   </ResearchProjectDef>
 </Defs>
