@@ -954,43 +954,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Flamebow"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Flamebow"]/recipeMaker</xpath>
-          <match Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>/Defs/ThingDef[defName="Flamebow"]/recipeMaker/researchPrerequisite</xpath>
-                <match Class="PatchOperationReplace">
-                  <xpath>/Defs/ThingDef[defName="Flamebow"]/recipeMaker/researchPrerequisite</xpath>
-                  <value>
-                    <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_Flamebow</researchPrerequisite>
-                  </value>
-                </match>
-                <nomatch Class="PatchOperationAdd">
-                  <xpath>/Defs/ThingDef[defName="Flamebow"]/recipeMaker</xpath>
-                  <value>
-                    <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_Flamebow</researchPrerequisite>
-                  </value>
-                </nomatch>
-              </li>
-            </operations>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Flamebow"]</xpath>
-            <value>
-              <recipeMaker>
-                <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_Flamebow</researchPrerequisite>
-              </recipeMaker>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="Gun_ToxbombLauncher"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>

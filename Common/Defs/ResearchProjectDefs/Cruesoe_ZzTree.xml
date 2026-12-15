@@ -399,18 +399,6 @@
     </tags>
   </ResearchProjectDef>
   <ResearchProjectDef>
-    <defName>Cruesoe_Games</defName>
-    <label>Games</label>
-    <description>Build simple games such as hoopstone rings and Game-of-Ur boards.</description>
-    <baseCost>100</baseCost>
-    <techLevel>Neolithic</techLevel>
-    <researchViewX>10.00</researchViewX>
-    <researchViewY>0.00</researchViewY>
-    <tags>
-      <li>ClassicStart</li>
-    </tags>
-  </ResearchProjectDef>
-  <ResearchProjectDef>
     <defName>Cruesoe_GamingTables</defName>
     <label>Gaming tables</label>
     <description>Build poker, billiards, roulette and automatic mahjong tables.</description>
