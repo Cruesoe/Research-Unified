@@ -621,20 +621,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="VVE_CombatVehicles"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_CombatVehicles"]/prerequisites/li[text()="Cruesoe_LightTank"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="VVE_CombatVehicles"]/prerequisites</xpath>
-      <value>
-        <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_LightTank</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="VVE_CombatVehicles"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="VVE_CombatVehicles"]/prerequisites</xpath>
+        <value>
           <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_LightTank</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="VVE_CombatVehicles"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_LightTank</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">

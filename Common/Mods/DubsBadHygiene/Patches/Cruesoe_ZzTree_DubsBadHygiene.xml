@@ -1061,71 +1061,83 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="AdvancedShowers"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="AdvancedShowers"]/prerequisites/li[text()="Cruesoe_Showers"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="AdvancedShowers"]/prerequisites</xpath>
-      <value>
-        <li MayRequire="dubwise.dubsbadhygiene">Cruesoe_Showers</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="AdvancedShowers"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="AdvancedShowers"]/prerequisites</xpath>
+        <value>
           <li MayRequire="dubwise.dubsbadhygiene">Cruesoe_Showers</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="AdvancedShowers"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequire="dubwise.dubsbadhygiene">Cruesoe_Showers</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="AdvancedShowers"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="AdvancedShowers"]/prerequisites/li[text()="ElectricPumps"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="AdvancedShowers"]/prerequisites</xpath>
-      <value>
-        <li MayRequire="dubwise.dubsbadhygiene">ElectricPumps</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="AdvancedShowers"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="AdvancedShowers"]/prerequisites</xpath>
+        <value>
           <li MayRequire="dubwise.dubsbadhygiene">ElectricPumps</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="AdvancedShowers"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequire="dubwise.dubsbadhygiene">ElectricPumps</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="AdvancedToilets"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="AdvancedToilets"]/prerequisites/li[text()="ModernFixtures"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="AdvancedToilets"]/prerequisites</xpath>
-      <value>
-        <li MayRequire="dubwise.dubsbadhygiene">ModernFixtures</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="AdvancedToilets"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="AdvancedToilets"]/prerequisites</xpath>
+        <value>
           <li MayRequire="dubwise.dubsbadhygiene">ModernFixtures</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="AdvancedToilets"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequire="dubwise.dubsbadhygiene">ModernFixtures</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="AdvancedToilets"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="AdvancedToilets"]/prerequisites/li[text()="ElectricPumps"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="AdvancedToilets"]/prerequisites</xpath>
-      <value>
-        <li MayRequire="dubwise.dubsbadhygiene">ElectricPumps</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="AdvancedToilets"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="AdvancedToilets"]/prerequisites</xpath>
+        <value>
           <li MayRequire="dubwise.dubsbadhygiene">ElectricPumps</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="AdvancedToilets"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequire="dubwise.dubsbadhygiene">ElectricPumps</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -1135,20 +1147,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="ElectricPumps"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="ElectricPumps"]/prerequisites/li[text()="Cruesoe_WaterSupply"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="ElectricPumps"]/prerequisites</xpath>
-      <value>
-        <li MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">Cruesoe_WaterSupply</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="ElectricPumps"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="ElectricPumps"]/prerequisites</xpath>
+        <value>
           <li MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">Cruesoe_WaterSupply</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="ElectricPumps"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">Cruesoe_WaterSupply</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -1158,54 +1173,63 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="FireSuppression"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="FireSuppression"]/prerequisites/li[text()="Plumbing"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="FireSuppression"]/prerequisites</xpath>
-      <value>
-        <li MayRequire="dubwise.dubsbadhygiene">Plumbing</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="FireSuppression"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="FireSuppression"]/prerequisites</xpath>
+        <value>
           <li MayRequire="dubwise.dubsbadhygiene">Plumbing</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="FireSuppression"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequire="dubwise.dubsbadhygiene">Plumbing</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="HotTubs"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="HotTubs"]/prerequisites/li[text()="ElectricPumps"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="HotTubs"]/prerequisites</xpath>
-      <value>
-        <li MayRequire="dubwise.dubsbadhygiene">ElectricPumps</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="HotTubs"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="HotTubs"]/prerequisites</xpath>
+        <value>
           <li MayRequire="dubwise.dubsbadhygiene">ElectricPumps</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="HotTubs"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequire="dubwise.dubsbadhygiene">ElectricPumps</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="HotTubs"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="HotTubs"]/prerequisites/li[text()="Cruesoe_BasicFixtures"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="HotTubs"]/prerequisites</xpath>
-      <value>
-        <li MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">Cruesoe_BasicFixtures</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="HotTubs"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="HotTubs"]/prerequisites</xpath>
+        <value>
           <li MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">Cruesoe_BasicFixtures</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="HotTubs"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">Cruesoe_BasicFixtures</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -1224,54 +1248,63 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="LogBoilers"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="LogBoilers"]/prerequisites/li[text()="Plumbing"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="LogBoilers"]/prerequisites</xpath>
-      <value>
-        <li MayRequire="dubwise.dubsbadhygiene">Plumbing</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="LogBoilers"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="LogBoilers"]/prerequisites</xpath>
+        <value>
           <li MayRequire="dubwise.dubsbadhygiene">Plumbing</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="LogBoilers"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequire="dubwise.dubsbadhygiene">Plumbing</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="ModernFixtures"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="ModernFixtures"]/prerequisites/li[text()="Plumbing"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="ModernFixtures"]/prerequisites</xpath>
-      <value>
-        <li MayRequire="dubwise.dubsbadhygiene">Plumbing</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="ModernFixtures"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="ModernFixtures"]/prerequisites</xpath>
+        <value>
           <li MayRequire="dubwise.dubsbadhygiene">Plumbing</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="ModernFixtures"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequire="dubwise.dubsbadhygiene">Plumbing</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="ModernFixtures"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="ModernFixtures"]/prerequisites/li[text()="Cruesoe_PrimitiveHygiene"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="ModernFixtures"]/prerequisites</xpath>
-      <value>
-        <li MayRequire="dubwise.dubsbadhygiene">Cruesoe_PrimitiveHygiene</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="ModernFixtures"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="ModernFixtures"]/prerequisites</xpath>
+        <value>
           <li MayRequire="dubwise.dubsbadhygiene">Cruesoe_PrimitiveHygiene</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="ModernFixtures"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequire="dubwise.dubsbadhygiene">Cruesoe_PrimitiveHygiene</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -1290,54 +1323,63 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="Plumbing"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="Plumbing"]/prerequisites/li[text()="VFET_Construction"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="Plumbing"]/prerequisites</xpath>
-      <value>
-        <li>VFET_Construction</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="Plumbing"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Plumbing"]/prerequisites</xpath>
+        <value>
           <li>VFET_Construction</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Plumbing"]</xpath>
+        <value>
+          <prerequisites>
+            <li>VFET_Construction</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="Plumbing"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="Plumbing"]/prerequisites/li[text()="Cruesoe_PrimitiveHygiene"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="Plumbing"]/prerequisites</xpath>
-      <value>
-        <li MayRequire="dubwise.dubsbadhygiene">Cruesoe_PrimitiveHygiene</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="Plumbing"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Plumbing"]/prerequisites</xpath>
+        <value>
           <li MayRequire="dubwise.dubsbadhygiene">Cruesoe_PrimitiveHygiene</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Plumbing"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequire="dubwise.dubsbadhygiene">Cruesoe_PrimitiveHygiene</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="Saunas"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="Saunas"]/prerequisites/li[text()="LogBoilers"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="Saunas"]/prerequisites</xpath>
-      <value>
-        <li MayRequire="dubwise.dubsbadhygiene">LogBoilers</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="Saunas"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Saunas"]/prerequisites</xpath>
+        <value>
           <li MayRequire="dubwise.dubsbadhygiene">LogBoilers</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Saunas"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequire="dubwise.dubsbadhygiene">LogBoilers</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -1362,54 +1404,63 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="SepticTanks"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="SepticTanks"]/prerequisites/li[text()="Cruesoe_BasicFixtures"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="SepticTanks"]/prerequisites</xpath>
-      <value>
-        <li MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">Cruesoe_BasicFixtures</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="SepticTanks"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="SepticTanks"]/prerequisites</xpath>
+        <value>
           <li MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">Cruesoe_BasicFixtures</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="SepticTanks"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">Cruesoe_BasicFixtures</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="SewageSludgeComposting"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="SewageSludgeComposting"]/prerequisites/li[text()="Cruesoe_PrimitiveHygiene"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="SewageSludgeComposting"]/prerequisites</xpath>
-      <value>
-        <li MayRequire="dubwise.dubsbadhygiene">Cruesoe_PrimitiveHygiene</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="SewageSludgeComposting"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="SewageSludgeComposting"]/prerequisites</xpath>
+        <value>
           <li MayRequire="dubwise.dubsbadhygiene">Cruesoe_PrimitiveHygiene</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="SewageSludgeComposting"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequire="dubwise.dubsbadhygiene">Cruesoe_PrimitiveHygiene</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="SewageSludgeComposting"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="SewageSludgeComposting"]/prerequisites/li[text()="Cruesoe_Architecture"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="SewageSludgeComposting"]/prerequisites</xpath>
-      <value>
-        <li>Cruesoe_Architecture</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="SewageSludgeComposting"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="SewageSludgeComposting"]/prerequisites</xpath>
+        <value>
           <li>Cruesoe_Architecture</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="SewageSludgeComposting"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Cruesoe_Architecture</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
 </Patch>

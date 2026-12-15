@@ -147,20 +147,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="VFE_IndustrialGenerators"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="VFE_IndustrialGenerators"]/prerequisites/li[text()="Cruesoe_FueledGenerators"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_IndustrialGenerators"]/prerequisites</xpath>
-      <value>
-        <li>Cruesoe_FueledGenerators</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="VFE_IndustrialGenerators"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="VFE_IndustrialGenerators"]/prerequisites</xpath>
+        <value>
           <li>Cruesoe_FueledGenerators</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="VFE_IndustrialGenerators"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Cruesoe_FueledGenerators</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
 </Patch>

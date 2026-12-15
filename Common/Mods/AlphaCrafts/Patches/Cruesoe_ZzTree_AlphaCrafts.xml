@@ -1,20 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="AC_MiscellaneousArtisanalCrafting"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="AC_MiscellaneousArtisanalCrafting"]/prerequisites/li[text()="ComplexFurniture"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="AC_MiscellaneousArtisanalCrafting"]/prerequisites</xpath>
-      <value>
-        <li>ComplexFurniture</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="AC_MiscellaneousArtisanalCrafting"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="AC_MiscellaneousArtisanalCrafting"]/prerequisites</xpath>
+        <value>
           <li>ComplexFurniture</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="AC_MiscellaneousArtisanalCrafting"]</xpath>
+        <value>
+          <prerequisites>
+            <li>ComplexFurniture</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
 </Patch>

@@ -177,20 +177,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="SpacerFurniture"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="SpacerFurniture"]/prerequisites/li[text()="Cruesoe_ClothBeds"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="SpacerFurniture"]/prerequisites</xpath>
-      <value>
-        <li>Cruesoe_ClothBeds</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="SpacerFurniture"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="SpacerFurniture"]/prerequisites</xpath>
+        <value>
           <li>Cruesoe_ClothBeds</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="SpacerFurniture"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Cruesoe_ClothBeds</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
 </Patch>

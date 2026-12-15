@@ -45,20 +45,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_FarmingTechniques"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_FarmingTechniques"]/prerequisites/li[text()="VFET_Agriculture"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_FarmingTechniques"]/prerequisites</xpath>
-      <value>
-        <li>VFET_Agriculture</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_FarmingTechniques"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_FarmingTechniques"]/prerequisites</xpath>
+        <value>
           <li>VFET_Agriculture</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_FarmingTechniques"]</xpath>
+        <value>
+          <prerequisites>
+            <li>VFET_Agriculture</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -68,20 +71,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Sprinkler"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Sprinkler"]/prerequisites/li[text()="Plumbing"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Sprinkler"]/prerequisites</xpath>
-      <value>
-        <li MayRequire="dubwise.dubsbadhygiene">Plumbing</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Sprinkler"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Sprinkler"]/prerequisites</xpath>
+        <value>
           <li MayRequire="dubwise.dubsbadhygiene">Plumbing</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Sprinkler"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequire="dubwise.dubsbadhygiene">Plumbing</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
 </Patch>

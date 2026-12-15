@@ -14067,20 +14067,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="CE_TurretHeavyWeapons"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="CE_TurretHeavyWeapons"]/prerequisites/li[text()="Cruesoe_AmmunitionManufacturing"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="CE_TurretHeavyWeapons"]/prerequisites</xpath>
-      <value>
-        <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="CE_TurretHeavyWeapons"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="CE_TurretHeavyWeapons"]/prerequisites</xpath>
+        <value>
           <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="CE_TurretHeavyWeapons"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
 </Patch>

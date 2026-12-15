@@ -585,20 +585,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="VFES_SiegeEquipment"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="VFES_SiegeEquipment"]/prerequisites/li[text()="Cruesoe_MedievalWeapons"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="VFES_SiegeEquipment"]/prerequisites</xpath>
-      <value>
-        <li>Cruesoe_MedievalWeapons</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="VFES_SiegeEquipment"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="VFES_SiegeEquipment"]/prerequisites</xpath>
+        <value>
           <li>Cruesoe_MedievalWeapons</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="VFES_SiegeEquipment"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Cruesoe_MedievalWeapons</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
 </Patch>

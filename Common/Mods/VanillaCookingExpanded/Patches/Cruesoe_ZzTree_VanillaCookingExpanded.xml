@@ -331,37 +331,43 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="VCE_CheeseMaking"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="VCE_CheeseMaking"]/prerequisites/li[text()="Cruesoe_LavishMeals"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="VCE_CheeseMaking"]/prerequisites</xpath>
-      <value>
-        <li>Cruesoe_LavishMeals</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="VCE_CheeseMaking"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="VCE_CheeseMaking"]/prerequisites</xpath>
+        <value>
           <li>Cruesoe_LavishMeals</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="VCE_CheeseMaking"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Cruesoe_LavishMeals</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="VCE_CondimentsResearch"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="VCE_CondimentsResearch"]/prerequisites/li[text()="Cruesoe_GourmetMeals"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="VCE_CondimentsResearch"]/prerequisites</xpath>
-      <value>
-        <li MayRequireAnyOf="argon.vcemp,vanillaexpanded.vcooke">Cruesoe_GourmetMeals</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="VCE_CondimentsResearch"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="VCE_CondimentsResearch"]/prerequisites</xpath>
+        <value>
           <li MayRequireAnyOf="argon.vcemp,vanillaexpanded.vcooke">Cruesoe_GourmetMeals</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="VCE_CondimentsResearch"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequireAnyOf="argon.vcemp,vanillaexpanded.vcooke">Cruesoe_GourmetMeals</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -401,20 +407,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="VCE_Grilling"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="VCE_Grilling"]/prerequisites/li[text()="Cruesoe_LavishMeals"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="VCE_Grilling"]/prerequisites</xpath>
-      <value>
-        <li>Cruesoe_LavishMeals</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="VCE_Grilling"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="VCE_Grilling"]/prerequisites</xpath>
+        <value>
           <li>Cruesoe_LavishMeals</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="VCE_Grilling"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Cruesoe_LavishMeals</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
 </Patch>

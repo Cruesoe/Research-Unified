@@ -867,20 +867,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="AM_StandardMechtech"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="AM_StandardMechtech"]/prerequisites/li[text()="HighMechtech"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="AM_StandardMechtech"]/prerequisites</xpath>
-      <value>
-        <li MayRequire="ludeon.rimworld.biotech">HighMechtech</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="AM_StandardMechtech"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="AM_StandardMechtech"]/prerequisites</xpath>
+        <value>
           <li MayRequire="ludeon.rimworld.biotech">HighMechtech</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="AM_StandardMechtech"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequire="ludeon.rimworld.biotech">HighMechtech</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">

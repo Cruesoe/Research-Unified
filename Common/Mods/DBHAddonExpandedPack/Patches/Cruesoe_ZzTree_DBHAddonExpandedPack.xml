@@ -147,20 +147,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="RoyalFixtures"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="RoyalFixtures"]/prerequisites/li[text()="Cruesoe_BasicFixtures"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="RoyalFixtures"]/prerequisites</xpath>
-      <value>
-        <li MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">Cruesoe_BasicFixtures</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="RoyalFixtures"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="RoyalFixtures"]/prerequisites</xpath>
+        <value>
           <li MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">Cruesoe_BasicFixtures</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="RoyalFixtures"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">Cruesoe_BasicFixtures</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">

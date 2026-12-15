@@ -1472,37 +1472,43 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/prerequisites/li[text()="MicroelectronicsBasics"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/prerequisites</xpath>
-      <value>
-        <li>MicroelectronicsBasics</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/prerequisites</xpath>
+        <value>
           <li>MicroelectronicsBasics</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+        <value>
+          <prerequisites>
+            <li>MicroelectronicsBasics</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/prerequisites/li[text()="VQE_Dronetech"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/prerequisites</xpath>
-      <value>
-        <li MayRequire="vanillaquestsexpanded.dronefactory">VQE_Dronetech</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/prerequisites</xpath>
+        <value>
           <li MayRequire="vanillaquestsexpanded.dronefactory">VQE_Dronetech</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequire="vanillaquestsexpanded.dronefactory">VQE_Dronetech</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">

@@ -4271,37 +4271,43 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="Autodoors"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="Autodoors"]/prerequisites/li[text()="Cruesoe_Carpentry"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="Autodoors"]/prerequisites</xpath>
-      <value>
-        <li>Cruesoe_Carpentry</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="Autodoors"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Autodoors"]/prerequisites</xpath>
+        <value>
           <li>Cruesoe_Carpentry</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Autodoors"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Cruesoe_Carpentry</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="Autodoors"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="Autodoors"]/prerequisites/li[text()="VFET_Agriculture"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="Autodoors"]/prerequisites</xpath>
-      <value>
-        <li>VFET_Agriculture</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="Autodoors"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Autodoors"]/prerequisites</xpath>
+        <value>
           <li>VFET_Agriculture</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Autodoors"]</xpath>
+        <value>
+          <prerequisites>
+            <li>VFET_Agriculture</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -4326,71 +4332,83 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="Brewing"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="Brewing"]/prerequisites/li[text()="VFET_Agriculture"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="Brewing"]/prerequisites</xpath>
-      <value>
-        <li>VFET_Agriculture</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="Brewing"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Brewing"]/prerequisites</xpath>
+        <value>
           <li>VFET_Agriculture</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Brewing"]</xpath>
+        <value>
+          <prerequisites>
+            <li>VFET_Agriculture</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="Brewing"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="Brewing"]/prerequisites/li[text()="Cruesoe_BasicFurniture"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="Brewing"]/prerequisites</xpath>
-      <value>
-        <li>Cruesoe_BasicFurniture</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="Brewing"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Brewing"]/prerequisites</xpath>
+        <value>
           <li>Cruesoe_BasicFurniture</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Brewing"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Cruesoe_BasicFurniture</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]/prerequisites/li[text()="Cruesoe_Architecture"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]/prerequisites</xpath>
-      <value>
-        <li>Cruesoe_Architecture</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]/prerequisites</xpath>
+        <value>
           <li>Cruesoe_Architecture</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="CarpetMaking"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Cruesoe_Architecture</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="ComplexClothing"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="ComplexClothing"]/prerequisites/li[text()="Cruesoe_TailorBench"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="ComplexClothing"]/prerequisites</xpath>
-      <value>
-        <li>Cruesoe_TailorBench</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="ComplexClothing"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="ComplexClothing"]/prerequisites</xpath>
+        <value>
           <li>Cruesoe_TailorBench</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="ComplexClothing"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Cruesoe_TailorBench</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -4409,37 +4427,43 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="DrugProduction"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="DrugProduction"]/prerequisites/li[text()="Cruesoe_BasicFurniture"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="DrugProduction"]/prerequisites</xpath>
-      <value>
-        <li>Cruesoe_BasicFurniture</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="DrugProduction"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="DrugProduction"]/prerequisites</xpath>
+        <value>
           <li>Cruesoe_BasicFurniture</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="DrugProduction"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Cruesoe_BasicFurniture</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="Electricity"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="Electricity"]/prerequisites/li[text()="Smithing"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="Electricity"]/prerequisites</xpath>
-      <value>
-        <li>Smithing</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="Electricity"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Electricity"]/prerequisites</xpath>
+        <value>
           <li>Smithing</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Electricity"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Smithing</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -4449,20 +4473,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="FlakArmor"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="FlakArmor"]/prerequisites/li[text()="ComplexClothing"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="FlakArmor"]/prerequisites</xpath>
-      <value>
-        <li>ComplexClothing</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="FlakArmor"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="FlakArmor"]/prerequisites</xpath>
+        <value>
           <li>ComplexClothing</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="FlakArmor"]</xpath>
+        <value>
+          <prerequisites>
+            <li>ComplexClothing</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -4472,20 +4499,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="FlakArmor"]/hiddenPrerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="FlakArmor"]/hiddenPrerequisites/li[text()="ComplexClothing"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="FlakArmor"]/hiddenPrerequisites</xpath>
-      <value>
-        <li>ComplexClothing</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="FlakArmor"]</xpath>
-      <value>
-        <hiddenPrerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="FlakArmor"]/hiddenPrerequisites</xpath>
+        <value>
           <li>ComplexClothing</li>
-        </hiddenPrerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="FlakArmor"]</xpath>
+        <value>
+          <hiddenPrerequisites>
+            <li>ComplexClothing</li>
+          </hiddenPrerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -4495,37 +4525,43 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="GasOperation"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="GasOperation"]/prerequisites/li[text()="Cruesoe_BlowbackGuns"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="GasOperation"]/prerequisites</xpath>
-      <value>
-        <li MayRequire="vanillaexpanded.vwe">Cruesoe_BlowbackGuns</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="GasOperation"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="GasOperation"]/prerequisites</xpath>
+        <value>
           <li MayRequire="vanillaexpanded.vwe">Cruesoe_BlowbackGuns</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="GasOperation"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequire="vanillaexpanded.vwe">Cruesoe_BlowbackGuns</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="Greatbow"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="Greatbow"]/prerequisites/li[text()="Cruesoe_MedievalWeapons"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="Greatbow"]/prerequisites</xpath>
-      <value>
-        <li>Cruesoe_MedievalWeapons</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="Greatbow"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Greatbow"]/prerequisites</xpath>
+        <value>
           <li>Cruesoe_MedievalWeapons</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Greatbow"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Cruesoe_MedievalWeapons</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -4535,20 +4571,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="Gunsmithing"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="Gunsmithing"]/prerequisites/li[text()="Cruesoe_Flintlock"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="Gunsmithing"]/prerequisites</xpath>
-      <value>
-        <li MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_Flintlock</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="Gunsmithing"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Gunsmithing"]/prerequisites</xpath>
+        <value>
           <li MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_Flintlock</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Gunsmithing"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_Flintlock</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -4570,20 +4609,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="HospitalBed"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="HospitalBed"]/prerequisites/li[text()="Cruesoe_ClothBeds"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="HospitalBed"]/prerequisites</xpath>
-      <value>
-        <li>Cruesoe_ClothBeds</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="HospitalBed"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="HospitalBed"]/prerequisites</xpath>
+        <value>
           <li>Cruesoe_ClothBeds</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="HospitalBed"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Cruesoe_ClothBeds</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -4593,20 +4635,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="HospitalBed"]/hiddenPrerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="HospitalBed"]/hiddenPrerequisites/li[text()="Cruesoe_ClothBeds"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="HospitalBed"]/hiddenPrerequisites</xpath>
-      <value>
-        <li>Cruesoe_ClothBeds</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="HospitalBed"]</xpath>
-      <value>
-        <hiddenPrerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="HospitalBed"]/hiddenPrerequisites</xpath>
+        <value>
           <li>Cruesoe_ClothBeds</li>
-        </hiddenPrerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="HospitalBed"]</xpath>
+        <value>
+          <hiddenPrerequisites>
+            <li>Cruesoe_ClothBeds</li>
+          </hiddenPrerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -4637,20 +4682,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="MultibarrelWeapons"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="MultibarrelWeapons"]/prerequisites/li[text()="VWE_HeavyWeapons"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="MultibarrelWeapons"]/prerequisites</xpath>
-      <value>
-        <li MayRequire="vanillaexpanded.vwe">VWE_HeavyWeapons</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="MultibarrelWeapons"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="MultibarrelWeapons"]/prerequisites</xpath>
+        <value>
           <li MayRequire="vanillaexpanded.vwe">VWE_HeavyWeapons</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="MultibarrelWeapons"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequire="vanillaexpanded.vwe">VWE_HeavyWeapons</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -4660,54 +4708,63 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]/prerequisites/li[text()="Cruesoe_Carpentry"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]/prerequisites</xpath>
-      <value>
-        <li>Cruesoe_Carpentry</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]/prerequisites</xpath>
+        <value>
           <li>Cruesoe_Carpentry</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Cruesoe_Carpentry</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]/prerequisites/li[text()="VFET_Construction"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]/prerequisites</xpath>
-      <value>
-        <li>VFET_Construction</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]/prerequisites</xpath>
+        <value>
           <li>VFET_Construction</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]</xpath>
+        <value>
+          <prerequisites>
+            <li>VFET_Construction</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="Pemmican"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="Pemmican"]/prerequisites/li[text()="VFET_Agriculture"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="Pemmican"]/prerequisites</xpath>
-      <value>
-        <li>VFET_Agriculture</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="Pemmican"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Pemmican"]/prerequisites</xpath>
+        <value>
           <li>VFET_Agriculture</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Pemmican"]</xpath>
+        <value>
+          <prerequisites>
+            <li>VFET_Agriculture</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -4717,20 +4774,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="PlateArmor"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="PlateArmor"]/prerequisites/li[text()="Cruesoe_TailorBench"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="PlateArmor"]/prerequisites</xpath>
-      <value>
-        <li>Cruesoe_TailorBench</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="PlateArmor"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="PlateArmor"]/prerequisites</xpath>
+        <value>
           <li>Cruesoe_TailorBench</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="PlateArmor"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Cruesoe_TailorBench</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -4749,54 +4809,63 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="PsychoidBrewing"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="PsychoidBrewing"]/prerequisites/li[text()="VFET_Agriculture"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="PsychoidBrewing"]/prerequisites</xpath>
-      <value>
-        <li>VFET_Agriculture</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="PsychoidBrewing"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="PsychoidBrewing"]/prerequisites</xpath>
+        <value>
           <li>VFET_Agriculture</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="PsychoidBrewing"]</xpath>
+        <value>
+          <prerequisites>
+            <li>VFET_Agriculture</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/prerequisites/li[text()="VFET_Bow"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/prerequisites</xpath>
-      <value>
-        <li>VFET_Bow</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/prerequisites</xpath>
+        <value>
           <li>VFET_Bow</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]</xpath>
+        <value>
+          <prerequisites>
+            <li>VFET_Bow</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/prerequisites/li[text()="Cruesoe_PrimitiveWeapons"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/prerequisites</xpath>
-      <value>
-        <li>Cruesoe_PrimitiveWeapons</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/prerequisites</xpath>
+        <value>
           <li>Cruesoe_PrimitiveWeapons</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Cruesoe_PrimitiveWeapons</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -4812,54 +4881,63 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="RocketswarmLauncher"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="RocketswarmLauncher"]/prerequisites/li[text()="Cruesoe_HeavyRocketLaunchers"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="RocketswarmLauncher"]/prerequisites</xpath>
-      <value>
-        <li>Cruesoe_HeavyRocketLaunchers</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="RocketswarmLauncher"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="RocketswarmLauncher"]/prerequisites</xpath>
+        <value>
           <li>Cruesoe_HeavyRocketLaunchers</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="RocketswarmLauncher"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Cruesoe_HeavyRocketLaunchers</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="RocketswarmLauncher"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="RocketswarmLauncher"]/prerequisites/li[text()="HeavyTurrets"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="RocketswarmLauncher"]/prerequisites</xpath>
-      <value>
-        <li>HeavyTurrets</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="RocketswarmLauncher"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="RocketswarmLauncher"]/prerequisites</xpath>
+        <value>
           <li>HeavyTurrets</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="RocketswarmLauncher"]</xpath>
+        <value>
+          <prerequisites>
+            <li>HeavyTurrets</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="Smithing"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="Smithing"]/prerequisites/li[text()="Cruesoe_BasicFurniture"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="Smithing"]/prerequisites</xpath>
-      <value>
-        <li>Cruesoe_BasicFurniture</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="Smithing"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Smithing"]/prerequisites</xpath>
+        <value>
           <li>Cruesoe_BasicFurniture</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Smithing"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Cruesoe_BasicFurniture</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -4878,20 +4956,23 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="Stonecutting"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="Stonecutting"]/prerequisites/li[text()="Cruesoe_BasicFurniture"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="Stonecutting"]/prerequisites</xpath>
-      <value>
-        <li>Cruesoe_BasicFurniture</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="Stonecutting"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Stonecutting"]/prerequisites</xpath>
+        <value>
           <li>Cruesoe_BasicFurniture</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="Stonecutting"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Cruesoe_BasicFurniture</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -4922,20 +5003,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="TransportPod"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="TransportPod"]/prerequisites/li[text()="VVE_AerialVehicles"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="TransportPod"]/prerequisites</xpath>
-      <value>
-        <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_AerialVehicles</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="TransportPod"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="TransportPod"]/prerequisites</xpath>
+        <value>
           <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_AerialVehicles</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="TransportPod"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_AerialVehicles</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -4951,20 +5035,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="TreeSowing"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="TreeSowing"]/prerequisites/li[text()="VFET_Agriculture"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="TreeSowing"]/prerequisites</xpath>
-      <value>
-        <li>VFET_Agriculture</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="TreeSowing"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="TreeSowing"]/prerequisites</xpath>
+        <value>
           <li>VFET_Agriculture</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="TreeSowing"]</xpath>
+        <value>
+          <prerequisites>
+            <li>VFET_Agriculture</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -4974,20 +5061,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/*[defName="VFET_Culture"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/*[defName="VFET_Culture"]/prerequisites/li[text()="VFET_Agriculture"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/*[defName="VFET_Culture"]/prerequisites</xpath>
-      <value>
-        <li>VFET_Agriculture</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/*[defName="VFET_Culture"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/*[defName="VFET_Culture"]/prerequisites</xpath>
+        <value>
           <li>VFET_Agriculture</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/*[defName="VFET_Culture"]</xpath>
+        <value>
+          <prerequisites>
+            <li>VFET_Agriculture</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -4997,20 +5087,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/*[defName="VFET_Tribalwear"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/*[defName="VFET_Tribalwear"]/prerequisites/li[text()="VFET_Tribalwear"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/*[defName="VFET_Tribalwear"]/prerequisites</xpath>
-      <value>
-        <li>VFET_Tribalwear</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/*[defName="VFET_Tribalwear"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/*[defName="VFET_Tribalwear"]/prerequisites</xpath>
+        <value>
           <li>VFET_Tribalwear</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/*[defName="VFET_Tribalwear"]</xpath>
+        <value>
+          <prerequisites>
+            <li>VFET_Tribalwear</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
 </Patch>

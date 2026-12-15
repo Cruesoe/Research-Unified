@@ -51,20 +51,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="VBE_LiquorBrewing"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="VBE_LiquorBrewing"]/prerequisites/li[text()="Cruesoe_LavishMeals"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="VBE_LiquorBrewing"]/prerequisites</xpath>
-      <value>
-        <li>Cruesoe_LavishMeals</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="VBE_LiquorBrewing"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="VBE_LiquorBrewing"]/prerequisites</xpath>
+        <value>
           <li>Cruesoe_LavishMeals</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="VBE_LiquorBrewing"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Cruesoe_LavishMeals</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
 </Patch>

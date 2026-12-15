@@ -1713,20 +1713,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Alchemy"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Alchemy"]/prerequisites/li[text()="ComplexFurniture"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Alchemy"]/prerequisites</xpath>
-      <value>
-        <li>ComplexFurniture</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Alchemy"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Alchemy"]/prerequisites</xpath>
+        <value>
           <li>ComplexFurniture</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Alchemy"]</xpath>
+        <value>
+          <prerequisites>
+            <li>ComplexFurniture</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -1736,20 +1739,23 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Matchlocks"]/prerequisites</xpath>
-    <match Class="PatchOperationAdd">
+    <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Matchlocks"]/prerequisites/li[text()="Cruesoe_Cannon"]</xpath>
+    <nomatch Class="PatchOperationConditional">
       <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Matchlocks"]/prerequisites</xpath>
-      <value>
-        <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_Cannon</li>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Matchlocks"]</xpath>
-      <value>
-        <prerequisites>
+      <match Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Matchlocks"]/prerequisites</xpath>
+        <value>
           <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_Cannon</li>
-        </prerequisites>
-      </value>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Matchlocks"]</xpath>
+        <value>
+          <prerequisites>
+            <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_Cannon</li>
+          </prerequisites>
+        </value>
+      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
