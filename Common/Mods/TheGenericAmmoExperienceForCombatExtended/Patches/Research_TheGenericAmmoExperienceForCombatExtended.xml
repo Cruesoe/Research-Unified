@@ -5,13 +5,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Autoloaders"]/researchViewX</xpath>
       <value>
-        <researchViewX>33</researchViewX>
+        <researchViewX>22</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Autoloaders"]</xpath>
       <value>
-        <researchViewX>33</researchViewX>
+        <researchViewX>22</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -20,13 +20,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Autoloaders"]/researchViewY</xpath>
       <value>
-        <researchViewY>0.7</researchViewY>
+        <researchViewY>2.8</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Autoloaders"]</xpath>
       <value>
-        <researchViewY>0.7</researchViewY>
+        <researchViewY>2.8</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -65,13 +65,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Plosives"]/researchViewY</xpath>
       <value>
-        <researchViewY>1.4</researchViewY>
+        <researchViewY>5.6</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Plosives"]</xpath>
       <value>
-        <researchViewY>1.4</researchViewY>
+        <researchViewY>5.6</researchViewY>
       </value>
     </nomatch>
   </Operation>

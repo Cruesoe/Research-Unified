@@ -5,13 +5,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_AmmoFeeder"]/researchViewX</xpath>
       <value>
-        <researchViewX>25</researchViewX>
+        <researchViewX>17</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_AmmoFeeder"]</xpath>
       <value>
-        <researchViewX>25</researchViewX>
+        <researchViewX>17</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -20,13 +20,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_AmmoFeeder"]/researchViewY</xpath>
       <value>
-        <researchViewY>8.4</researchViewY>
+        <researchViewY>1.4</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_AmmoFeeder"]</xpath>
       <value>
-        <researchViewY>8.4</researchViewY>
+        <researchViewY>1.4</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -50,13 +50,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_BallisticGelProduction"]/researchViewX</xpath>
       <value>
-        <researchViewX>21</researchViewX>
+        <researchViewX>14</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_BallisticGelProduction"]</xpath>
       <value>
-        <researchViewX>21</researchViewX>
+        <researchViewX>14</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -65,13 +65,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_BallisticGelProduction"]/researchViewY</xpath>
       <value>
-        <researchViewY>8.4</researchViewY>
+        <researchViewY>3.5</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_BallisticGelProduction"]</xpath>
       <value>
-        <researchViewY>8.4</researchViewY>
+        <researchViewY>3.5</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -95,13 +95,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_SimpleCombatImplants"]/researchViewX</xpath>
       <value>
-        <researchViewX>29</researchViewX>
+        <researchViewX>19</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_SimpleCombatImplants"]</xpath>
       <value>
-        <researchViewX>29</researchViewX>
+        <researchViewX>19</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -110,13 +110,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_SimpleCombatImplants"]/researchViewY</xpath>
       <value>
-        <researchViewY>3.5</researchViewY>
+        <researchViewY>0</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_SimpleCombatImplants"]</xpath>
       <value>
-        <researchViewY>3.5</researchViewY>
+        <researchViewY>0</researchViewY>
       </value>
     </nomatch>
   </Operation>

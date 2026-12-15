@@ -8,18 +8,4 @@
       </recipeUsers>
     </value>
   </Operation>
-  <Operation Class="PatchOperationFindMod">
-    <mods>
-      <li>Combat Extended</li>
-    </mods>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/ResearchProjectDef[defName="Cruesoe_TargetedChargeWeapons"]/prerequisites</xpath>
-      <value>
-        <prerequisites>
-          <li>CE_AdvancedLaunchers</li>
-          <li>ChargedShot</li>
-        </prerequisites>
-      </value>
-    </match>
-  </Operation>
 </Patch>
