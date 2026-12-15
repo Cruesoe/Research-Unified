@@ -1,0 +1,1324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="CentipedeBlaster"]/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/RecipeDef[defName="CentipedeBlaster"]/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs">Cruesoe_UltraCombatMechs</researchPrerequisite>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/RecipeDef[defName="CentipedeBlaster"]</xpath>
+      <value>
+        <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs">Cruesoe_UltraCombatMechs</researchPrerequisite>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="CentipedeBlaster"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/RecipeDef[defName="CentipedeBlaster"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="ludeon.rimworld.biotech">UltraMechtech</li>
+          <li>ChargedShot</li>
+          <li MayRequire="ludeon.rimworld.biotech">Cruesoe_HeavyCombatMechs</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/RecipeDef[defName="CentipedeBlaster"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="ludeon.rimworld.biotech">UltraMechtech</li>
+          <li>ChargedShot</li>
+          <li MayRequire="ludeon.rimworld.biotech">Cruesoe_HeavyCombatMechs</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="CentipedeBurner"]/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/RecipeDef[defName="CentipedeBurner"]/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_HeavyCombatMechs</researchPrerequisite>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/RecipeDef[defName="CentipedeBurner"]</xpath>
+      <value>
+        <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_HeavyCombatMechs</researchPrerequisite>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="CentipedeGunner"]/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/RecipeDef[defName="CentipedeGunner"]/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_HeavyCombatMechs</researchPrerequisite>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/RecipeDef[defName="CentipedeGunner"]</xpath>
+      <value>
+        <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_HeavyCombatMechs</researchPrerequisite>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="Diabolus"]/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/RecipeDef[defName="Diabolus"]/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_HeavyCombatMechs</researchPrerequisite>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/RecipeDef[defName="Diabolus"]</xpath>
+      <value>
+        <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_HeavyCombatMechs</researchPrerequisite>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="Fabricor"]/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/RecipeDef[defName="Fabricor"]/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_AdvancedLaborMechs</researchPrerequisite>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/RecipeDef[defName="Fabricor"]</xpath>
+      <value>
+        <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_AdvancedLaborMechs</researchPrerequisite>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="Legionary"]/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/RecipeDef[defName="Legionary"]/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs">Cruesoe_UltraCombatMechs</researchPrerequisite>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/RecipeDef[defName="Legionary"]</xpath>
+      <value>
+        <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs">Cruesoe_UltraCombatMechs</researchPrerequisite>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="Make_BabyFood"]/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/RecipeDef[defName="Make_BabyFood"]/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Fire</researchPrerequisite>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/RecipeDef[defName="Make_BabyFood"]</xpath>
+      <value>
+        <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Fire</researchPrerequisite>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="Make_BabyFoodBulk"]/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/RecipeDef[defName="Make_BabyFoodBulk"]/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Fire</researchPrerequisite>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/RecipeDef[defName="Make_BabyFoodBulk"]</xpath>
+      <value>
+        <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Fire</researchPrerequisite>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="Paramedic"]/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/RecipeDef[defName="Paramedic"]/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_AdvancedLaborMechs</researchPrerequisite>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/RecipeDef[defName="Paramedic"]</xpath>
+      <value>
+        <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_AdvancedLaborMechs</researchPrerequisite>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="Pikeman"]/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/RecipeDef[defName="Pikeman"]/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs">Cruesoe_RangedMechs</researchPrerequisite>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/RecipeDef[defName="Pikeman"]</xpath>
+      <value>
+        <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs">Cruesoe_RangedMechs</researchPrerequisite>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="Scorcher"]/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/RecipeDef[defName="Scorcher"]/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,ludeon.rimworld.odyssey,sarg.alphamechs">Cruesoe_FrontLineMechs</researchPrerequisite>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/RecipeDef[defName="Scorcher"]</xpath>
+      <value>
+        <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,ludeon.rimworld.odyssey,sarg.alphamechs">Cruesoe_FrontLineMechs</researchPrerequisite>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="Tesseron"]/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/RecipeDef[defName="Tesseron"]/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs">Cruesoe_UltraCombatMechs</researchPrerequisite>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/RecipeDef[defName="Tesseron"]</xpath>
+      <value>
+        <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs">Cruesoe_UltraCombatMechs</researchPrerequisite>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="Tunneler"]/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/RecipeDef[defName="Tunneler"]/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,pal5k.logisticsmechanoid">Cruesoe_HeavyLaborMechs</researchPrerequisite>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/RecipeDef[defName="Tunneler"]</xpath>
+      <value>
+        <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,pal5k.logisticsmechanoid">Cruesoe_HeavyLaborMechs</researchPrerequisite>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="Warqueen"]/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/RecipeDef[defName="Warqueen"]/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs">Cruesoe_UltraCombatMechs</researchPrerequisite>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/RecipeDef[defName="Warqueen"]</xpath>
+      <value>
+        <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs">Cruesoe_UltraCombatMechs</researchPrerequisite>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Apparel_AirwireHeadset"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Apparel_AirwireHeadset"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="Apparel_AirwireHeadset"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_MechanitorGear</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Apparel_AirwireHeadset"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_MechanitorGear</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Apparel_AirwireHeadset"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_MechanitorGear</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Apparel_ArmorHelmetMechCommander"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Apparel_ArmorHelmetMechCommander"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="Apparel_ArmorHelmetMechCommander"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_EliteMechanitorGear</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Apparel_ArmorHelmetMechCommander"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_EliteMechanitorGear</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Apparel_ArmorHelmetMechCommander"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_EliteMechanitorGear</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Apparel_ArmorHelmetMechlordHelmet"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Apparel_ArmorHelmetMechlordHelmet"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="Apparel_ArmorHelmetMechlordHelmet"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs">Cruesoe_UltraMechanitorGear</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Apparel_ArmorHelmetMechlordHelmet"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs">Cruesoe_UltraMechanitorGear</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Apparel_ArmorHelmetMechlordHelmet"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs">Cruesoe_UltraMechanitorGear</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Apparel_ArrayHeadset"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Apparel_ArrayHeadset"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="Apparel_ArrayHeadset"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_AdvancedMechanitorGear</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Apparel_ArrayHeadset"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_AdvancedMechanitorGear</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Apparel_ArrayHeadset"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_AdvancedMechanitorGear</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Apparel_GasMask"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Apparel_GasMask"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="Apparel_GasMask"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_GasMask</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Apparel_GasMask"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_GasMask</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Apparel_GasMask"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_GasMask</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Apparel_IntegratorHeadset"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Apparel_IntegratorHeadset"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="Apparel_IntegratorHeadset"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_EliteMechanitorGear</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Apparel_IntegratorHeadset"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_EliteMechanitorGear</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Apparel_IntegratorHeadset"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_EliteMechanitorGear</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Apparel_KidHelmet"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Apparel_KidHelmet"]/recipeMaker/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="Apparel_KidHelmet"]/recipeMaker/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>ComplexClothing</li>
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Apparel_KidHelmet"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>ComplexClothing</li>
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Apparel_KidHelmet"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisites Inherit="False">
+            <li>ComplexClothing</li>
+            <li>Smithing</li>
+          </researchPrerequisites>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Apparel_KidRomper"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Apparel_KidRomper"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="Apparel_KidRomper"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Apparel_KidRomper"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Apparel_KidRomper"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Apparel_MechlordSuit"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Apparel_MechlordSuit"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="Apparel_MechlordSuit"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs">Cruesoe_UltraMechanitorGear</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Apparel_MechlordSuit"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs">Cruesoe_UltraMechanitorGear</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Apparel_MechlordSuit"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs">Cruesoe_UltraMechanitorGear</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Apparel_PackBandwidth"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Apparel_PackBandwidth"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="Apparel_PackBandwidth"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_AdvancedMechanitorGear</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Apparel_PackBandwidth"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_AdvancedMechanitorGear</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Apparel_PackBandwidth"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_AdvancedMechanitorGear</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Apparel_PackControl"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Apparel_PackControl"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="Apparel_PackControl"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_MechanitorGear</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Apparel_PackControl"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_MechanitorGear</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Apparel_PackControl"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_MechanitorGear</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Apparel_PackTox"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Apparel_PackTox"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="Apparel_PackTox"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,vanillaracesexpanded.waster">Cruesoe_ToxWeapons</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Apparel_PackTox"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,vanillaracesexpanded.waster">Cruesoe_ToxWeapons</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Apparel_PackTox"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,vanillaracesexpanded.waster">Cruesoe_ToxWeapons</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Apparel_Sash"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Apparel_Sash"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="Apparel_Sash"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Apparel_Sash"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Apparel_Sash"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="BabyDecoration"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="BabyDecoration"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="ludeon.rimworld.biotech">Cruesoe_Nursery</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="BabyDecoration"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="ludeon.rimworld.biotech">Cruesoe_Nursery</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="BandNode"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="BandNode"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="ludeon.rimworld.biotech">Cruesoe_AdvancedMechanitorGear</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="BandNode"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="ludeon.rimworld.biotech">Cruesoe_AdvancedMechanitorGear</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="ControlSublink"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ControlSublink"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ControlSublink"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_MechanitorGear</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ControlSublink"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_MechanitorGear</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="ControlSublink"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_MechanitorGear</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="ControlSublink"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ControlSublink"]/recipeMaker/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ControlSublink"]/recipeMaker/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ludeon.rimworld.biotech">BasicMechtech</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ControlSublink"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ludeon.rimworld.biotech">BasicMechtech</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="ControlSublink"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisites Inherit="False">
+            <li MayRequire="ludeon.rimworld.biotech">BasicMechtech</li>
+          </researchPrerequisites>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="ControlSublinkHigh"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ControlSublinkHigh"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="ControlSublinkHigh"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_AdvancedMechanitorGear</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ControlSublinkHigh"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_AdvancedMechanitorGear</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="ControlSublinkHigh"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_AdvancedMechanitorGear</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Crib"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="Crib"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="ludeon.rimworld.biotech">Cruesoe_Nursery</li>
+          <li>Cruesoe_BasicFurniture</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Crib"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="ludeon.rimworld.biotech">Cruesoe_Nursery</li>
+          <li>Cruesoe_BasicFurniture</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Flamebow"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Flamebow"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="Flamebow"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_Flamebow</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Flamebow"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_Flamebow</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Flamebow"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_Flamebow</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Gun_ToxbombLauncher"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Gun_ToxbombLauncher"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="Gun_ToxbombLauncher"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,vanillaracesexpanded.waster">Cruesoe_ToxWeapons</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Gun_ToxbombLauncher"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,vanillaracesexpanded.waster">Cruesoe_ToxWeapons</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Gun_ToxbombLauncher"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,vanillaracesexpanded.waster">Cruesoe_ToxWeapons</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Gun_ToxbombLauncher"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Gun_ToxbombLauncher"]/recipeMaker/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="Gun_ToxbombLauncher"]/recipeMaker/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Cruesoe_IncendiaryLauncher</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Gun_ToxbombLauncher"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Cruesoe_IncendiaryLauncher</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Gun_ToxbombLauncher"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisites Inherit="False">
+            <li>Cruesoe_IncendiaryLauncher</li>
+          </researchPrerequisites>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="MechBooster"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="MechBooster"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="ludeon.rimworld.biotech">Cruesoe_MechBooster</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="MechBooster"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="ludeon.rimworld.biotech">Cruesoe_MechBooster</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="MechFormfeeder"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="MechFormfeeder"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="MechFormfeeder"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_BasicMechanitorImplants</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="MechFormfeeder"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_BasicMechanitorImplants</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="MechFormfeeder"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_BasicMechanitorImplants</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="MechFormfeeder"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="MechFormfeeder"]/recipeMaker/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="MechFormfeeder"]/recipeMaker/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ludeon.rimworld.biotech">BasicMechtech</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="MechFormfeeder"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ludeon.rimworld.biotech">BasicMechtech</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="MechFormfeeder"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisites Inherit="False">
+            <li MayRequire="ludeon.rimworld.biotech">BasicMechtech</li>
+          </researchPrerequisites>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="RemoteRepairer"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="RemoteRepairer"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="RemoteRepairer"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_RemoteMechlinkUpgrades</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="RemoteRepairer"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_RemoteMechlinkUpgrades</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="RemoteRepairer"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_RemoteMechlinkUpgrades</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="RemoteShielder"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="RemoteShielder"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="RemoteShielder"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_RemoteMechlinkUpgrades</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="RemoteShielder"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_RemoteMechlinkUpgrades</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="RemoteShielder"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="ludeon.rimworld.biotech">Cruesoe_RemoteMechlinkUpgrades</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="RepairProbe"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="RepairProbe"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="RepairProbe"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs">Cruesoe_UltraMechanitorGear</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="RepairProbe"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs">Cruesoe_UltraMechanitorGear</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="RepairProbe"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs">Cruesoe_UltraMechanitorGear</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Shell_Toxic"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Shell_Toxic"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="Shell_Toxic"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_MortarShells</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Shell_Toxic"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_MortarShells</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Shell_Toxic"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_MortarShells</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Shell_Toxic"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Shell_Toxic"]/recipeMaker/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="Shell_Toxic"]/recipeMaker/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ludeon.rimworld.biotech">ToxGas</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Shell_Toxic"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ludeon.rimworld.biotech">ToxGas</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Shell_Toxic"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisites Inherit="False">
+            <li MayRequire="ludeon.rimworld.biotech">ToxGas</li>
+          </researchPrerequisites>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="ToyBox"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="ToyBox"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="ludeon.rimworld.biotech">Cruesoe_Nursery</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="ToyBox"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="ludeon.rimworld.biotech">Cruesoe_Nursery</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/prerequisites/li[text()="Electricity"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/prerequisites/li[text()="Electricity"]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/prerequisites</xpath>
+      <value>
+        <li>MicroelectronicsBasics</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+      <value>
+        <prerequisites>
+          <li>MicroelectronicsBasics</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/prerequisites</xpath>
+      <value>
+        <li MayRequire="vanillaquestsexpanded.dronefactory">VQE_Dronetech</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+      <value>
+        <prerequisites>
+          <li MayRequire="vanillaquestsexpanded.dronefactory">VQE_Dronetech</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/techLevel</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/techLevel</xpath>
+      <value>
+        <techLevel>Spacer</techLevel>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+      <value>
+        <techLevel>Spacer</techLevel>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]/baseCost</xpath>
+      <value>
+        <baseCost>3000</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="BasicMechtech"]</xpath>
+      <value>
+        <baseCost>3000</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="HighMechtech"]/prerequisites/li[text()="MultiAnalyzer"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/ResearchProjectDef[defName="HighMechtech"]/prerequisites/li[text()="MultiAnalyzer"]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="HighMechtech"]/techLevel</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="HighMechtech"]/techLevel</xpath>
+      <value>
+        <techLevel>Spacer</techLevel>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="HighMechtech"]</xpath>
+      <value>
+        <techLevel>Spacer</techLevel>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="HighMechtech"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="HighMechtech"]/baseCost</xpath>
+      <value>
+        <baseCost>8000</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="HighMechtech"]</xpath>
+      <value>
+        <baseCost>8000</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="StandardMechtech"]/techLevel</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="StandardMechtech"]/techLevel</xpath>
+      <value>
+        <techLevel>Spacer</techLevel>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="StandardMechtech"]</xpath>
+      <value>
+        <techLevel>Spacer</techLevel>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="StandardMechtech"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="StandardMechtech"]/baseCost</xpath>
+      <value>
+        <baseCost>5000</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="StandardMechtech"]</xpath>
+      <value>
+        <baseCost>5000</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="ToxFiltration"]/hiddenPrerequisites/li[text()="Prosthetics"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/ResearchProjectDef[defName="ToxFiltration"]/hiddenPrerequisites/li[text()="Prosthetics"]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="ToxFiltration"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="ToxFiltration"]/baseCost</xpath>
+      <value>
+        <baseCost>500</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="ToxFiltration"]</xpath>
+      <value>
+        <baseCost>500</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="UltraMechtech"]/prerequisites/li[text()="Fabrication"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/ResearchProjectDef[defName="UltraMechtech"]/prerequisites/li[text()="Fabrication"]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="UltraMechtech"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="UltraMechtech"]/baseCost</xpath>
+      <value>
+        <baseCost>8000</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="UltraMechtech"]</xpath>
+      <value>
+        <baseCost>8000</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

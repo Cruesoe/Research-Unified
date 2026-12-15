@@ -1,0 +1,1420 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_AilmentsShelf"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEM2_AilmentsShelf"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_BasicStorage</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_AilmentsShelf"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_BasicStorage</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_Cap"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_Cap"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_Cap"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_Cap"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_Cap"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_Chaperon"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_Chaperon"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_Chaperon"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_Chaperon"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_Chaperon"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_DameDress"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_DameDress"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_DameDress"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">RoyalApparel</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_DameDress"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">RoyalApparel</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_DameDress"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="ludeon.rimworld.royalty">RoyalApparel</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_DameHat"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_DameHat"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_DameHat"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">RoyalApparel</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_DameHat"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">RoyalApparel</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_DameHat"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="ludeon.rimworld.royalty">RoyalApparel</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_HeavyLeatherArmor"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_HeavyLeatherArmor"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_HeavyLeatherArmor"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_LeatherArmor</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_HeavyLeatherArmor"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_LeatherArmor</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_HeavyLeatherArmor"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_LeatherArmor</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_HeavyLeatherHelmet"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_HeavyLeatherHelmet"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_HeavyLeatherHelmet"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_LeatherArmor</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_HeavyLeatherHelmet"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_LeatherArmor</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_HeavyLeatherHelmet"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_LeatherArmor</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_JesterHat"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_JesterHat"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_JesterHat"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">NobleApparel</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_JesterHat"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">NobleApparel</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_JesterHat"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="ludeon.rimworld.royalty">NobleApparel</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_JesterOutfit"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_JesterOutfit"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_JesterOutfit"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">NobleApparel</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_JesterOutfit"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">NobleApparel</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_JesterOutfit"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="ludeon.rimworld.royalty">NobleApparel</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_KingsCrown"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_KingsCrown"]/recipeMaker/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_KingsCrown"]/recipeMaker/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ludeon.rimworld.royalty">RoyalApparel</li>
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_KingsCrown"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ludeon.rimworld.royalty">RoyalApparel</li>
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_KingsCrown"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisites Inherit="False">
+            <li MayRequire="ludeon.rimworld.royalty">RoyalApparel</li>
+            <li>Smithing</li>
+          </researchPrerequisites>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_KingsRobes"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_KingsRobes"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_KingsRobes"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">RoyalApparel</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_KingsRobes"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">RoyalApparel</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_KingsRobes"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="ludeon.rimworld.royalty">RoyalApparel</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_LeatherArmor"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_LeatherArmor"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_LeatherArmor"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_LeatherArmor</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_LeatherArmor"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_LeatherArmor</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_LeatherArmor"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_LeatherArmor</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_LeatherHelmet"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_LeatherHelmet"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_LeatherHelmet"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_LeatherArmor</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_LeatherHelmet"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_LeatherArmor</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_LeatherHelmet"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_LeatherArmor</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_Mantle"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_Mantle"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_Mantle"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_Mantle"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_Mantle"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_PaddedArmor"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_PaddedArmor"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_PaddedArmor"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_PaddedArmor"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_PaddedArmor"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_PaddedHelmet"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_PaddedHelmet"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_PaddedHelmet"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_PaddedHelmet"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_PaddedHelmet"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_PlagueMask"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_PlagueMask"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_PlagueMask"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_PlagueMask"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_PlagueMask"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_TorchBelt"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_TorchBelt"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_TorchBelt"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Weapons</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_TorchBelt"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Weapons</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_TorchBelt"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Weapons</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_TorchBelt"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_TorchBelt"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Weapons</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_TorchBelt"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Weapons</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_ArtToolStand"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEM2_ArtToolStand"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>Cruesoe_SculptingBench</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_ArtToolStand"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>Cruesoe_SculptingBench</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_CarvingBoard"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEM2_CarvingBoard"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>Cruesoe_ButcherTable</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_CarvingBoard"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>Cruesoe_ButcherTable</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_ChiselRack"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEM2_ChiselRack"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_ChiselRack"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_CleaverRack"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEM2_CleaverRack"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>Cruesoe_ButcherTable</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_CleaverRack"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>Cruesoe_ButcherTable</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_DoubleFurBed"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEM2_DoubleFurBed"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ClothBeds</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_DoubleFurBed"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ClothBeds</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_ForgeBellows"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEM2_ForgeBellows"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>Smithing</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_ForgeBellows"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>Smithing</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_FurBed"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEM2_FurBed"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ClothBeds</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_FurBed"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ClothBeds</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Gun_Arquebus"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_Gun_Arquebus"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Gun_Arquebus"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_MatchlockGuns</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Gun_Arquebus"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_MatchlockGuns</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Gun_Arquebus"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_MatchlockGuns</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Gun_Flintlock"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_Gun_Flintlock"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Gun_Flintlock"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_Flintlock</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Gun_Flintlock"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_Flintlock</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Gun_Flintlock"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_Flintlock</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Gun_Musket"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_Gun_Musket"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Gun_Musket"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_MatchlockGuns</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Gun_Musket"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_MatchlockGuns</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Gun_Musket"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_MatchlockGuns</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_LeatherBoilpot"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEM2_LeatherBoilpot"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_TailorBench</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_LeatherBoilpot"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_TailorBench</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_MannequinStand"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEM2_MannequinStand"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>ComplexClothing</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_MannequinStand"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>ComplexClothing</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Claymore"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Claymore"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Claymore"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_GreatSwords</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Claymore"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_GreatSwords</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Claymore"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_GreatSwords</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_DaneAxe"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_DaneAxe"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_DaneAxe"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.medieval2,vanillaexpanded.vwe">Cruesoe_GreatAxes</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_DaneAxe"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.medieval2,vanillaexpanded.vwe">Cruesoe_GreatAxes</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_DaneAxe"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.medieval2,vanillaexpanded.vwe">Cruesoe_GreatAxes</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_DaneAxe"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_DaneAxe"]/recipeMaker/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_DaneAxe"]/recipeMaker/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Cruesoe_Axes</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_DaneAxe"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Cruesoe_Axes</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_DaneAxe"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisites Inherit="False">
+            <li>Cruesoe_Axes</li>
+          </researchPrerequisites>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Flail"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Flail"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Flail"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vfe.medieval2,vanillaexpanded.vwe">Cruesoe_HeavyMaces</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Flail"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vfe.medieval2,vanillaexpanded.vwe">Cruesoe_HeavyMaces</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Flail"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vfe.medieval2,vanillaexpanded.vwe">Cruesoe_HeavyMaces</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Halberd"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Halberd"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Halberd"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_WarAxes</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Halberd"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_WarAxes</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Halberd"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_WarAxes</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Halberd"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Halberd"]/recipeMaker/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Halberd"]/recipeMaker/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Cruesoe_SmithedBlades</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Halberd"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Cruesoe_SmithedBlades</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Halberd"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisites Inherit="False">
+            <li>Cruesoe_SmithedBlades</li>
+          </researchPrerequisites>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_HeavyMace"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_HeavyMace"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_HeavyMace"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vfe.medieval2,vanillaexpanded.vwe">Cruesoe_HeavyMaces</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_HeavyMace"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vfe.medieval2,vanillaexpanded.vwe">Cruesoe_HeavyMaces</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_HeavyMace"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vfe.medieval2,vanillaexpanded.vwe">Cruesoe_HeavyMaces</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Pike"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Pike"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Pike"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_MedievalWeapons</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Pike"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_MedievalWeapons</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Pike"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_MedievalWeapons</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Pike"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Pike"]/recipeMaker/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Pike"]/recipeMaker/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Cruesoe_SmithedBlades</li>
+                <li>Cruesoe_Axes</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Pike"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Cruesoe_SmithedBlades</li>
+                <li>Cruesoe_Axes</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Pike"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisites Inherit="False">
+            <li>Cruesoe_SmithedBlades</li>
+            <li>Cruesoe_Axes</li>
+          </researchPrerequisites>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Shortsword"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Shortsword"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Shortsword"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_MedievalWeapons</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Shortsword"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_MedievalWeapons</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_MeleeWeapon_Shortsword"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_MedievalWeapons</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_NotesStack"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEM2_NotesStack"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>Cruesoe_ResearchBench</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_NotesStack"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>Cruesoe_ResearchBench</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_ResearchBoard"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEM2_ResearchBoard"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>Cruesoe_ResearchBench</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_ResearchBoard"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>Cruesoe_ResearchBench</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_StoneClamp"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEM2_StoneClamp"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_StoneClamp"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_StonePolisher"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEM2_StonePolisher"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>Cruesoe_SculptingBench</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_StonePolisher"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>Cruesoe_SculptingBench</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_SurgicalTools"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEM2_SurgicalTools"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>ComplexFurniture</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_SurgicalTools"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>ComplexFurniture</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_TailoringLoom"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEM2_TailoringLoom"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>ComplexClothing</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_TailoringLoom"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ComplexWorkshops</li>
+          <li>ComplexClothing</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_ThrowingAxe"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_ThrowingAxe"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_ThrowingAxe"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_PrimitiveWeapons</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_ThrowingAxe"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_PrimitiveWeapons</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_ThrowingAxe"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_PrimitiveWeapons</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Turret_WallMountedArquebus"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Turret_WallMountedArquebus"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_MatchlockGuns</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Turret_WallMountedArquebus"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vfe.medieval2">Cruesoe_MatchlockGuns</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEM2_Warbow"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEM2_Warbow"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Warbow"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.medieval2,vanillaexpanded.vwe">Cruesoe_Longbows</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEM2_Warbow"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.medieval2,vanillaexpanded.vwe">Cruesoe_Longbows</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEM2_Warbow"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.medieval2,vanillaexpanded.vwe">Cruesoe_Longbows</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Alchemy"]/prerequisites/li[text()="PsychoidBrewing"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Alchemy"]/prerequisites/li[text()="PsychoidBrewing"]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Alchemy"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Alchemy"]/prerequisites</xpath>
+      <value>
+        <li>ComplexFurniture</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Alchemy"]</xpath>
+      <value>
+        <prerequisites>
+          <li>ComplexFurniture</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Matchlocks"]/prerequisites/li[text()="Smithing"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Matchlocks"]/prerequisites/li[text()="Smithing"]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Matchlocks"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Matchlocks"]/prerequisites</xpath>
+      <value>
+        <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_Cannon</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Matchlocks"]</xpath>
+      <value>
+        <prerequisites>
+          <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_Cannon</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Matchlocks"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Matchlocks"]/baseCost</xpath>
+      <value>
+        <baseCost>500</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Matchlocks"]</xpath>
+      <value>
+        <baseCost>500</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

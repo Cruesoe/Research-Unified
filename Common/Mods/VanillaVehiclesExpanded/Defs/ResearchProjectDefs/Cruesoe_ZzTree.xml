@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>Cruesoe_Aircraft</defName>
+    <label>aircraft</label>
+    <description>Build fast aircraft: a small helicopter that carries more cargo than an off-roader but needs a landing pad, and a fighter plane with minimal cargo capacity, made to engage other aircraft. Aircraft are very easy to notice.</description>
+    <baseCost>2000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>54.78</researchViewX>
+    <researchViewY>8.54</researchViewY>
+    <prerequisites>
+      <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_AerialVehicles</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_ArmedVehicles</defName>
+    <label>armed vehicles</label>
+    <description>Build improvised armed vehicles: a light flame tank with fireproof plating and chemfuel tanks that burns enemies and fortifications, and a farm tractor repurposed to carry a rack of explosive rockets. Neither is fuel-efficient on the world map.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>54.78</researchViewX>
+    <researchViewY>7.32</researchViewY>
+    <prerequisites>
+      <li>MicroelectronicsBasics</li>
+      <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_BasicVehicles</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_ArmoredCars</defName>
+    <label>armored cars</label>
+    <description>Build armored vehicles for troops: lightly armored cars that provide mobile fire support, and armored personnel carriers with hardened armor, good cargo capacity and all-terrain support. Both are weaker in the rear.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>58.59</researchViewX>
+    <researchViewY>7.93</researchViewY>
+    <prerequisites>
+      <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_Cars</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_Boats</defName>
+    <label>boats</label>
+    <description>Build motorized boats: small boats with good cargo capacity but high fuel use, and larger vessels with high cargo capacity, good fuel efficiency and low visibility. Boats have trouble with winter and river currents.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>52.87</researchViewX>
+    <researchViewY>7.32</researchViewY>
+    <prerequisites>
+      <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_BasicVehicles</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_Cars</defName>
+    <label>cars</label>
+    <description>Build automobiles: makeshift cars that are fast but carry only a couple of people, and all-purpose passenger cars with good passenger and cargo capacity and high fuel efficiency. Cars do best on smooth roads.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>56.68</researchViewX>
+    <researchViewY>7.93</researchViewY>
+    <prerequisites>
+      <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_BasicVehicles</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_DropPods</defName>
+    <label>drop pods</label>
+    <description>Build reusable pods: rocket pods fitted with thrusters that move much faster than transport pods, and heavily armored siege pods with a siege gun on top that work as deployable bunkers. Both use a lot of fuel.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>56.68</researchViewX>
+    <researchViewY>9.15</researchViewY>
+    <prerequisites>
+      <li>TransportPod</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_FieldCarrier</defName>
+    <label>field carrier</label>
+    <description>Build a large truck meant to deliver troops and supplies away from the base. It can move well in rough terrain, but the fuel efficiency is low, and passengers in the back will lack protection.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>58.59</researchViewX>
+    <researchViewY>3.66</researchViewY>
+    <prerequisites>
+      <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_ComplexVehicles</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_LightTank</defName>
+    <label>light tank</label>
+    <description>Build a small tank with light armor. It's very cheap and easy to assemble, but very loud and vulnerable in the rear. They aren't very fast or accurate and use a lot of fuel, and are best used in short-range engagements.</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>60.49</researchViewX>
+    <researchViewY>3.66</researchViewY>
+    <prerequisites>
+      <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_FieldCarrier</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_Motorbikes</defName>
+    <label>motorbikes</label>
+    <description>Build motorbikes for a single rider: dirt bikes that cross any terrain but carry no cargo, and motorcycles that carry a little cargo and are fuel-efficient on the world map. Both struggle in snow and winter.</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>52.87</researchViewX>
+    <researchViewY>7.93</researchViewY>
+    <prerequisites>
+      <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_BasicVehicles</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_VansAndBuses</defName>
+    <label>vans and buses</label>
+    <description>Build vehicles that carry many people: minivans and vans with high passenger space, and, with the right mods, passenger buses and light utility jeeps. They do best on paved roads and struggle in hills, snow and winter.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>58.59</researchViewX>
+    <researchViewY>7.32</researchViewY>
+    <prerequisites>
+      <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_Cars</li>
+    </prerequisites>
+  </ResearchProjectDef>
+</Defs>

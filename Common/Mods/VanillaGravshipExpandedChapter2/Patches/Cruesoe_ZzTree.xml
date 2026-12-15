@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VGE_GravshipArmor"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VGE_GravshipArmor"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_Carpentry</li>
+          <li MayRequire="vanillaexpanded.gravship2">VGE_GravshipDefenses</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VGE_GravshipArmor"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_Carpentry</li>
+          <li MayRequire="vanillaexpanded.gravship2">VGE_GravshipDefenses</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

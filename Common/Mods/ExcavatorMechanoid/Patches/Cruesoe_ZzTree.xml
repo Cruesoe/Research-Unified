@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="Driller"]/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/RecipeDef[defName="Driller"]/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite MayRequireAnyOf="bart.em,sarg.alphamechs">Cruesoe_SpecialistLaborMechs</researchPrerequisite>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/RecipeDef[defName="Driller"]</xpath>
+      <value>
+        <researchPrerequisite MayRequireAnyOf="bart.em,sarg.alphamechs">Cruesoe_SpecialistLaborMechs</researchPrerequisite>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

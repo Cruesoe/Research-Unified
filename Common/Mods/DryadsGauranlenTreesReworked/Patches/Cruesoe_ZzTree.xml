@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Dryad_GauranlenShrine_Large"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="Dryad_GauranlenShrine_Large"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Dryad_GauranlenShrine_Large"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Dryad_GauranlenShrine_Small"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="Dryad_GauranlenShrine_Small"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Dryad_GauranlenShrine_Small"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Dryad_VikingShrine"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="Dryad_VikingShrine"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Dryad_VikingShrine"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

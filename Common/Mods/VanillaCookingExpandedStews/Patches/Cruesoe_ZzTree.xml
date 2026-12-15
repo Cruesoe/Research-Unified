@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VCE_StewCooking"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VCE_StewCooking"]/prerequisites</xpath>
+      <value>
+        <li>Cruesoe_LavishMeals</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VCE_StewCooking"]</xpath>
+      <value>
+        <prerequisites>
+          <li>Cruesoe_LavishMeals</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

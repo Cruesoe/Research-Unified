@@ -1,0 +1,590 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VVE_GarageAutoDoor"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VVE_GarageAutoDoor"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_BasicVehicles</li>
+          <li>Cruesoe_Carpentry</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VVE_GarageAutoDoor"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_BasicVehicles</li>
+          <li>Cruesoe_Carpentry</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VVE_GarageAutoDoorLarge"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VVE_GarageAutoDoorLarge"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_BasicVehicles</li>
+          <li>Cruesoe_Carpentry</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VVE_GarageAutoDoorLarge"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_BasicVehicles</li>
+          <li>Cruesoe_Carpentry</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VVE_GarageAutoDoorLargeOpened"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VVE_GarageAutoDoorLargeOpened"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_BasicVehicles</li>
+          <li>Cruesoe_Carpentry</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VVE_GarageAutoDoorLargeOpened"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_BasicVehicles</li>
+          <li>Cruesoe_Carpentry</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VVE_GarageAutoDoorOpened"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VVE_GarageAutoDoorOpened"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_BasicVehicles</li>
+          <li>Cruesoe_Carpentry</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VVE_GarageAutoDoorOpened"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_BasicVehicles</li>
+          <li>Cruesoe_Carpentry</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VVE_GarageDoor"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VVE_GarageDoor"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_BasicVehicles</li>
+          <li>Cruesoe_Carpentry</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VVE_GarageDoor"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_BasicVehicles</li>
+          <li>Cruesoe_Carpentry</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VVE_GarageDoorLarge"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VVE_GarageDoorLarge"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_BasicVehicles</li>
+          <li>Cruesoe_Carpentry</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VVE_GarageDoorLarge"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_BasicVehicles</li>
+          <li>Cruesoe_Carpentry</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VVE_GarageDoorLargeOpened"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VVE_GarageDoorLargeOpened"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_BasicVehicles</li>
+          <li>Cruesoe_Carpentry</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VVE_GarageDoorLargeOpened"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_BasicVehicles</li>
+          <li>Cruesoe_Carpentry</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VVE_GarageDoorOpened"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VVE_GarageDoorOpened"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_BasicVehicles</li>
+          <li>Cruesoe_Carpentry</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VVE_GarageDoorOpened"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_BasicVehicles</li>
+          <li>Cruesoe_Carpentry</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_BangBus_Blueprint"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_BangBus_Blueprint"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_VansAndBuses</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_BangBus_Blueprint"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_VansAndBuses</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Bunsen_Blueprint"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Bunsen_Blueprint"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_ArmedVehicles</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Bunsen_Blueprint"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_ArmedVehicles</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Charley_Blueprint"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Charley_Blueprint"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_Motorbikes</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Charley_Blueprint"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_Motorbikes</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Dinghy_Blueprint"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Dinghy_Blueprint"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_Boats</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Dinghy_Blueprint"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_Boats</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Dirtbike_Blueprint"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Dirtbike_Blueprint"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_Motorbikes</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Dirtbike_Blueprint"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_Motorbikes</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Frog_Blueprint"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Frog_Blueprint"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_DropPods</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Frog_Blueprint"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_DropPods</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Highwayman_Blueprint"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Highwayman_Blueprint"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_ArmoredCars</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Highwayman_Blueprint"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_ArmoredCars</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Mosquito_Blueprint"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Mosquito_Blueprint"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_Aircraft</li>
+          <li>MicroelectronicsBasics</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Mosquito_Blueprint"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_Aircraft</li>
+          <li>MicroelectronicsBasics</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Mule_Blueprint"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Mule_Blueprint"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_ComplexVehicles</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Mule_Blueprint"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_ComplexVehicles</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Roadkill_Blueprint"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Roadkill_Blueprint"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_LightTank</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Roadkill_Blueprint"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_LightTank</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Scytheman_Blueprint"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Scytheman_Blueprint"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_ArmedVehicles</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Scytheman_Blueprint"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_ArmedVehicles</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Snatcher_Blueprint"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Snatcher_Blueprint"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_VansAndBuses</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Snatcher_Blueprint"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_VansAndBuses</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Tango_Blueprint"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Tango_Blueprint"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_ArmoredCars</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Tango_Blueprint"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_ArmoredCars</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Toad_Blueprint"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Toad_Blueprint"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_DropPods</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Toad_Blueprint"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_DropPods</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Traveller_Blueprint"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Traveller_Blueprint"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_Cars</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Traveller_Blueprint"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_Cars</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Trawler_Blueprint"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Trawler_Blueprint"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_Boats</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Trawler_Blueprint"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_Boats</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Wagon_Blueprint"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Wagon_Blueprint"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_Cars</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Wagon_Blueprint"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_Cars</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Warbird_Blueprint"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Warbird_Blueprint"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_Aircraft</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Warbird_Blueprint"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_Aircraft</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Wisent_Blueprint"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Wisent_Blueprint"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_FieldCarrier</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/Vehicles.VehicleBuildDef[defName="VVE_Wisent_Blueprint"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_FieldCarrier</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_AerialVehicles"]/prerequisites/li[text()="Fabrication"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/ResearchProjectDef[defName="VVE_AerialVehicles"]/prerequisites/li[text()="Fabrication"]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_AerialVehicles"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="VVE_AerialVehicles"]/baseCost</xpath>
+      <value>
+        <baseCost>2000</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VVE_AerialVehicles"]</xpath>
+      <value>
+        <baseCost>2000</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_CombatVehicles"]/prerequisites/li[text()="VVE_BasicVehicles"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/ResearchProjectDef[defName="VVE_CombatVehicles"]/prerequisites/li[text()="VVE_BasicVehicles"]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_CombatVehicles"]/prerequisites/li[text()="Fabrication"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/ResearchProjectDef[defName="VVE_CombatVehicles"]/prerequisites/li[text()="Fabrication"]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_CombatVehicles"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VVE_CombatVehicles"]/prerequisites</xpath>
+      <value>
+        <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_LightTank</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VVE_CombatVehicles"]</xpath>
+      <value>
+        <prerequisites>
+          <li MayRequire="oskarpotocki.vanillavehiclesexpanded">Cruesoe_LightTank</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VVE_ComplexVehicles"]/prerequisites/li[text()="Fabrication"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/ResearchProjectDef[defName="VVE_ComplexVehicles"]/prerequisites/li[text()="Fabrication"]</xpath>
+    </match>
+  </Operation>
+</Patch>

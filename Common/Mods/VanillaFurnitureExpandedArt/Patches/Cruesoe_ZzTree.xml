@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFE_RugGrand"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFE_RugGrand"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfeart">VFE_Res_Rugs</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFE_RugGrand"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfeart">VFE_Res_Rugs</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFE_RugLarge"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFE_RugLarge"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfeart">VFE_Res_Rugs</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFE_RugLarge"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfeart">VFE_Res_Rugs</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFE_RugSmall"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFE_RugSmall"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfeart">VFE_Res_Rugs</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFE_RugSmall"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfeart">VFE_Res_Rugs</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_ArtfulDisplay"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_ArtfulDisplay"]/prerequisites</xpath>
+      <value>
+        <li>Cruesoe_SculptingBench</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_ArtfulDisplay"]</xpath>
+      <value>
+        <prerequisites>
+          <li>Cruesoe_SculptingBench</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Monuments"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Monuments"]/prerequisites</xpath>
+      <value>
+        <li MayRequire="vanillaexpanded.vfeart">VFE_Res_Statues</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Monuments"]</xpath>
+      <value>
+        <prerequisites>
+          <li MayRequire="vanillaexpanded.vfeart">VFE_Res_Statues</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Obelisk"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Obelisk"]/prerequisites</xpath>
+      <value>
+        <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Obelisk"]</xpath>
+      <value>
+        <prerequisites>
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Obelisk"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Obelisk"]/prerequisites</xpath>
+      <value>
+        <li>Cruesoe_SculptingBench</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Obelisk"]</xpath>
+      <value>
+        <prerequisites>
+          <li>Cruesoe_SculptingBench</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Pottery"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Pottery"]/prerequisites</xpath>
+      <value>
+        <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Pottery"]</xpath>
+      <value>
+        <prerequisites>
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Pottery"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Pottery"]/prerequisites</xpath>
+      <value>
+        <li>Cruesoe_SculptingBench</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Pottery"]</xpath>
+      <value>
+        <prerequisites>
+          <li>Cruesoe_SculptingBench</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Rugs"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Rugs"]/prerequisites</xpath>
+      <value>
+        <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Rugs"]</xpath>
+      <value>
+        <prerequisites>
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Rugs"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Rugs"]/prerequisites</xpath>
+      <value>
+        <li>Cruesoe_Architecture</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Rugs"]</xpath>
+      <value>
+        <prerequisites>
+          <li>Cruesoe_Architecture</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Statues"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Statues"]/prerequisites</xpath>
+      <value>
+        <li MayRequire="vanillaexpanded.vfeart">VFE_Res_ArtfulDisplay</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Statues"]</xpath>
+      <value>
+        <prerequisites>
+          <li MayRequire="vanillaexpanded.vfeart">VFE_Res_ArtfulDisplay</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_WallCarvings"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_WallCarvings"]/prerequisites</xpath>
+      <value>
+        <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_WallCarvings"]</xpath>
+      <value>
+        <prerequisites>
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_WallCarvings"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_WallCarvings"]/prerequisites</xpath>
+      <value>
+        <li>Cruesoe_SculptingBench</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_WallCarvings"]</xpath>
+      <value>
+        <prerequisites>
+          <li>Cruesoe_SculptingBench</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Wallpapers"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Wallpapers"]/prerequisites</xpath>
+      <value>
+        <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Wallpapers"]</xpath>
+      <value>
+        <prerequisites>
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

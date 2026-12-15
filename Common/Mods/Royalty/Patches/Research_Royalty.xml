@@ -1030,63 +1030,6 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Brazier"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="Brazier"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_FineFurnishings</li>
-        </researchPrerequisites>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="Brazier"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_FineFurnishings</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="DarklightBrazier"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="DarklightBrazier"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_FineFurnishings</li>
-        </researchPrerequisites>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="DarklightBrazier"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_FineFurnishings</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Drape"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="Drape"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_Heraldry</li>
-        </researchPrerequisites>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="Drape"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_Heraldry</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="GrandThrone"]/researchPrerequisites</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ThingDef[defName="GrandThrone"]/researchPrerequisites</xpath>
@@ -1102,36 +1045,6 @@
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_FineFurnishings</li>
         </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="MeleeWeapon_Axe"]/recipeMaker</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="MeleeWeapon_Axe"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="MeleeWeapon_Axe"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite>Cruesoe_ShortBlades</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="MeleeWeapon_Axe"]/recipeMaker</xpath>
-            <value>
-              <researchPrerequisite>Cruesoe_ShortBlades</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="MeleeWeapon_Axe"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite>Cruesoe_ShortBlades</researchPrerequisite>
-        </recipeMaker>
       </value>
     </nomatch>
   </Operation>

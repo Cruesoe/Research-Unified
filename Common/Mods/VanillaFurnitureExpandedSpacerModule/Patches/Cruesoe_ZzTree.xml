@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Seat_AdvChair"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="Seat_AdvChair"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfespacer">SpacerFurniture</li>
+          <li>Fabrication</li>
+          <li>Cruesoe_ComfortFurniture</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Seat_AdvChair"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfespacer">SpacerFurniture</li>
+          <li>Fabrication</li>
+          <li>Cruesoe_ComfortFurniture</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Spacer_OutdoorLamp"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="Spacer_OutdoorLamp"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Electricity</li>
+          <li MayRequire="vanillaexpanded.vfespacer">SpacerElectronics</li>
+          <li>Fabrication</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Spacer_OutdoorLamp"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Electricity</li>
+          <li MayRequire="vanillaexpanded.vfespacer">SpacerElectronics</li>
+          <li>Fabrication</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Table_interactive_1x1c"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="Table_interactive_1x1c"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li MayRequire="vanillaexpanded.vfespacer">SpacerElectronics</li>
+          <li>Fabrication</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Table_interactive_1x1c"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li MayRequire="vanillaexpanded.vfespacer">SpacerElectronics</li>
+          <li>Fabrication</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Table_interactive_2x2c"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="Table_interactive_2x2c"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li MayRequire="vanillaexpanded.vfespacer">SpacerElectronics</li>
+          <li>Fabrication</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Table_interactive_2x2c"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li MayRequire="vanillaexpanded.vfespacer">SpacerElectronics</li>
+          <li>Fabrication</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_ModernArmchair"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_ModernArmchair"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfespacer">SpacerFurniture</li>
+          <li>Cruesoe_ComfortFurniture</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_ModernArmchair"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfespacer">SpacerFurniture</li>
+          <li>Cruesoe_ComfortFurniture</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_ModernCouch"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_ModernCouch"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfespacer">SpacerFurniture</li>
+          <li>Cruesoe_ComfortFurniture</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_ModernCouch"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfespacer">SpacerFurniture</li>
+          <li>Cruesoe_ComfortFurniture</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="SpacerFurniture"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="SpacerFurniture"]/prerequisites</xpath>
+      <value>
+        <li>Cruesoe_ClothBeds</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="SpacerFurniture"]</xpath>
+      <value>
+        <prerequisites>
+          <li>Cruesoe_ClothBeds</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VRE_Antibiotics"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VRE_Antibiotics"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VRE_Antibiotics"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="vanillaracesexpanded.genie">Cruesoe_Antibiotics</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VRE_Antibiotics"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="vanillaracesexpanded.genie">Cruesoe_Antibiotics</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VRE_Antibiotics"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="vanillaracesexpanded.genie">Cruesoe_Antibiotics</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

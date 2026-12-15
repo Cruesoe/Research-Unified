@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/TerrainDef[defName="VME_CorporateFineTileGranite"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/TerrainDef[defName="VME_CorporateFineTileGranite"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/TerrainDef[defName="VME_CorporateFineTileGranite"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/TerrainDef[defName="VME_CorporateFineTileLimestone"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/TerrainDef[defName="VME_CorporateFineTileLimestone"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/TerrainDef[defName="VME_CorporateFineTileLimestone"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/TerrainDef[defName="VME_CorporateFineTileMarble"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/TerrainDef[defName="VME_CorporateFineTileMarble"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/TerrainDef[defName="VME_CorporateFineTileMarble"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/TerrainDef[defName="VME_CorporateFineTileSandstone"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/TerrainDef[defName="VME_CorporateFineTileSandstone"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/TerrainDef[defName="VME_CorporateFineTileSandstone"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/TerrainDef[defName="VME_CorporateFineTileSlate"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/TerrainDef[defName="VME_CorporateFineTileSlate"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/TerrainDef[defName="VME_CorporateFineTileSlate"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/TerrainDef[defName="VME_ShintaoFineTileGranite"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/TerrainDef[defName="VME_ShintaoFineTileGranite"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/TerrainDef[defName="VME_ShintaoFineTileGranite"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/TerrainDef[defName="VME_ShintaoFineTileLimestone"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/TerrainDef[defName="VME_ShintaoFineTileLimestone"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/TerrainDef[defName="VME_ShintaoFineTileLimestone"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/TerrainDef[defName="VME_ShintaoFineTileMarble"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/TerrainDef[defName="VME_ShintaoFineTileMarble"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/TerrainDef[defName="VME_ShintaoFineTileMarble"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/TerrainDef[defName="VME_ShintaoFineTileSandstone"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/TerrainDef[defName="VME_ShintaoFineTileSandstone"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/TerrainDef[defName="VME_ShintaoFineTileSandstone"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/TerrainDef[defName="VME_ShintaoFineTileSlate"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/TerrainDef[defName="VME_ShintaoFineTileSlate"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/TerrainDef[defName="VME_ShintaoFineTileSlate"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Stonecutting</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

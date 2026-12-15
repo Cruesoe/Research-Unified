@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_BishopHat"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_BishopHat"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_BishopHat"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_BishopHat"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_BishopHat"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_BrimlessHat"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_BrimlessHat"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_BrimlessHat"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_BrimlessHat"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_BrimlessHat"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_CommisarHat"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_CommisarHat"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_CommisarHat"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>ComplexClothing</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_CommisarHat"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>ComplexClothing</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_CommisarHat"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>ComplexClothing</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Fez"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Fez"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Fez"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Fez"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Fez"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Headbag"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Headbag"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Headbag"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Headbag"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Headbag"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Headscarf"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Headscarf"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Headscarf"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Headscarf"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Headscarf"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_HorseMask"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_HorseMask"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_HorseMask"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>ComplexClothing</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_HorseMask"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>ComplexClothing</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_HorseMask"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>ComplexClothing</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_MilitaryCap"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_MilitaryCap"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_MilitaryCap"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>ComplexClothing</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_MilitaryCap"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>ComplexClothing</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_MilitaryCap"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>ComplexClothing</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Rags"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Rags"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Rags"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Rags"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Rags"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Skullcap"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Skullcap"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Skullcap"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Skullcap"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_Skullcap"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_SpikedSkullcap"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_SpikedSkullcap"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_SpikedSkullcap"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_SpikedSkullcap"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_SpikedSkullcap"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_WideHat"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_WideHat"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_WideHat"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_WideHat"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VIEHAR_Apparel_WideHat"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

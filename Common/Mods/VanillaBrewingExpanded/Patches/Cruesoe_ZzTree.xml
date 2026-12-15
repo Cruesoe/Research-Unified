@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="VBE_MakeCigarettes"]/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/RecipeDef[defName="VBE_MakeCigarettes"]/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite MayRequire="vanillaexpanded.vbrewe">Cruesoe_Tobacco</researchPrerequisite>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/RecipeDef[defName="VBE_MakeCigarettes"]</xpath>
+      <value>
+        <researchPrerequisite MayRequire="vanillaexpanded.vbrewe">Cruesoe_Tobacco</researchPrerequisite>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="VBE_MakeCigars"]/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/RecipeDef[defName="VBE_MakeCigars"]/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite MayRequire="vanillaexpanded.vbrewe">Cruesoe_Tobacco</researchPrerequisite>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/RecipeDef[defName="VBE_MakeCigars"]</xpath>
+      <value>
+        <researchPrerequisite MayRequire="vanillaexpanded.vbrewe">Cruesoe_Tobacco</researchPrerequisite>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VBE_LiquorBrewing"]/prerequisites/li[text()="Brewing"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/ResearchProjectDef[defName="VBE_LiquorBrewing"]/prerequisites/li[text()="Brewing"]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VBE_LiquorBrewing"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VBE_LiquorBrewing"]/prerequisites</xpath>
+      <value>
+        <li>Cruesoe_LavishMeals</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VBE_LiquorBrewing"]</xpath>
+      <value>
+        <prerequisites>
+          <li>Cruesoe_LavishMeals</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

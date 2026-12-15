@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>Cruesoe_BeamRepeater</defName>
+    <label>beam repeater</label>
+    <description>Craft heavy rapid-fire weapons that emit tightly focused gamma-ray bursts.</description>
+    <baseCost>1800</baseCost>
+    <techLevel>Spacer</techLevel>
+    <researchViewX>83.83</researchViewX>
+    <researchViewY>1.83</researchViewY>
+    <prerequisites>
+      <li MayRequire="ludeon.rimworld.odyssey">BeamWeapons</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_GravshipImplants</defName>
+    <label>gravship implants</label>
+    <description>Install implants that help colonists fly and fight aboard gravships. Covers, depending on your mods: personal grav engine, gunnery assistant and pilot assistant.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Spacer</techLevel>
+    <researchViewX>78.12</researchViewX>
+    <researchViewY>2.44</researchViewY>
+    <prerequisites>
+      <li>Bionics</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_HunterPack</defName>
+    <label>Hunter pack</label>
+    <description>Build a wearable pack that deploys a hunter drone.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>58.59</researchViewX>
+    <researchViewY>6.10</researchViewY>
+    <prerequisites>
+      <li MayRequire="ludeon.rimworld.odyssey">HunterDrones</li>
+    </prerequisites>
+  </ResearchProjectDef>
+</Defs>

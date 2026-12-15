@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFE_PlanterBox"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFE_PlanterBox"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False" />
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFE_PlanterBox"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False" />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFE_PlanterBox_Tilable"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFE_PlanterBox_Tilable"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False" />
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFE_PlanterBox_Tilable"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False" />
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_FarmingTechniques"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_FarmingTechniques"]/prerequisites</xpath>
+      <value>
+        <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_FarmingTechniques"]</xpath>
+      <value>
+        <prerequisites>
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Sprinkler"]/prerequisites/li[text()="Irrigation"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Sprinkler"]/prerequisites/li[text()="Irrigation"]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Sprinkler"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Sprinkler"]/prerequisites</xpath>
+      <value>
+        <li MayRequire="dubwise.dubsbadhygiene">Plumbing</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Sprinkler"]</xpath>
+      <value>
+        <prerequisites>
+          <li MayRequire="dubwise.dubsbadhygiene">Plumbing</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

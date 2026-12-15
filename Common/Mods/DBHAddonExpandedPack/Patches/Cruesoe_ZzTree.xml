@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="DBHA_HotWaterTank"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="DBHA_HotWaterTank"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">Cruesoe_LargeWaterStorage</li>
+          <li MayRequire="dubwise.dubsbadhygiene">LogBoilers</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="DBHA_HotWaterTank"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">Cruesoe_LargeWaterStorage</li>
+          <li MayRequire="dubwise.dubsbadhygiene">LogBoilers</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="DBHA_SmallWaterTank"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="DBHA_SmallWaterTank"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">Cruesoe_WaterSupply</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="DBHA_SmallWaterTank"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">Cruesoe_WaterSupply</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="DBHA_WaterTank"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="DBHA_WaterTank"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">Cruesoe_LargeWaterStorage</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="DBHA_WaterTank"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">Cruesoe_LargeWaterStorage</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="RoyalBasin"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="RoyalBasin"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="farxmai2.dbh.expanded">RoyalFixtures</li>
+          <li MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">Cruesoe_BasicFixtures</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="RoyalBasin"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="farxmai2.dbh.expanded">RoyalFixtures</li>
+          <li MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">Cruesoe_BasicFixtures</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="RoyalBath"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="RoyalBath"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="farxmai2.dbh.expanded">RoyalFixtures</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="RoyalBath"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="farxmai2.dbh.expanded">RoyalFixtures</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="RoyalFixtures"]/prerequisites/li[text()="ModernFixtures"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/ResearchProjectDef[defName="RoyalFixtures"]/prerequisites/li[text()="ModernFixtures"]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="RoyalFixtures"]/prerequisites/li[text()="Cruesoe_FineFurnishings"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/ResearchProjectDef[defName="RoyalFixtures"]/prerequisites/li[text()="Cruesoe_FineFurnishings"]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="RoyalFixtures"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="RoyalFixtures"]/prerequisites</xpath>
+      <value>
+        <li MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">Cruesoe_BasicFixtures</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="RoyalFixtures"]</xpath>
+      <value>
+        <prerequisites>
+          <li MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">Cruesoe_BasicFixtures</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="RoyalFixtures"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="RoyalFixtures"]/baseCost</xpath>
+      <value>
+        <baseCost>400</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="RoyalFixtures"]</xpath>
+      <value>
+        <baseCost>400</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

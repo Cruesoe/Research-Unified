@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>Cruesoe_AutomatedExtraction</defName>
+    <label>Automated extraction</label>
+    <description>Build automated machines that extract and refine raw materials: the automated smelter, drill platform, heavy-duty saw and biofuel refinery.</description>
+    <baseCost>2500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>64.30</researchViewX>
+    <researchViewY>1.83</researchViewY>
+    <prerequisites>
+      <li>Fabrication</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_AutomatedFoodProduction</defName>
+    <label>Automated food production</label>
+    <description>Build automated machines that grow, catch and process food, such as the automated farmer and automated mincer.</description>
+    <baseCost>2500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>64.30</researchViewX>
+    <researchViewY>2.44</researchViewY>
+    <prerequisites>
+      <li>Fabrication</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_FactoryManufacturing</defName>
+    <label>Factory manufacturing</label>
+    <description>Build conveyor-fed factories for precision manufacturing: the automated alloy forge, automated assembler and automated machining bay. The machining bay can only output goods of normal quality.</description>
+    <baseCost>2500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>64.30</researchViewX>
+    <researchViewY>6.10</researchViewY>
+    <prerequisites>
+      <li>Fabrication</li>
+      <li MayRequire="vanillaexpanded.vfefactory">VFE_BasicFactories</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_FactoryProcessing</defName>
+    <label>Factory processing</label>
+    <description>Build conveyor-fed factories that process goods in bulk: the conveyor oven, conveyor crematorium, automated distillery, drug granulator and neutroamine synthesizer.</description>
+    <baseCost>2500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>64.30</researchViewX>
+    <researchViewY>5.49</researchViewY>
+    <prerequisites>
+      <li>Fabrication</li>
+      <li MayRequire="vanillaexpanded.vfefactory">VFE_BasicFactories</li>
+    </prerequisites>
+  </ResearchProjectDef>
+</Defs>

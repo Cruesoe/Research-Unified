@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="Logistic"]/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/RecipeDef[defName="Logistic"]/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,pal5k.logisticsmechanoid">Cruesoe_HeavyLaborMechs</researchPrerequisite>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/RecipeDef[defName="Logistic"]</xpath>
+      <value>
+        <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,pal5k.logisticsmechanoid">Cruesoe_HeavyLaborMechs</researchPrerequisite>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

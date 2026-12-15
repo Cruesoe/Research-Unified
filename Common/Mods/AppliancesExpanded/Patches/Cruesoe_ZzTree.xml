@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="CAS_ChemfuelHeater"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="CAS_ChemfuelHeater"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelHeater</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="CAS_ChemfuelHeater"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelHeater</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="CAS_ChemfuelWallLight"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="CAS_ChemfuelWallLight"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelLights</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="CAS_ChemfuelWallLight"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelLights</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="CA_ChemfuelBrazier"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="CA_ChemfuelBrazier"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelLights</li>
+          <li MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vanillafactionsexpanded.settlersmodule,scpchemfuel.appliances">Cruesoe_BraziersAndLamps</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="CA_ChemfuelBrazier"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelLights</li>
+          <li MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vanillafactionsexpanded.settlersmodule,scpchemfuel.appliances">Cruesoe_BraziersAndLamps</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="CA_ChemfuelBrazierDark"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="CA_ChemfuelBrazierDark"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelLights</li>
+          <li MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vanillafactionsexpanded.settlersmodule,scpchemfuel.appliances">Cruesoe_BraziersAndLamps</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="CA_ChemfuelBrazierDark"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelLights</li>
+          <li MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vanillafactionsexpanded.settlersmodule,scpchemfuel.appliances">Cruesoe_BraziersAndLamps</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="CA_ChemfuelCrematorium"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="CA_ChemfuelCrematorium"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelAppliances</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="CA_ChemfuelCrematorium"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelAppliances</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="CA_ChemfuelFloodlight"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="CA_ChemfuelFloodlight"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelLights</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="CA_ChemfuelFloodlight"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelLights</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="CA_ChemfuelSmelter"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="CA_ChemfuelSmelter"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelAppliances</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="CA_ChemfuelSmelter"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelAppliances</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="CA_ChemfuelStandingLamp"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="CA_ChemfuelStandingLamp"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelLights</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="CA_ChemfuelStandingLamp"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelLights</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="CA_ChemfuelStoveLarge"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="CA_ChemfuelStoveLarge"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelStove</li>
+          <li>Fabrication</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="CA_ChemfuelStoveLarge"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelStove</li>
+          <li>Fabrication</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="CA_ChemfuelTurbine"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="CA_ChemfuelTurbine"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_Turbines</li>
+          <li>Cruesoe_FueledGenerators</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="CA_ChemfuelTurbine"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_Turbines</li>
+          <li>Cruesoe_FueledGenerators</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="CA_GasTurbine"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="CA_GasTurbine"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_Turbines</li>
+          <li>Cruesoe_FueledGenerators</li>
+          <li MayRequire="vanillaexpanded.helixiengas">VHGE_GasExtraction</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="CA_GasTurbine"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_Turbines</li>
+          <li>Cruesoe_FueledGenerators</li>
+          <li MayRequire="vanillaexpanded.helixiengas">VHGE_GasExtraction</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="CA_Sunlamp"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="CA_Sunlamp"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelLights</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="CA_Sunlamp"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelLights</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="CA_SunlampDark"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="CA_SunlampDark"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelLights</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="CA_SunlampDark"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelLights</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="CA_WoodFiredTurbine"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="CA_WoodFiredTurbine"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_Turbines</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="CA_WoodFiredTurbine"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_Turbines</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="CE_ChemfuelStove"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="CE_ChemfuelStove"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Electricity</li>
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelStove</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="CE_ChemfuelStove"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Electricity</li>
+          <li MayRequire="scpchemfuel.appliances">Cruesoe_ChemfuelStove</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

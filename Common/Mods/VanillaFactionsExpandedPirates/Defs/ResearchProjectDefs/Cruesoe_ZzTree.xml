@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>Cruesoe_Cannon</defName>
+    <label>cannon</label>
+    <description>Build early gunpowder artillery that hurls heavy shot from a fixed carriage.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Medieval</techLevel>
+    <researchViewX>23.82</researchViewX>
+    <researchViewY>7.93</researchViewY>
+    <prerequisites>
+      <li>Smithing</li>
+      <li>Cruesoe_MedievalWeapons</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_HeavyWarcasketSets</defName>
+    <label>heavy warcasket sets</label>
+    <description>Build hazard and barrage warcaskets.</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>54.78</researchViewX>
+    <researchViewY>6.10</researchViewY>
+    <prerequisites>
+      <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketSets</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_ShockWarcasket</defName>
+    <label>shock warcasket</label>
+    <description>Construct assault warcaskets equipped with impact mitigation and powerful propulsion systems.</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>56.68</researchViewX>
+    <researchViewY>6.71</researchViewY>
+    <prerequisites>
+      <li MayRequire="oskarpotocki.vfe.pirates">VFEP_SpecialisedWarcaskets</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_WarcasketGuns</defName>
+    <label>warcasket guns</label>
+    <description>Build heavy guns, cannons, flamers and launchers sized for warcaskets.</description>
+    <baseCost>900</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>73.83</researchViewX>
+    <researchViewY>9.76</researchViewY>
+    <prerequisites>
+      <li MayRequire="oskarpotocki.vfe.pirates">VFEP_WarcasketWeaponry</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_WarcasketMeleeWeapons</defName>
+    <label>warcasket melee weapons</label>
+    <description>Build warcasket broadswords, combat knives and gravity hammers.</description>
+    <baseCost>700</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>73.83</researchViewX>
+    <researchViewY>7.93</researchViewY>
+    <prerequisites>
+      <li MayRequire="oskarpotocki.vfe.pirates">VFEP_WarcasketWeaponry</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_WarcasketSets</defName>
+    <label>warcasket sets</label>
+    <description>Build recon and cataphract warcaskets.</description>
+    <baseCost>1400</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>52.87</researchViewX>
+    <researchViewY>6.10</researchViewY>
+    <prerequisites>
+      <li MayRequire="oskarpotocki.vfe.pirates">VFEP_Warcaskets</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+</Defs>

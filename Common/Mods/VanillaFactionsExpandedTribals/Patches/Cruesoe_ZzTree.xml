@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFET_Apparel_TribalHeavy"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFET_Apparel_TribalHeavy"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFET_Apparel_TribalHeavy"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">Cruesoe_HeavyTribalwear</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFET_Apparel_TribalHeavy"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">Cruesoe_HeavyTribalwear</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFET_Apparel_TribalHeavy"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">Cruesoe_HeavyTribalwear</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFET_Apparel_TribalWar"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFET_Apparel_TribalWar"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFET_Apparel_TribalWar"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">Cruesoe_WarTribalwear</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFET_Apparel_TribalWar"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">Cruesoe_WarTribalwear</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFET_Apparel_TribalWar"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">Cruesoe_WarTribalwear</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Culture"]/prerequisites/li[text()="VFET_Medicine"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Culture"]/prerequisites/li[text()="VFET_Medicine"]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Culture"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Culture"]/prerequisites</xpath>
+      <value>
+        <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Culture"]</xpath>
+      <value>
+        <prerequisites>
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Tribalwear"]/prerequisites/li[text()="VFET_Fire"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Tribalwear"]/prerequisites/li[text()="VFET_Fire"]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Tribalwear"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Tribalwear"]/prerequisites</xpath>
+      <value>
+        <li MayRequire="oskarpotocki.vfe.tribals,sd.leafskirt">Cruesoe_Leafwear</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Tribalwear"]</xpath>
+      <value>
+        <prerequisites>
+          <li MayRequire="oskarpotocki.vfe.tribals,sd.leafskirt">Cruesoe_Leafwear</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

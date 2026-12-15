@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEFactory_Autofarmer"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_Autofarmer"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_AutomatedFoodProduction</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_Autofarmer"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_AutomatedFoodProduction</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEFactory_Autoloom"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_Autoloom"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="vanillaexpanded.vfefactory,vanillaquestsexpanded.dronefactory">Cruesoe_AutomatedCrafting</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_Autoloom"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="vanillaexpanded.vfefactory,vanillaquestsexpanded.dronefactory">Cruesoe_AutomatedCrafting</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedAlloyForge"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedAlloyForge"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_FactoryManufacturing</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedAlloyForge"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_FactoryManufacturing</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedAmmunitionPress"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedAmmunitionPress"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="vanillaexpanded.vfefactory,vanillaquestsexpanded.dronefactory">Cruesoe_AutomatedCrafting</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedAmmunitionPress"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="vanillaexpanded.vfefactory,vanillaquestsexpanded.dronefactory">Cruesoe_AutomatedCrafting</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedAssembler"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedAssembler"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_FactoryManufacturing</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedAssembler"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_FactoryManufacturing</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedBiofuelRefinery"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedBiofuelRefinery"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_AutomatedExtraction</li>
+          <li>BiofuelRefining</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedBiofuelRefinery"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_AutomatedExtraction</li>
+          <li>BiofuelRefining</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedCannery"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedCannery"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_AutomatedFoodProduction</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedCannery"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_AutomatedFoodProduction</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedCrematorium"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedCrematorium"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_FactoryProcessing</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedCrematorium"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_FactoryProcessing</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedDistillery"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedDistillery"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_FactoryProcessing</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedDistillery"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_FactoryProcessing</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedDrillPlatform"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedDrillPlatform"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_AutomatedExtraction</li>
+          <li>DeepDrilling</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedDrillPlatform"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_AutomatedExtraction</li>
+          <li>DeepDrilling</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedFishfarm"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedFishfarm"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_AutomatedFoodProduction</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedFishfarm"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_AutomatedFoodProduction</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedMachiningBay"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedMachiningBay"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_FactoryManufacturing</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedMachiningBay"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_FactoryManufacturing</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedMasonrySaw"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedMasonrySaw"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_AutomatedExtraction</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedMasonrySaw"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_AutomatedExtraction</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedMincer"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedMincer"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_AutomatedFoodProduction</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedMincer"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_AutomatedFoodProduction</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedSmelter"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedSmelter"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_AutomatedExtraction</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_AutomatedSmelter"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_AutomatedExtraction</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEFactory_ConveyorOven"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_ConveyorOven"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_FactoryProcessing</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_ConveyorOven"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_FactoryProcessing</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEFactory_MedicineGranulator"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_MedicineGranulator"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_FactoryProcessing</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_MedicineGranulator"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_FactoryProcessing</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEFactory_NeutroamineSynthesizer"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_NeutroamineSynthesizer"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_FactoryProcessing</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_NeutroamineSynthesizer"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">Cruesoe_FactoryProcessing</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEFactory_UndergroundConveyorEntrance"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_UndergroundConveyorEntrance"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">VFE_ComplexFactories</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_UndergroundConveyorEntrance"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">VFE_ComplexFactories</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFEFactory_UndergroundConveyorExit"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_UndergroundConveyorExit"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">VFE_ComplexFactories</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFEFactory_UndergroundConveyorExit"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfefactory">VFE_ComplexFactories</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFE_BasicFactories"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_BasicFactories"]/baseCost</xpath>
+      <value>
+        <baseCost>1500</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_BasicFactories"]</xpath>
+      <value>
+        <baseCost>1500</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFE_ComplexFactories"]/baseCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_ComplexFactories"]/baseCost</xpath>
+      <value>
+        <baseCost>2500</baseCost>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFE_ComplexFactories"]</xpath>
+      <value>
+        <baseCost>2500</baseCost>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

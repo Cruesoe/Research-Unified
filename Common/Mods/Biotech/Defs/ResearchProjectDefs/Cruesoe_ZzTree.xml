@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>Cruesoe_AdvancedLaborMechs</defName>
+    <label>Advanced labor mechs</label>
+    <description>Gestate advanced worker mechanoids for crafting and medical care.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Ultra</techLevel>
+    <researchViewX>91.93</researchViewX>
+    <researchViewY>4.88</researchViewY>
+    <prerequisites>
+      <li MayRequire="ludeon.rimworld.biotech">HighMechtech</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_AdvancedMechanitorGear</defName>
+    <label>Advanced mechanitor gear</label>
+    <description>Manufacture array headsets, bandwidth packs, band nodes and high control sublinks.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Spacer</techLevel>
+    <researchViewX>81.93</researchViewX>
+    <researchViewY>7.32</researchViewY>
+    <prerequisites>
+      <li MayRequire="ludeon.rimworld.biotech">Cruesoe_MechanitorGear</li>
+      <li MayRequire="ludeon.rimworld.biotech">StandardMechtech</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_BasicMechanitorImplants</defName>
+    <label>basic mechanitor implants</label>
+    <description>Install an implant that speeds up a mechanitor's mech gestation. Covers, depending on your mods: mech gestation processor.</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Spacer</techLevel>
+    <researchViewX>76.21</researchViewX>
+    <researchViewY>7.32</researchViewY>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_EliteMechanitorGear</defName>
+    <label>Elite mechanitor gear</label>
+    <description>Manufacture integrator headsets and mechcommander helmets.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Ultra</techLevel>
+    <researchViewX>91.93</researchViewX>
+    <researchViewY>5.49</researchViewY>
+    <prerequisites>
+      <li MayRequire="ludeon.rimworld.biotech">Cruesoe_AdvancedMechanitorGear</li>
+      <li MayRequire="ludeon.rimworld.biotech">HighMechtech</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_Flamebow</defName>
+    <label>flamebow</label>
+    <description>Craft simple selfbows loaded with incendiary arrows that spread burning fuel on impact.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <researchViewX>11.91</researchViewX>
+    <researchViewY>8.54</researchViewY>
+    <prerequisites>
+      <li MayRequire="oskarpotocki.vfe.tribals">VFET_Bow</li>
+      <li>Cruesoe_PrimitiveWeapons</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_GasMask</defName>
+    <label>gas mask</label>
+    <description>Craft gas masks to protect against toxic gas and airborne pollution.</description>
+    <baseCost>400</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>50.97</researchViewX>
+    <researchViewY>3.05</researchViewY>
+    <prerequisites>
+      <li>Machining</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_HeavyCombatMechs</defName>
+    <label>Heavy combat mechs</label>
+    <description>Gestate heavy and ultra-heavy combat mechanoids.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Ultra</techLevel>
+    <researchViewX>91.93</researchViewX>
+    <researchViewY>4.27</researchViewY>
+    <prerequisites>
+      <li MayRequire="ludeon.rimworld.biotech">HighMechtech</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_MechBooster</defName>
+    <label>Mech booster</label>
+    <description>Build a remote energy and computation enhancement device. Any friendly mechanoids in its effect radius will move and work faster.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Ultra</techLevel>
+    <researchViewX>91.93</researchViewX>
+    <researchViewY>6.10</researchViewY>
+    <prerequisites>
+      <li MayRequire="ludeon.rimworld.biotech">HighMechtech</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_MechanitorGear</defName>
+    <label>Mechanitor gear</label>
+    <description>Manufacture headsets, packs and implants that extend a mechanitor's bandwidth, control groups and gestation speed.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <researchViewX>80.02</researchViewX>
+    <researchViewY>7.32</researchViewY>
+    <prerequisites>
+      <li MayRequire="ludeon.rimworld.biotech">BasicMechtech</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_Nursery</defName>
+    <label>Nursery</label>
+    <description>Build cribs, toys, mobiles and buntings for children.</description>
+    <baseCost>300</baseCost>
+    <techLevel>Medieval</techLevel>
+    <researchViewX>27.63</researchViewX>
+    <researchViewY>0.00</researchViewY>
+    <prerequisites>
+      <li>Cruesoe_Architecture</li>
+    </prerequisites>
+    <tags>
+      <li>ClassicStart</li>
+    </tags>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_RemoteMechlinkUpgrades</defName>
+    <label>Remote mechlink upgrades</label>
+    <description>Manufacture mechlink upgrades that let a mechanitor repair and shield mechs from a distance.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Ultra</techLevel>
+    <researchViewX>91.93</researchViewX>
+    <researchViewY>6.71</researchViewY>
+    <prerequisites>
+      <li MayRequire="ludeon.rimworld.biotech">HighMechtech</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+</Defs>

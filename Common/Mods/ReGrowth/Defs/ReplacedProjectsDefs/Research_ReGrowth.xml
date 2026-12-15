@@ -8,10 +8,6 @@
         <from>RG_BerryCultivation</from>
         <to>Cruesoe_Gardening</to>
       </li>
-      <li>
-        <from>RG_MushroomCultivation</from>
-        <to>Cruesoe_Herbalism</to>
-      </li>
     </replacements>
   </ResearchUnified.ReplacedProjectsDef>
 </Defs>

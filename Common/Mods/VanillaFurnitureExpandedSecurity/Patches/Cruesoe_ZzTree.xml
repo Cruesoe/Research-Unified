@@ -1,0 +1,450 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VEFS_TrapShockmine"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VEFS_TrapShockmine"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_SpacerIEDs</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VEFS_TrapShockmine"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_SpacerIEDs</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_AmmoCrate"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_AmmoCrate"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_AmmoCrate"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_BarbedWire"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_BarbedWire"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_FieldFortifications</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_BarbedWire"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_FieldFortifications</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_BearTrap"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_BearTrap"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_MedievalWeapons</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_BearTrap"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_MedievalWeapons</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_Complex_Charge"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_Complex_Charge"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_ChargeTurrets</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_Complex_Charge"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_ChargeTurrets</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_Complex_GraserCannon"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_Complex_GraserCannon"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_GraserCannonComplex</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_Complex_GraserCannon"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_GraserCannonComplex</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_Complex_Hmg"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_Complex_Hmg"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="oskarpotocki.vanillafactionsexpanded.settlersmodule,vanillaexpanded.vfesecurity">Cruesoe_AdvancedGunTurrets</li>
+          <li>GasOperation</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_Complex_Hmg"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="oskarpotocki.vanillafactionsexpanded.settlersmodule,vanillaexpanded.vfesecurity">Cruesoe_AdvancedGunTurrets</li>
+          <li>GasOperation</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_Complex_Minigun"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_Complex_Minigun"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_MultiBarrelTurrets</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_Complex_Minigun"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_MultiBarrelTurrets</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_Dugout"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_Dugout"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_FieldFortifications</li>
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_Dugout"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_FieldFortifications</li>
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_Platform"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_Platform"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_Carpentry</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_Platform"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_Carpentry</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_Trench"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_Trench"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_Trench"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_Turret_AntiAir"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_Turret_AntiAir"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_MultiBarrelTurrets</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_Turret_AntiAir"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_MultiBarrelTurrets</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_Turret_ArmoredTurret"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_Turret_ArmoredTurret"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="oskarpotocki.vanillafactionsexpanded.settlersmodule,vanillaexpanded.vfesecurity">Cruesoe_AdvancedGunTurrets</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_Turret_ArmoredTurret"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="oskarpotocki.vanillafactionsexpanded.settlersmodule,vanillaexpanded.vfesecurity">Cruesoe_AdvancedGunTurrets</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_Turret_Artillery"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_Turret_Artillery"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="oskarpotocki.vfe.pirates,vanillaexpanded.vfesecurity">Cruesoe_Artillery</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_Turret_Artillery"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="oskarpotocki.vfe.pirates,vanillaexpanded.vfesecurity">Cruesoe_Artillery</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_Turret_AutocannonDouble"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_Turret_AutocannonDouble"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_DoubleAutocannonTurret</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_Turret_AutocannonDouble"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_DoubleAutocannonTurret</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_Turret_ChargeTurret"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_Turret_ChargeTurret"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_ChargeTurrets</li>
+          <li>HeavyTurrets</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_Turret_ChargeTurret"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_ChargeTurrets</li>
+          <li>HeavyTurrets</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_Turret_Concealed"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_Turret_Concealed"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_ConcealedTurrets</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_Turret_Concealed"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_ConcealedTurrets</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_Turret_Flame"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_Turret_Flame"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="oskarpotocki.vanillafactionsexpanded.settlersmodule,vanillaexpanded.vfesecurity">Cruesoe_AdvancedGunTurrets</li>
+          <li>BiofuelRefining</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_Turret_Flame"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="oskarpotocki.vanillafactionsexpanded.settlersmodule,vanillaexpanded.vfesecurity">Cruesoe_AdvancedGunTurrets</li>
+          <li>BiofuelRefining</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_Turret_MilitaryTurret"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_Turret_MilitaryTurret"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="oskarpotocki.vanillafactionsexpanded.settlersmodule,vanillaexpanded.vfesecurity">Cruesoe_AdvancedGunTurrets</li>
+          <li>GasOperation</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_Turret_MilitaryTurret"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="oskarpotocki.vanillafactionsexpanded.settlersmodule,vanillaexpanded.vfesecurity">Cruesoe_AdvancedGunTurrets</li>
+          <li>GasOperation</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_Turret_Minigun"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_Turret_Minigun"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_MultiBarrelTurrets</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_Turret_Minigun"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_MultiBarrelTurrets</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_Turret_Searchlight"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_Turret_Searchlight"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ElectricLights</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_Turret_Searchlight"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li>Cruesoe_ElectricLights</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VFES_Turret_ShotgunTurret"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ThingDef[defName="VFES_Turret_ShotgunTurret"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="oskarpotocki.vanillafactionsexpanded.settlersmodule,vanillaexpanded.vfesecurity">Cruesoe_AdvancedGunTurrets</li>
+          <li>Cruesoe_Shotguns</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VFES_Turret_ShotgunTurret"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="False">
+          <li MayRequireAnyOf="oskarpotocki.vanillafactionsexpanded.settlersmodule,vanillaexpanded.vfesecurity">Cruesoe_AdvancedGunTurrets</li>
+          <li>Cruesoe_Shotguns</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="VFES_SiegeEquipment"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFES_SiegeEquipment"]/prerequisites</xpath>
+      <value>
+        <li>Cruesoe_MedievalWeapons</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="VFES_SiegeEquipment"]</xpath>
+      <value>
+        <prerequisites>
+          <li>Cruesoe_MedievalWeapons</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

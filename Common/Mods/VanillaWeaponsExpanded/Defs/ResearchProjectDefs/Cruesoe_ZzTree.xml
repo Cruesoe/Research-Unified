@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>Cruesoe_AntiMaterielRifle</defName>
+    <label>anti-materiel rifle</label>
+    <description>Craft extremely heavy precision rifles designed to defeat armored targets and fortified positions at long range.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>70.02</researchViewX>
+    <researchViewY>8.54</researchViewY>
+    <prerequisites>
+      <li MayRequire="vanillaexpanded.vwe">VWE_HeavyWeapons</li>
+      <li>PrecisionRifling</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_BlowbackGuns</defName>
+    <label>blowback guns</label>
+    <description>Craft blowback-operated handguns, pistols and light submachine guns.</description>
+    <baseCost>600</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>60.49</researchViewX>
+    <researchViewY>1.83</researchViewY>
+    <prerequisites>
+      <li>BlowbackOperation</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_ChargeSMGs</defName>
+    <label>charge SMGs</label>
+    <description>Craft charge SMGs and charge lance pistols.</description>
+    <baseCost>1100</baseCost>
+    <techLevel>Spacer</techLevel>
+    <researchViewX>83.83</researchViewX>
+    <researchViewY>2.44</researchViewY>
+    <prerequisites>
+      <li MayRequireAnyOf="oskarpotocki.vfe.deserters,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargePistols</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_CombatShotguns</defName>
+    <label>combat shotguns</label>
+    <description>Craft sawed-off, lever-action and trench shotguns.</description>
+    <baseCost>700</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>60.49</researchViewX>
+    <researchViewY>2.44</researchViewY>
+    <prerequisites>
+      <li>Cruesoe_Shotguns</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_CompositeBowsAndCrossbows</defName>
+    <label>composite bows and crossbows</label>
+    <description>Craft crossbows and layered composite bows.</description>
+    <baseCost>200</baseCost>
+    <techLevel>Medieval</techLevel>
+    <researchViewX>23.82</researchViewX>
+    <researchViewY>8.54</researchViewY>
+    <prerequisites>
+      <li>RecurveBow</li>
+      <li>Cruesoe_MedievalWeapons</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_CompoundBow</defName>
+    <label>compound bow</label>
+    <description>Craft precision bows with cams and cables that store high draw energy for accurate armor-piercing shots.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>50.97</researchViewX>
+    <researchViewY>3.66</researchViewY>
+    <prerequisites>
+      <li MayRequireAnyOf="oskarpotocki.vfe.medieval2,vanillaexpanded.vwe">Cruesoe_Longbows</li>
+      <li>Machining</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_Flamethrower</defName>
+    <label>flamethrower</label>
+    <description>Craft portable incendiary weapons that project pressurized burning fuel into enclosed positions.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>62.40</researchViewX>
+    <researchViewY>1.22</researchViewY>
+    <prerequisites>
+      <li>Cruesoe_IncendiaryLauncher</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_GasOperatedSMGs</defName>
+    <label>gas-operated SMGs</label>
+    <description>Craft gas-operated submachine guns and makeshift rifles.</description>
+    <baseCost>600</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>64.30</researchViewX>
+    <researchViewY>8.54</researchViewY>
+    <prerequisites>
+      <li>GasOperation</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_MarksmanRifles</defName>
+    <label>marksman rifles</label>
+    <description>Craft marksman rifles, carbines and thermorifles.</description>
+    <baseCost>1200</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>70.02</researchViewX>
+    <researchViewY>9.76</researchViewY>
+    <prerequisites>
+      <li MayRequire="vanillaexpanded.vwe">Cruesoe_PrecisionRifles</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_MilitaryMeleeWeapons</defName>
+    <label>military melee weapons</label>
+    <description>Craft combat knives, shovels and batons.</description>
+    <baseCost>250</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>31.91</researchViewX>
+    <researchViewY>1.83</researchViewY>
+    <prerequisites>
+      <li>Cruesoe_PrimitiveWeapons</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_PrecisionRifles</defName>
+    <label>precision rifles</label>
+    <description>Craft service rifles, battle rifles and designated marksman rifles.</description>
+    <baseCost>800</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>68.11</researchViewX>
+    <researchViewY>9.76</researchViewY>
+    <prerequisites>
+      <li>PrecisionRifling</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_RocketLauncher</defName>
+    <label>rocket launcher</label>
+    <description>Craft single-use launchers that deliver heavy explosive warheads against structures and armored targets.</description>
+    <baseCost>700</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>70.02</researchViewX>
+    <researchViewY>7.32</researchViewY>
+    <prerequisites>
+      <li MayRequire="vanillaexpanded.vwe">VWE_HeavyWeapons</li>
+      <li>Mortars</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cruesoe_TargetedChargeWeapons</defName>
+    <label>targeted charge weapons</label>
+    <description>Craft laser-targeted charge sniper rifles, missile launchers and heavy blasters.</description>
+    <baseCost>1800</baseCost>
+    <techLevel>Spacer</techLevel>
+    <researchViewX>83.83</researchViewX>
+    <researchViewY>5.49</researchViewY>
+    <prerequisites>
+      <li MayRequire="vanillaexpanded.vwe">VWE_LaserTargetingSystems</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+  </ResearchProjectDef>
+</Defs>

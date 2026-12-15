@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_HeavyClub"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_HeavyClub"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_HeavyClub"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals,vanillaexpanded.vwetb">Cruesoe_HeavyTribalWeapons</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_HeavyClub"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals,vanillaexpanded.vwetb">Cruesoe_HeavyTribalWeapons</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_HeavyClub"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals,vanillaexpanded.vwetb">Cruesoe_HeavyTribalWeapons</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_Sling"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_Sling"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_Sling"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Bow</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_Sling"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Bow</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_Sling"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Bow</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_Throwing_Shards"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_Throwing_Shards"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_Throwing_Shards"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Bow</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_Throwing_Shards"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Bow</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_Throwing_Shards"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Bow</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VWE_Weapon_FireBomb"]/recipeMaker</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VWE_Weapon_FireBomb"]/recipeMaker/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VWE_Weapon_FireBomb"]/recipeMaker/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vwetb">Cruesoe_FireBombs</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VWE_Weapon_FireBomb"]/recipeMaker</xpath>
+            <value>
+              <researchPrerequisite MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vwetb">Cruesoe_FireBombs</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VWE_Weapon_FireBomb"]</xpath>
+      <value>
+        <recipeMaker>
+          <researchPrerequisite MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vwetb">Cruesoe_FireBombs</researchPrerequisite>
+        </recipeMaker>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

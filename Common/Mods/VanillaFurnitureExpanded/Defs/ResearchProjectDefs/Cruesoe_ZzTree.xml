@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>Cruesoe_AdvancedElectronics</defName>
+    <label>Advanced electronics</label>
+    <description>Build modern computers and longwave radios.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>47.16</researchViewX>
+    <researchViewY>9.15</researchViewY>
+    <prerequisites>
+      <li MayRequireAnyOf="asunib.theseareourpeople,ludeon.rimworld.ideology,vanillaexpanded.vfecore">Cruesoe_Electronics</li>
+    </prerequisites>
+  </ResearchProjectDef>
+</Defs>
