@@ -85,6 +85,8 @@ public static class ProjectRedirects
                     break;
                 case Def _:
                     break;
+                case Array array when array.Rank != 1:
+                    break;
                 case IList list:
                     VisitList(list, map, seen, depth + 1);
                     break;
