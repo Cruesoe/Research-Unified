@@ -1,17 +1,125 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Gravship Expanded - Chapter 1</li>
+    </mods>
+    <nomatch Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="AdvancedGravtech"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="AdvancedGravtech"]/researchViewX</xpath>
+            <value>
+              <researchViewX>22</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="AdvancedGravtech"]</xpath>
+            <value>
+              <researchViewX>22</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="AdvancedGravtech"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="AdvancedGravtech"]/researchViewY</xpath>
+            <value>
+              <researchViewY>4.8</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="AdvancedGravtech"]</xpath>
+            <value>
+              <researchViewY>4.8</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="AdvancedGravtech"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="AdvancedGravtech"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="AdvancedGravtech"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Gravship Expanded - Chapter 1</li>
+    </mods>
+    <nomatch Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="BasicGravtech"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="BasicGravtech"]/researchViewX</xpath>
+            <value>
+              <researchViewX>14</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="BasicGravtech"]</xpath>
+            <value>
+              <researchViewX>14</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="BasicGravtech"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="BasicGravtech"]/researchViewY</xpath>
+            <value>
+              <researchViewY>4.8</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="BasicGravtech"]</xpath>
+            <value>
+              <researchViewY>4.8</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="BasicGravtech"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="BasicGravtech"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="BasicGravtech"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </nomatch>
+  </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="BeamWeapons"]/researchViewX</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="BeamWeapons"]/researchViewX</xpath>
       <value>
-        <researchViewX>22</researchViewX>
+        <researchViewX>27</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="BeamWeapons"]</xpath>
       <value>
-        <researchViewX>22</researchViewX>
+        <researchViewX>27</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -50,13 +158,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Fishing"]/researchViewX</xpath>
       <value>
-        <researchViewX>0</researchViewX>
+        <researchViewX>5</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Fishing"]</xpath>
       <value>
-        <researchViewX>0</researchViewX>
+        <researchViewX>5</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -95,13 +203,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="HeavyBridges"]/researchViewX</xpath>
       <value>
-        <researchViewX>5</researchViewX>
+        <researchViewX>10</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="HeavyBridges"]</xpath>
       <value>
-        <researchViewX>5</researchViewX>
+        <researchViewX>10</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -140,13 +248,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="HunterDrones"]/researchViewX</xpath>
       <value>
-        <researchViewX>13</researchViewX>
+        <researchViewX>18</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="HunterDrones"]</xpath>
       <value>
-        <researchViewX>13</researchViewX>
+        <researchViewX>18</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -180,18 +288,72 @@
       </value>
     </nomatch>
   </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Gravship Expanded - Chapter 1</li>
+    </mods>
+    <nomatch Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]/researchViewX</xpath>
+            <value>
+              <researchViewX>19</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]</xpath>
+            <value>
+              <researchViewX>19</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]/researchViewY</xpath>
+            <value>
+              <researchViewY>2.4</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]</xpath>
+            <value>
+              <researchViewY>2.4</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </nomatch>
+  </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="Shuttles"]/researchViewX</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Shuttles"]/researchViewX</xpath>
       <value>
-        <researchViewX>17</researchViewX>
+        <researchViewX>22</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Shuttles"]</xpath>
       <value>
-        <researchViewX>17</researchViewX>
+        <researchViewX>22</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -223,6 +385,60 @@
       <value>
         <tab>Main</tab>
       </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Gravship Expanded - Chapter 1</li>
+    </mods>
+    <nomatch Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="StandardGravtech"]/researchViewX</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="StandardGravtech"]/researchViewX</xpath>
+            <value>
+              <researchViewX>16</researchViewX>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="StandardGravtech"]</xpath>
+            <value>
+              <researchViewX>16</researchViewX>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="StandardGravtech"]/researchViewY</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="StandardGravtech"]/researchViewY</xpath>
+            <value>
+              <researchViewY>4.8</researchViewY>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="StandardGravtech"]</xpath>
+            <value>
+              <researchViewY>4.8</researchViewY>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="StandardGravtech"]/tab</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="StandardGravtech"]/tab</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="StandardGravtech"]</xpath>
+            <value>
+              <tab>Main</tab>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">

@@ -6,7 +6,7 @@
       <xpath>/Defs/TerrainDef[defName="JfF_FlagstoneJade"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+          <li>VFET_Construction</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -14,7 +14,7 @@
       <xpath>/Defs/TerrainDef[defName="JfF_FlagstoneJade"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+          <li>VFET_Construction</li>
         </researchPrerequisites>
       </value>
     </nomatch>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="CE_PoweredMelee"]/researchViewX</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="CE_PoweredMelee"]/researchViewX</xpath>
+      <value>
+        <researchViewX>20</researchViewX>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="CE_PoweredMelee"]</xpath>
+      <value>
+        <researchViewX>20</researchViewX>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="CE_PoweredMelee"]/researchViewY</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="CE_PoweredMelee"]/researchViewY</xpath>
+      <value>
+        <researchViewY>5.4</researchViewY>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="CE_PoweredMelee"]</xpath>
+      <value>
+        <researchViewY>5.4</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="CE_PoweredMelee"]/tab</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="CE_PoweredMelee"]/tab</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="CE_PoweredMelee"]</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

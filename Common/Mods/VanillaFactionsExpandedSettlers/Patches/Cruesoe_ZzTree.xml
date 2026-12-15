@@ -70,7 +70,7 @@
       <value>
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_Carpentry</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+          <li>VFET_Agriculture</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -79,7 +79,7 @@
       <value>
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_Carpentry</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+          <li>VFET_Agriculture</li>
         </researchPrerequisites>
       </value>
     </nomatch>

@@ -517,13 +517,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_TorchBelt"]/recipeMaker/researchPrerequisite</xpath>
             <value>
-              <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Weapons</researchPrerequisite>
+              <researchPrerequisite>VFET_Weapons</researchPrerequisite>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_TorchBelt"]/recipeMaker</xpath>
             <value>
-              <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Weapons</researchPrerequisite>
+              <researchPrerequisite>VFET_Weapons</researchPrerequisite>
             </value>
           </nomatch>
         </li>
@@ -533,7 +533,7 @@
       <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_TorchBelt"]</xpath>
       <value>
         <recipeMaker>
-          <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Weapons</researchPrerequisite>
+          <researchPrerequisite>VFET_Weapons</researchPrerequisite>
         </recipeMaker>
       </value>
     </nomatch>
@@ -544,7 +544,7 @@
       <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_TorchBelt"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Weapons</li>
+          <li>VFET_Weapons</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -552,7 +552,7 @@
       <xpath>/Defs/ThingDef[defName="VFEM2_Apparel_TorchBelt"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Weapons</li>
+          <li>VFET_Weapons</li>
         </researchPrerequisites>
       </value>
     </nomatch>

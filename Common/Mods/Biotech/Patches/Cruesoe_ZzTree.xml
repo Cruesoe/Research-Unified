@@ -118,13 +118,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/RecipeDef[defName="Make_BabyFood"]/researchPrerequisite</xpath>
       <value>
-        <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Fire</researchPrerequisite>
+        <researchPrerequisite>VFET_Fire</researchPrerequisite>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/RecipeDef[defName="Make_BabyFood"]</xpath>
       <value>
-        <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Fire</researchPrerequisite>
+        <researchPrerequisite>VFET_Fire</researchPrerequisite>
       </value>
     </nomatch>
   </Operation>
@@ -133,13 +133,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/RecipeDef[defName="Make_BabyFoodBulk"]/researchPrerequisite</xpath>
       <value>
-        <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Fire</researchPrerequisite>
+        <researchPrerequisite>VFET_Fire</researchPrerequisite>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/RecipeDef[defName="Make_BabyFoodBulk"]</xpath>
       <value>
-        <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Fire</researchPrerequisite>
+        <researchPrerequisite>VFET_Fire</researchPrerequisite>
       </value>
     </nomatch>
   </Operation>

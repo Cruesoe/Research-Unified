@@ -35,14 +35,14 @@
     <match Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_FarmingTechniques"]/prerequisites</xpath>
       <value>
-        <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+        <li>VFET_Agriculture</li>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_FarmingTechniques"]</xpath>
       <value>
         <prerequisites>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+          <li>VFET_Agriculture</li>
         </prerequisites>
       </value>
     </nomatch>

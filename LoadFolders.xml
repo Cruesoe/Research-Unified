@@ -3,7 +3,7 @@
   <v1.7>
     <li>/</li>
     <li>Common</li>
-    <li IfModNotActive="OskarPotocki.VFE.Tribals">Common/ResearchSpot</li>
+    <li IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals</li>
     <li IfModActive="rabiosus.AdaptiveMealBill">Common/Mods/AdaptiveMealBill</li>
     <li IfModActive="Adaptive.PrimitiveStorage">Common/Mods/AdaptivePrimitiveStorage</li>
     <li IfModActive="Turkler.Advanced.Armaments">Common/Mods/AdvancedArmaments</li>
@@ -16,12 +16,14 @@
     <li IfModActive="sbz.Bookcase">Common/Mods/Bookcase</li>
     <li IfModActive="WhoUp.TweakingThey.BalanceRn">Common/Mods/BuffsNNerfsForTheGenericAmmoExperience</li>
     <li IfModActive="CETeam.CombatExtended">Common/Mods/CombatExtended</li>
+    <li IfModActive="CETeam.CombatExtendedMelee">Common/Mods/CombatExtendedMelee</li>
     <li IfModActive="Farxmai2.DBH.Expanded">Common/Mods/DBHAddonExpandedPack</li>
     <li IfModActive="det.boglegs">Common/Mods/DetSXenotypesBoglegs</li>
     <li IfModActive="det.halffoot">Common/Mods/DetSXenotypesHalfFoot</li>
     <li IfModActive="RedMattis.Dryads">Common/Mods/DryadsGauranlenTreesReworked</li>
     <li IfModActive="Dubwise.DubsBadHygiene">Common/Mods/DubsBadHygiene</li>
     <li IfModActive="Bart.EM">Common/Mods/ExcavatorMechanoid</li>
+    <li IfModActive="LoveyDovey.FeralMating.WithFoxgirlWife">Common/Mods/ExoticToysForCombatExtended</li>
     <li IfModActive="rabiosus.ExtinguisherDrone">Common/Mods/ExtinguisherDrone</li>
     <li IfModActive="NuanKi.GarageDoorsExpanded">Common/Mods/GarageDoorsExpanded</li>
     <li IfModActive="Ludeon.RimWorld.Ideology">Common/Mods/Ideology</li>
@@ -41,12 +43,12 @@
     <li IfModActive="Ludeon.RimWorld.Royalty">Common/Mods/Royalty</li>
     <li IfModActive="Nishe.SICoffeesandTeas">Common/Mods/SimpleImmersionVBECoffeesAndTeas</li>
     <li IfModActive="sov.det.surrogatemech">Common/Mods/SurrogateMechanoid</li>
+    <li IfModActive="Rosalina.Mating.Press">Common/Mods/TheGenericAmmoExperienceForCombatExtended</li>
     <li IfModActive="asunib.TheseAreOurPeople">Common/Mods/TheseAreOurPeople</li>
     <li IfModActiveAll="asunib.TheseAreOurPeople,smashphil.dropspot">Common/Mods/TheseAreOurPeopleAndTradeShipsDropSpot</li>
     <li IfModActiveAll="asunib.TheseAreOurPeople,OskarPotocki.VanillaFactionsExpanded.Core">Common/Mods/TheseAreOurPeopleAndVanillaExpandedFramework</li>
     <li IfModActive="cyanobot.toddlers">Common/Mods/Toddlers</li>
     <li IfModActive="VanillaExpanded.VAPPE">Common/Mods/VanillaApparelExpanded</li>
-    <li IfModActive="VanillaExpanded.VARME">Common/Mods/VanillaArmorExpanded</li>
     <li IfModActive="VanillaExpanded.VBrewE">Common/Mods/VanillaBrewingExpanded</li>
     <li IfModActive="VanillaExpanded.VCookE">Common/Mods/VanillaCookingExpanded</li>
     <li IfModActive="VanillaExpanded.VCookEHaute">Common/Mods/VanillaCookingExpandedHaute</li>

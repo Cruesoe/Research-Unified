@@ -6,7 +6,7 @@
       <xpath>/Defs/ThingDef[defName="VHE_TableBarber"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Culture</li>
+          <li>VFET_Culture</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -14,7 +14,7 @@
       <xpath>/Defs/ThingDef[defName="VHE_TableBarber"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Culture</li>
+          <li>VFET_Culture</li>
         </researchPrerequisites>
       </value>
     </nomatch>

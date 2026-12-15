@@ -161,7 +161,7 @@
       <value>
         <researchPrerequisites Inherit="False">
           <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_FieldFortifications</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+          <li>VFET_Construction</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -170,7 +170,7 @@
       <value>
         <researchPrerequisites Inherit="False">
           <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_FieldFortifications</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+          <li>VFET_Construction</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -200,7 +200,7 @@
       <xpath>/Defs/ThingDef[defName="VFES_Trench"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+          <li>VFET_Construction</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -208,7 +208,7 @@
       <xpath>/Defs/ThingDef[defName="VFES_Trench"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+          <li>VFET_Construction</li>
         </researchPrerequisites>
       </value>
     </nomatch>

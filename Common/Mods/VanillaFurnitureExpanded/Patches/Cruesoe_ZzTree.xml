@@ -48,7 +48,7 @@
       <xpath>/Defs/ThingDef[defName="Bed_StoneSlab"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -56,7 +56,7 @@
       <xpath>/Defs/ThingDef[defName="Bed_StoneSlab"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -117,7 +117,7 @@
       <value>
         <researchPrerequisites Inherit="False">
           <li>ComplexFurniture</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -126,7 +126,7 @@
       <value>
         <researchPrerequisites Inherit="False">
           <li>ComplexFurniture</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -195,7 +195,7 @@
       <value>
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_GamingTables</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -204,7 +204,7 @@
       <value>
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_GamingTables</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -390,7 +390,7 @@
       <xpath>/Defs/ThingDef[defName="VFE_Bed_StoneSlabDouble"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -398,7 +398,7 @@
       <xpath>/Defs/ThingDef[defName="VFE_Bed_StoneSlabDouble"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -429,7 +429,7 @@
       <value>
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_ElectricLights</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
           <li>Smithing</li>
         </researchPrerequisites>
       </value>
@@ -439,7 +439,7 @@
       <value>
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_ElectricLights</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
           <li>Smithing</li>
         </researchPrerequisites>
       </value>

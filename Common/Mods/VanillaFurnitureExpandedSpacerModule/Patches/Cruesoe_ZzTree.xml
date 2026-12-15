@@ -52,7 +52,7 @@
       <xpath>/Defs/ThingDef[defName="Table_interactive_1x1c"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
           <li MayRequire="vanillaexpanded.vfespacer">SpacerElectronics</li>
           <li>Fabrication</li>
         </researchPrerequisites>
@@ -62,7 +62,7 @@
       <xpath>/Defs/ThingDef[defName="Table_interactive_1x1c"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
           <li MayRequire="vanillaexpanded.vfespacer">SpacerElectronics</li>
           <li>Fabrication</li>
         </researchPrerequisites>
@@ -75,7 +75,7 @@
       <xpath>/Defs/ThingDef[defName="Table_interactive_2x2c"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
           <li MayRequire="vanillaexpanded.vfespacer">SpacerElectronics</li>
           <li>Fabrication</li>
         </researchPrerequisites>
@@ -85,7 +85,7 @@
       <xpath>/Defs/ThingDef[defName="Table_interactive_2x2c"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
           <li MayRequire="vanillaexpanded.vfespacer">SpacerElectronics</li>
           <li>Fabrication</li>
         </researchPrerequisites>

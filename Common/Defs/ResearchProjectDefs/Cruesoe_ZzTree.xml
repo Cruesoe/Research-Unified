@@ -147,7 +147,7 @@
     <researchViewX>18.10</researchViewX>
     <researchViewY>0.00</researchViewY>
     <prerequisites>
-      <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+      <li>VFET_Furniture</li>
     </prerequisites>
     <tags>
       <li>ClassicStart</li>
@@ -177,7 +177,7 @@
     <researchViewX>10.00</researchViewX>
     <researchViewY>6.10</researchViewY>
     <prerequisites>
-      <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+      <li>VFET_Construction</li>
     </prerequisites>
     <tags>
       <li>ClassicStart</li>
@@ -338,7 +338,7 @@
     <researchViewX>11.91</researchViewX>
     <researchViewY>7.93</researchViewY>
     <prerequisites>
-      <li MayRequire="oskarpotocki.vfe.tribals">VFET_Weapons</li>
+      <li>VFET_Weapons</li>
       <li>Cruesoe_PrimitiveWeapons</li>
     </prerequisites>
   </ResearchProjectDef>
@@ -515,32 +515,6 @@
     </prerequisites>
     <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
   </ResearchProjectDef>
-  <VFETribals.TribalResearchProjectDef MayRequire="oskarpotocki.vfe.tribals,vanillaexpanded.vwetb">
-    <defName>Cruesoe_HeavyTribalWeapons</defName>
-    <label>heavy tribal weapons</label>
-    <description>Craft heavy clubs, warmauls, hammers, sabers and daggers from dense wood and megafauna bone.</description>
-    <baseCost>30</baseCost>
-    <techLevel>Animal</techLevel>
-    <tab>VFET_Basics</tab>
-    <researchViewX>4.00</researchViewX>
-    <researchViewY>3.50</researchViewY>
-    <prerequisites>
-      <li MayRequire="oskarpotocki.vfe.tribals">VFET_Weapons</li>
-    </prerequisites>
-  </VFETribals.TribalResearchProjectDef>
-  <VFETribals.TribalResearchProjectDef MayRequire="oskarpotocki.vfe.tribals">
-    <defName>Cruesoe_HeavyTribalwear</defName>
-    <label>heavy tribalwear</label>
-    <description>Craft heavier tribal garments and pelt coats for harsher climates.</description>
-    <baseCost>15</baseCost>
-    <techLevel>Animal</techLevel>
-    <tab>VFET_Basics</tab>
-    <researchViewX>3.00</researchViewX>
-    <researchViewY>2.10</researchViewY>
-    <prerequisites>
-      <li MayRequire="oskarpotocki.vfe.tribals">VFET_Tribalwear</li>
-    </prerequisites>
-  </VFETribals.TribalResearchProjectDef>
   <ResearchProjectDef MayRequireAnyOf="oskarpotocki.vanillafactionsexpanded.settlersmodule,vanillaexpanded.vwe">
     <defName>Cruesoe_HuntingRifles</defName>
     <label>hunting rifles</label>
@@ -602,19 +576,6 @@
       <li>Cruesoe_FineMeals</li>
     </prerequisites>
   </ResearchProjectDef>
-  <VFETribals.TribalResearchProjectDef MayRequire="oskarpotocki.vfe.tribals,sd.leafskirt">
-    <defName>Cruesoe_Leafwear</defName>
-    <label>leafwear</label>
-    <description>Craft simple garments from leaves and plant fibers.</description>
-    <baseCost>10</baseCost>
-    <techLevel>Animal</techLevel>
-    <tab>VFET_Basics</tab>
-    <researchViewX>1.00</researchViewX>
-    <researchViewY>2.10</researchViewY>
-    <prerequisites>
-      <li MayRequire="oskarpotocki.vfe.tribals">VFET_Fire</li>
-    </prerequisites>
-  </VFETribals.TribalResearchProjectDef>
   <ResearchProjectDef MayRequireAnyOf="oskarpotocki.vfe.medieval2,vanillaexpanded.vwe">
     <defName>Cruesoe_Longbows</defName>
     <label>longbows</label>
@@ -674,8 +635,8 @@
     <researchViewX>11.91</researchViewX>
     <researchViewY>5.49</researchViewY>
     <prerequisites>
-      <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
-      <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+      <li>VFET_Furniture</li>
+      <li>VFET_Agriculture</li>
       <li>Cruesoe_Carpentry</li>
     </prerequisites>
     <tags>
@@ -691,7 +652,7 @@
     <researchViewX>10.00</researchViewX>
     <researchViewY>8.54</researchViewY>
     <prerequisites>
-      <li MayRequire="oskarpotocki.vfe.tribals">VFET_Weapons</li>
+      <li>VFET_Weapons</li>
     </prerequisites>
   </ResearchProjectDef>
   <ResearchProjectDef>
@@ -758,7 +719,7 @@
     <researchViewX>11.91</researchViewX>
     <researchViewY>6.10</researchViewY>
     <prerequisites>
-      <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+      <li>VFET_Furniture</li>
       <li>Cruesoe_Carpentry</li>
     </prerequisites>
     <tags>
@@ -817,7 +778,7 @@
     <researchViewX>10.00</researchViewX>
     <researchViewY>1.83</researchViewY>
     <prerequisites>
-      <li MayRequire="oskarpotocki.vfe.tribals">VFET_Fire</li>
+      <li>VFET_Fire</li>
     </prerequisites>
     <tags>
       <li>ClassicStart</li>
@@ -897,7 +858,7 @@
     <researchViewX>10.00</researchViewX>
     <researchViewY>0.61</researchViewY>
     <prerequisites>
-      <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+      <li>VFET_Agriculture</li>
     </prerequisites>
   </ResearchProjectDef>
   <ResearchProjectDef>
@@ -1048,7 +1009,7 @@ Manufacture an advanced artificial heart. It has synthetic muscle fibers for a r
     <researchViewX>10.00</researchViewX>
     <researchViewY>1.22</researchViewY>
     <prerequisites>
-      <li MayRequire="oskarpotocki.vfe.tribals">VFET_Tribalwear</li>
+      <li>VFET_Tribalwear</li>
     </prerequisites>
   </ResearchProjectDef>
   <ResearchProjectDef MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs">
@@ -1083,19 +1044,6 @@ Manufacture an advanced artificial heart. It has synthetic muscle fibers for a r
       <li>MultiAnalyzer</li>
     </requiredResearchFacilities>
   </ResearchProjectDef>
-  <VFETribals.TribalResearchProjectDef MayRequire="oskarpotocki.vfe.tribals">
-    <defName>Cruesoe_WarTribalwear</defName>
-    <label>war tribalwear</label>
-    <description>Craft reinforced tribalwear, war masks and wooden armor for battle.</description>
-    <baseCost>20</baseCost>
-    <techLevel>Animal</techLevel>
-    <tab>VFET_Basics</tab>
-    <researchViewX>4.00</researchViewX>
-    <researchViewY>2.10</researchViewY>
-    <prerequisites>
-      <li MayRequire="oskarpotocki.vfe.tribals">Cruesoe_HeavyTribalwear</li>
-    </prerequisites>
-  </VFETribals.TribalResearchProjectDef>
   <ResearchProjectDef MayRequireAnyOf="dubwise.dubsbadhygiene,farxmai2.dbh.expanded">
     <defName>Cruesoe_WaterSupply</defName>
     <label>water supply</label>

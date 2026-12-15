@@ -8,7 +8,7 @@
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_Carpentry</li>
           <li>Smithing</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+          <li>VFET_Agriculture</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -18,7 +18,7 @@
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_Carpentry</li>
           <li>Smithing</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+          <li>VFET_Agriculture</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -29,8 +29,8 @@
       <xpath>/Defs/ThingDef[defName="MDV_HayFlap"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+          <li>VFET_Construction</li>
+          <li>VFET_Agriculture</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -38,8 +38,8 @@
       <xpath>/Defs/ThingDef[defName="MDV_HayFlap"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+          <li>VFET_Construction</li>
+          <li>VFET_Agriculture</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -51,7 +51,7 @@
       <value>
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_Carpentry</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+          <li>VFET_Agriculture</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -60,7 +60,7 @@
       <value>
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_Carpentry</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+          <li>VFET_Agriculture</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -73,7 +73,7 @@
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_Architecture</li>
           <li>Cruesoe_Carpentry</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+          <li>VFET_Agriculture</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -83,7 +83,7 @@
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_Architecture</li>
           <li>Cruesoe_Carpentry</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+          <li>VFET_Agriculture</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -95,7 +95,7 @@
       <value>
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_Architecture</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -104,7 +104,7 @@
       <value>
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_Architecture</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -116,7 +116,7 @@
       <value>
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_Architecture</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -125,7 +125,7 @@
       <value>
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_Architecture</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </nomatch>

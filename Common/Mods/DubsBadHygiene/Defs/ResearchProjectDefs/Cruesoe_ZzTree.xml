@@ -9,7 +9,7 @@
     <researchViewX>11.91</researchViewX>
     <researchViewY>4.88</researchViewY>
     <prerequisites>
-      <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+      <li>VFET_Construction</li>
       <li>Cruesoe_Carpentry</li>
     </prerequisites>
     <tags>

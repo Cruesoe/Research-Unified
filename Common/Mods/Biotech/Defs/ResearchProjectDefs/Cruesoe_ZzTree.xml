@@ -69,7 +69,7 @@
     <researchViewX>11.91</researchViewX>
     <researchViewY>8.54</researchViewY>
     <prerequisites>
-      <li MayRequire="oskarpotocki.vfe.tribals">VFET_Bow</li>
+      <li>VFET_Bow</li>
       <li>Cruesoe_PrimitiveWeapons</li>
     </prerequisites>
   </ResearchProjectDef>

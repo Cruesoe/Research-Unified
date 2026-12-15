@@ -6,7 +6,7 @@
       <xpath>/Defs/ThingDef[defName="Apparel_BabyTribal"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Tribalwear</li>
+          <li>VFET_Tribalwear</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -14,7 +14,7 @@
       <xpath>/Defs/ThingDef[defName="Apparel_BabyTribal"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Tribalwear</li>
+          <li>VFET_Tribalwear</li>
         </researchPrerequisites>
       </value>
     </nomatch>

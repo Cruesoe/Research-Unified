@@ -5,13 +5,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/RecipeDef[defName="Make_Leaf_Skirt"]/researchPrerequisite</xpath>
       <value>
-        <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals,sd.leafskirt">Cruesoe_Leafwear</researchPrerequisite>
+        <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/RecipeDef[defName="Make_Leaf_Skirt"]</xpath>
       <value>
-        <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals,sd.leafskirt">Cruesoe_Leafwear</researchPrerequisite>
+        <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
       </value>
     </nomatch>
   </Operation>

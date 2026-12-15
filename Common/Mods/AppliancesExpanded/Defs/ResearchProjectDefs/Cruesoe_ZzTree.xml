@@ -33,7 +33,7 @@
     <researchViewX>31.91</researchViewX>
     <researchViewY>3.05</researchViewY>
     <prerequisites>
-      <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+      <li>VFET_Furniture</li>
       <li>Smithing</li>
     </prerequisites>
   </ResearchProjectDef>

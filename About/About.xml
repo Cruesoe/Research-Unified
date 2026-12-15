@@ -36,6 +36,7 @@ Not compatible with Research: Total or Research: Inflation, which change researc
     <li>asunib.TheseAreOurPeople</li>
     <li>Bart.EM</li>
     <li>CETeam.CombatExtended</li>
+    <li>CETeam.CombatExtendedMelee</li>
     <li>cyanobot.toddlers</li>
     <li>det.boglegs</li>
     <li>det.halffoot</li>
@@ -46,6 +47,7 @@ Not compatible with Research: Total or Research: Inflation, which change researc
     <li>Kharshuf.JusticeForFlagstone</li>
     <li>LazyFridayStudio.UIRethemed.Core</li>
     <li>local.moredoorvariants</li>
+    <li>LoveyDovey.FeralMating.WithFoxgirlWife</li>
     <li>Memegoddess.ReplaceStuff</li>
     <li>Mortis.ApexMechanoids</li>
     <li>Nishe.SICoffeesandTeas</li>
@@ -65,6 +67,7 @@ Not compatible with Research: Total or Research: Inflation, which change researc
     <li>ReBuild.COTR.DoorsAndCorners</li>
     <li>RedMattis.Dryads</li>
     <li>ReGrowth.BOTR.Core</li>
+    <li>Rosalina.Mating.Press</li>
     <li>sarg.alphacrafts</li>
     <li>sarg.alphamechs</li>
     <li>sbz.Bookcase</li>
@@ -80,7 +83,6 @@ Not compatible with Research: Total or Research: Inflation, which change researc
     <li>VanillaExpanded.HelixienGas</li>
     <li>VanillaExpanded.Temperature</li>
     <li>VanillaExpanded.VAPPE</li>
-    <li>VanillaExpanded.VARME</li>
     <li>VanillaExpanded.VBrewE</li>
     <li>VanillaExpanded.VCookE</li>
     <li>VanillaExpanded.VCookEHaute</li>

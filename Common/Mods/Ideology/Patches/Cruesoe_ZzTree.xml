@@ -67,7 +67,7 @@
       <xpath>/Defs/ThingDef[defName="AnimalistSlab_Broad"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -75,7 +75,7 @@
       <xpath>/Defs/ThingDef[defName="AnimalistSlab_Broad"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -86,7 +86,7 @@
       <xpath>/Defs/ThingDef[defName="AnimalistSlab_Medium"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -94,7 +94,7 @@
       <xpath>/Defs/ThingDef[defName="AnimalistSlab_Medium"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -434,7 +434,7 @@
       <xpath>/Defs/ThingDef[defName="RusticRug_Broad"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -442,7 +442,7 @@
       <xpath>/Defs/ThingDef[defName="RusticRug_Broad"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -453,7 +453,7 @@
       <xpath>/Defs/ThingDef[defName="RusticRug_Medium"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -461,7 +461,7 @@
       <xpath>/Defs/ThingDef[defName="RusticRug_Medium"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -510,7 +510,7 @@
       <xpath>/Defs/ThingDef[defName="SpikecoreFloorStar_Broad"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -518,7 +518,7 @@
       <xpath>/Defs/ThingDef[defName="SpikecoreFloorStar_Broad"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -529,7 +529,7 @@
       <xpath>/Defs/ThingDef[defName="SpikecoreFloorStar_Medium"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -537,7 +537,7 @@
       <xpath>/Defs/ThingDef[defName="SpikecoreFloorStar_Medium"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </researchPrerequisites>
       </value>
     </nomatch>

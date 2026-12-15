@@ -96,14 +96,14 @@
     <match Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Obelisk"]/prerequisites</xpath>
       <value>
-        <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+        <li>VFET_Furniture</li>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Obelisk"]</xpath>
       <value>
         <prerequisites>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </prerequisites>
       </value>
     </nomatch>
@@ -130,14 +130,14 @@
     <match Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Pottery"]/prerequisites</xpath>
       <value>
-        <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+        <li>VFET_Furniture</li>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Pottery"]</xpath>
       <value>
         <prerequisites>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </prerequisites>
       </value>
     </nomatch>
@@ -164,14 +164,14 @@
     <match Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Rugs"]/prerequisites</xpath>
       <value>
-        <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+        <li>VFET_Furniture</li>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Rugs"]</xpath>
       <value>
         <prerequisites>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </prerequisites>
       </value>
     </nomatch>
@@ -215,14 +215,14 @@
     <match Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_WallCarvings"]/prerequisites</xpath>
       <value>
-        <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+        <li>VFET_Furniture</li>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_WallCarvings"]</xpath>
       <value>
         <prerequisites>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Furniture</li>
+          <li>VFET_Furniture</li>
         </prerequisites>
       </value>
     </nomatch>
@@ -249,14 +249,14 @@
     <match Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Wallpapers"]/prerequisites</xpath>
       <value>
-        <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+        <li>VFET_Construction</li>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_Wallpapers"]</xpath>
       <value>
         <prerequisites>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+          <li>VFET_Construction</li>
         </prerequisites>
       </value>
     </nomatch>

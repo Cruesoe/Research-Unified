@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>VFET_Fire</defName>
+    <label>fire</label>
+    <description>Learn to make and keep a fire, for warmth, light and cooking.</description>
+    <baseCost>50</baseCost>
+    <techLevel>Animal</techLevel>
+    <tab>Main</tab>
+    <researchViewX>0.00</researchViewX>
+    <researchViewY>1.40</researchViewY>
+    <modExtensions>
+      <li Class="ResearchUnified.BasicUnlocksExtension">
+        <workTypes>
+          <li>Firefighter</li>
+        </workTypes>
+        <workTags>
+          <li>Firefighting</li>
+        </workTags>
+      </li>
+    </modExtensions>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>VFET_Agriculture</defName>
+    <label>agriculture</label>
+    <description>Learn to sow and tend staple crops.</description>
+    <baseCost>50</baseCost>
+    <techLevel>Animal</techLevel>
+    <tab>Main</tab>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>0.00</researchViewY>
+    <prerequisites>
+      <li>VFET_Fire</li>
+    </prerequisites>
+    <modExtensions>
+      <li Class="ResearchUnified.BasicUnlocksExtension">
+        <workTypes>
+          <li>Growing</li>
+        </workTypes>
+        <designators>
+          <li>Designator_ZoneAdd_Growing</li>
+        </designators>
+      </li>
+    </modExtensions>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>VFET_Cultivation</defName>
+    <label>cultivation</label>
+    <description>Learn to grow a wider range of crops, including the harder ones.</description>
+    <baseCost>50</baseCost>
+    <techLevel>Animal</techLevel>
+    <tab>Main</tab>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>0.00</researchViewY>
+    <prerequisites>
+      <li>VFET_Agriculture</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>VFET_Medicine</defName>
+    <label>medicine</label>
+    <description>Learn to treat wounds and illness with herbs.</description>
+    <baseCost>70</baseCost>
+    <techLevel>Animal</techLevel>
+    <tab>Main</tab>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>0.00</researchViewY>
+    <prerequisites>
+      <li>VFET_Cultivation</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>VFET_AnimalHandling</defName>
+    <label>animal handling</label>
+    <description>Learn to tame, keep and slaughter animals.</description>
+    <baseCost>50</baseCost>
+    <techLevel>Animal</techLevel>
+    <tab>Main</tab>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>0.70</researchViewY>
+    <prerequisites>
+      <li>VFET_Fire</li>
+    </prerequisites>
+    <modExtensions>
+      <li Class="ResearchUnified.BasicUnlocksExtension">
+        <workTypes>
+          <li>Handling</li>
+        </workTypes>
+        <designators>
+          <li>Designator_Tame</li>
+          <li>Designator_Slaughter</li>
+        </designators>
+      </li>
+    </modExtensions>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>VFET_Mining</defName>
+    <label>mining</label>
+    <description>Learn to dig through rock and smooth stone.</description>
+    <baseCost>50</baseCost>
+    <techLevel>Animal</techLevel>
+    <tab>Main</tab>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>1.40</researchViewY>
+    <prerequisites>
+      <li>VFET_Fire</li>
+    </prerequisites>
+    <modExtensions>
+      <li Class="ResearchUnified.BasicUnlocksExtension">
+        <workTypes>
+          <li>Mining</li>
+        </workTypes>
+        <designators>
+          <li>Designator_Mine</li>
+          <li>Designator_SmoothSurface</li>
+        </designators>
+      </li>
+    </modExtensions>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>VFET_Construction</defName>
+    <label>construction</label>
+    <description>Learn to raise walls and roofs and lay floors.</description>
+    <baseCost>50</baseCost>
+    <techLevel>Animal</techLevel>
+    <tab>Main</tab>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>1.40</researchViewY>
+    <prerequisites>
+      <li>VFET_Mining</li>
+    </prerequisites>
+    <modExtensions>
+      <li Class="ResearchUnified.BasicUnlocksExtension">
+        <designators>
+          <li>Designator_AreaBuildRoof</li>
+          <li>Designator_RemoveFloor</li>
+          <li>Designator_RemoveFoundation</li>
+        </designators>
+      </li>
+    </modExtensions>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>VFET_Furniture</defName>
+    <label>furniture</label>
+    <description>Learn to make simple furniture.</description>
+    <baseCost>70</baseCost>
+    <techLevel>Animal</techLevel>
+    <tab>Main</tab>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>1.40</researchViewY>
+    <prerequisites>
+      <li>VFET_Construction</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>VFET_Tribalwear</defName>
+    <label>tribalwear</label>
+    <description>Learn to make simple clothing from hides and plants.</description>
+    <baseCost>50</baseCost>
+    <techLevel>Animal</techLevel>
+    <tab>Main</tab>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>2.10</researchViewY>
+    <prerequisites>
+      <li>VFET_Fire</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>VFET_Hunting</defName>
+    <label>hunting</label>
+    <description>Learn to hunt animals and butcher what is caught.</description>
+    <baseCost>50</baseCost>
+    <techLevel>Animal</techLevel>
+    <tab>Main</tab>
+    <researchViewX>1.00</researchViewX>
+    <researchViewY>2.80</researchViewY>
+    <prerequisites>
+      <li>VFET_Fire</li>
+    </prerequisites>
+    <modExtensions>
+      <li Class="ResearchUnified.BasicUnlocksExtension">
+        <workTypes>
+          <li>Hunting</li>
+        </workTypes>
+        <designators>
+          <li>Designator_Hunt</li>
+        </designators>
+      </li>
+    </modExtensions>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>VFET_Weapons</defName>
+    <label>weapons</label>
+    <description>Learn to make simple weapons.</description>
+    <baseCost>50</baseCost>
+    <techLevel>Animal</techLevel>
+    <tab>Main</tab>
+    <researchViewX>2.00</researchViewX>
+    <researchViewY>2.80</researchViewY>
+    <prerequisites>
+      <li>VFET_Hunting</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>VFET_Bow</defName>
+    <label>bow</label>
+    <description>Learn to make the short bow.</description>
+    <baseCost>70</baseCost>
+    <techLevel>Animal</techLevel>
+    <tab>Main</tab>
+    <researchViewX>3.00</researchViewX>
+    <researchViewY>2.80</researchViewY>
+    <prerequisites>
+      <li>VFET_Weapons</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>VFET_Culture</defName>
+    <label>culture</label>
+    <description>Learn to pass knowledge on and study the world, the start of research.</description>
+    <baseCost>100</baseCost>
+    <techLevel>Animal</techLevel>
+    <tab>Main</tab>
+    <researchViewX>4.00</researchViewX>
+    <researchViewY>1.40</researchViewY>
+    <prerequisites>
+      <li>VFET_Medicine</li>
+      <li>VFET_Tribalwear</li>
+      <li>VFET_Furniture</li>
+      <li>VFET_AnimalHandling</li>
+      <li>VFET_Bow</li>
+    </prerequisites>
+    <modExtensions>
+      <li Class="ResearchUnified.BasicUnlocksExtension">
+        <workTags>
+          <li>Intellectual</li>
+        </workTags>
+      </li>
+    </modExtensions>
+  </ResearchProjectDef>
+</Defs>

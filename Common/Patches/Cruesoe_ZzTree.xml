@@ -215,13 +215,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/RecipeDef[defName="Make_Kibble"]/researchPrerequisite</xpath>
       <value>
-        <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_AnimalHandling</researchPrerequisite>
+        <researchPrerequisite>VFET_AnimalHandling</researchPrerequisite>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/RecipeDef[defName="Make_Kibble"]</xpath>
       <value>
-        <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_AnimalHandling</researchPrerequisite>
+        <researchPrerequisite>VFET_AnimalHandling</researchPrerequisite>
       </value>
     </nomatch>
   </Operation>
@@ -230,13 +230,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/RecipeDef[defName="Make_Patchleather"]/researchPrerequisite</xpath>
       <value>
-        <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Tribalwear</researchPrerequisite>
+        <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/RecipeDef[defName="Make_Patchleather"]</xpath>
       <value>
-        <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Tribalwear</researchPrerequisite>
+        <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
       </value>
     </nomatch>
   </Operation>
@@ -683,7 +683,7 @@
       <xpath>/Defs/ThingDef[defName="AnimalFlap"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_AnimalHandling</li>
+          <li>VFET_AnimalHandling</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -691,7 +691,7 @@
       <xpath>/Defs/ThingDef[defName="AnimalFlap"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_AnimalHandling</li>
+          <li>VFET_AnimalHandling</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -913,13 +913,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ThingDef[defName="Apparel_TribalA"]/recipeMaker/researchPrerequisite</xpath>
             <value>
-              <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Tribalwear</researchPrerequisite>
+              <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ThingDef[defName="Apparel_TribalA"]/recipeMaker</xpath>
             <value>
-              <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Tribalwear</researchPrerequisite>
+              <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
             </value>
           </nomatch>
         </li>
@@ -929,7 +929,7 @@
       <xpath>/Defs/ThingDef[defName="Apparel_TribalA"]</xpath>
       <value>
         <recipeMaker>
-          <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Tribalwear</researchPrerequisite>
+          <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
         </recipeMaker>
       </value>
     </nomatch>
@@ -973,13 +973,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ThingDef[defName="Apparel_WarMask"]/recipeMaker/researchPrerequisite</xpath>
             <value>
-              <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">Cruesoe_WarTribalwear</researchPrerequisite>
+              <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ThingDef[defName="Apparel_WarMask"]/recipeMaker</xpath>
             <value>
-              <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">Cruesoe_WarTribalwear</researchPrerequisite>
+              <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
             </value>
           </nomatch>
         </li>
@@ -989,7 +989,7 @@
       <xpath>/Defs/ThingDef[defName="Apparel_WarMask"]</xpath>
       <value>
         <recipeMaker>
-          <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">Cruesoe_WarTribalwear</researchPrerequisite>
+          <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
         </recipeMaker>
       </value>
     </nomatch>
@@ -1003,13 +1003,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ThingDef[defName="Apparel_WarVeil"]/recipeMaker/researchPrerequisite</xpath>
             <value>
-              <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Tribalwear</researchPrerequisite>
+              <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ThingDef[defName="Apparel_WarVeil"]/recipeMaker</xpath>
             <value>
-              <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Tribalwear</researchPrerequisite>
+              <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
             </value>
           </nomatch>
         </li>
@@ -1019,7 +1019,7 @@
       <xpath>/Defs/ThingDef[defName="Apparel_WarVeil"]</xpath>
       <value>
         <recipeMaker>
-          <researchPrerequisite MayRequire="oskarpotocki.vfe.tribals">VFET_Tribalwear</researchPrerequisite>
+          <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
         </recipeMaker>
       </value>
     </nomatch>
@@ -1049,7 +1049,7 @@
       <xpath>/Defs/ThingDef[defName="Barricade"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+          <li>VFET_Construction</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -1057,7 +1057,7 @@
       <xpath>/Defs/ThingDef[defName="Barricade"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+          <li>VFET_Construction</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -1698,7 +1698,7 @@
       <value>
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_Carpentry</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+          <li>VFET_Agriculture</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -1707,7 +1707,7 @@
       <value>
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_Carpentry</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+          <li>VFET_Agriculture</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -1758,7 +1758,7 @@
       <xpath>/Defs/ThingDef[defName="EggBox"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_AnimalHandling</li>
+          <li>VFET_AnimalHandling</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -1766,7 +1766,7 @@
       <xpath>/Defs/ThingDef[defName="EggBox"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_AnimalHandling</li>
+          <li>VFET_AnimalHandling</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -1861,7 +1861,7 @@
       <xpath>/Defs/ThingDef[defName="Fence"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_AnimalHandling</li>
+          <li>VFET_AnimalHandling</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -1869,7 +1869,7 @@
       <xpath>/Defs/ThingDef[defName="Fence"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_AnimalHandling</li>
+          <li>VFET_AnimalHandling</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -1880,7 +1880,7 @@
       <xpath>/Defs/ThingDef[defName="FenceGate"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_AnimalHandling</li>
+          <li>VFET_AnimalHandling</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -1888,7 +1888,7 @@
       <xpath>/Defs/ThingDef[defName="FenceGate"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_AnimalHandling</li>
+          <li>VFET_AnimalHandling</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -2568,7 +2568,7 @@
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_Architecture</li>
           <li>Cruesoe_Carpentry</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+          <li>VFET_Agriculture</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -2578,7 +2578,7 @@
         <researchPrerequisites Inherit="False">
           <li>Cruesoe_Architecture</li>
           <li>Cruesoe_Carpentry</li>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+          <li>VFET_Agriculture</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -2589,7 +2589,7 @@
       <xpath>/Defs/ThingDef[defName="PenMarker"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_AnimalHandling</li>
+          <li>VFET_AnimalHandling</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -2597,7 +2597,7 @@
       <xpath>/Defs/ThingDef[defName="PenMarker"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_AnimalHandling</li>
+          <li>VFET_AnimalHandling</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -2646,7 +2646,7 @@
       <xpath>/Defs/ThingDef[defName="Sandbags"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+          <li>VFET_Construction</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -2654,7 +2654,7 @@
       <xpath>/Defs/ThingDef[defName="Sandbags"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+          <li>VFET_Construction</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -3153,7 +3153,7 @@
       <xpath>/Defs/ThingDef[defName="TrapSpike"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Weapons</li>
+          <li>VFET_Weapons</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -3161,7 +3161,7 @@
       <xpath>/Defs/ThingDef[defName="TrapSpike"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Weapons</li>
+          <li>VFET_Weapons</li>
         </researchPrerequisites>
       </value>
     </nomatch>
@@ -3305,14 +3305,14 @@
     <match Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Autodoors"]/prerequisites</xpath>
       <value>
-        <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+        <li>VFET_Agriculture</li>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Autodoors"]</xpath>
       <value>
         <prerequisites>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+          <li>VFET_Agriculture</li>
         </prerequisites>
       </value>
     </nomatch>
@@ -3343,14 +3343,14 @@
     <match Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Brewing"]/prerequisites</xpath>
       <value>
-        <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+        <li>VFET_Agriculture</li>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Brewing"]</xpath>
       <value>
         <prerequisites>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+          <li>VFET_Agriculture</li>
         </prerequisites>
       </value>
     </nomatch>
@@ -3694,14 +3694,14 @@
     <match Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]/prerequisites</xpath>
       <value>
-        <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+        <li>VFET_Construction</li>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="PassiveCooler"]</xpath>
       <value>
         <prerequisites>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Construction</li>
+          <li>VFET_Construction</li>
         </prerequisites>
       </value>
     </nomatch>
@@ -3711,14 +3711,14 @@
     <match Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Pemmican"]/prerequisites</xpath>
       <value>
-        <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+        <li>VFET_Agriculture</li>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Pemmican"]</xpath>
       <value>
         <prerequisites>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+          <li>VFET_Agriculture</li>
         </prerequisites>
       </value>
     </nomatch>
@@ -3766,14 +3766,14 @@
     <match Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="PsychoidBrewing"]/prerequisites</xpath>
       <value>
-        <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+        <li>VFET_Agriculture</li>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="PsychoidBrewing"]</xpath>
       <value>
         <prerequisites>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+          <li>VFET_Agriculture</li>
         </prerequisites>
       </value>
     </nomatch>
@@ -3783,14 +3783,14 @@
     <match Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/prerequisites</xpath>
       <value>
-        <li MayRequire="oskarpotocki.vfe.tribals">VFET_Bow</li>
+        <li>VFET_Bow</li>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]</xpath>
       <value>
         <prerequisites>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Bow</li>
+          <li>VFET_Bow</li>
         </prerequisites>
       </value>
     </nomatch>
@@ -3968,14 +3968,60 @@
     <match Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="TreeSowing"]/prerequisites</xpath>
       <value>
-        <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+        <li>VFET_Agriculture</li>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="TreeSowing"]</xpath>
       <value>
         <prerequisites>
-          <li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li>
+          <li>VFET_Agriculture</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*[defName="VFET_Culture"]/prerequisites/li[text()="VFET_Medicine"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/*[defName="VFET_Culture"]/prerequisites/li[text()="VFET_Medicine"]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*[defName="VFET_Culture"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/*[defName="VFET_Culture"]/prerequisites</xpath>
+      <value>
+        <li>VFET_Agriculture</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/*[defName="VFET_Culture"]</xpath>
+      <value>
+        <prerequisites>
+          <li>VFET_Agriculture</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*[defName="VFET_Tribalwear"]/prerequisites/li[text()="VFET_Fire"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/*[defName="VFET_Tribalwear"]/prerequisites/li[text()="VFET_Fire"]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*[defName="VFET_Tribalwear"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/*[defName="VFET_Tribalwear"]/prerequisites</xpath>
+      <value>
+        <li>VFET_Tribalwear</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/*[defName="VFET_Tribalwear"]</xpath>
+      <value>
+        <prerequisites>
+          <li>VFET_Tribalwear</li>
         </prerequisites>
       </value>
     </nomatch>
