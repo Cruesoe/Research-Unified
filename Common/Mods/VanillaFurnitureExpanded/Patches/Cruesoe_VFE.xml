@@ -37,14 +37,6 @@
     </value>
   </Operation>
   <Operation Class="PatchOperationReplace">
-    <xpath>/Defs/ThingDef[defName="VFE_AnimalSarcophagus"]/researchPrerequisites</xpath>
-    <value>
-      <researchPrerequisites>
-        <li>Cruesoe_FineFurnishings</li>
-      </researchPrerequisites>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
     <xpath>/Defs/ThingDef[defName="Shelf_WeaponRack"]/researchPrerequisites</xpath>
     <value>
       <researchPrerequisites>
