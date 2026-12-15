@@ -1795,51 +1795,6 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_CropCultivation"]/researchViewX</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_CropCultivation"]/researchViewX</xpath>
-      <value>
-        <researchViewX>5</researchViewX>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_CropCultivation"]</xpath>
-      <value>
-        <researchViewX>5</researchViewX>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_CropCultivation"]/researchViewY</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_CropCultivation"]/researchViewY</xpath>
-      <value>
-        <researchViewY>0.7</researchViewY>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_CropCultivation"]</xpath>
-      <value>
-        <researchViewY>0.7</researchViewY>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_CropCultivation"]/tab</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_CropCultivation"]/tab</xpath>
-      <value>
-        <tab>Main</tab>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_CropCultivation"]</xpath>
-      <value>
-        <tab>Main</tab>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_ElectricLights"]/researchViewX</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_ElectricLights"]/researchViewX</xpath>
@@ -9111,7 +9066,6 @@
       <value>
         <prerequisites Inherit="False">
           <li>Cruesoe_Gardening</li>
-          <li>Cruesoe_CropCultivation</li>
         </prerequisites>
       </value>
     </match>
@@ -9120,7 +9074,6 @@
       <value>
         <prerequisites Inherit="False">
           <li>Cruesoe_Gardening</li>
-          <li>Cruesoe_CropCultivation</li>
         </prerequisites>
       </value>
     </nomatch>

@@ -183,7 +183,7 @@
       <xpath>/Defs/ResearchProjectDef[defName="RG_MushroomCultivation"]/prerequisites</xpath>
       <value>
         <prerequisites Inherit="False">
-          <li>Cruesoe_CropCultivation</li>
+          <li>VFET_Cultivation</li>
         </prerequisites>
       </value>
     </match>
@@ -191,7 +191,7 @@
       <xpath>/Defs/ResearchProjectDef[defName="RG_MushroomCultivation"]</xpath>
       <value>
         <prerequisites Inherit="False">
-          <li>Cruesoe_CropCultivation</li>
+          <li>VFET_Cultivation</li>
         </prerequisites>
       </value>
     </nomatch>

@@ -411,7 +411,7 @@
       <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Wine"]/prerequisites</xpath>
       <value>
         <prerequisites Inherit="False">
-          <li>Cruesoe_CropCultivation</li>
+          <li>VFET_Cultivation</li>
         </prerequisites>
       </value>
     </match>
@@ -419,7 +419,7 @@
       <xpath>/Defs/ResearchProjectDef[defName="VFEM2_Wine"]</xpath>
       <value>
         <prerequisites Inherit="False">
-          <li>Cruesoe_CropCultivation</li>
+          <li>VFET_Cultivation</li>
         </prerequisites>
       </value>
     </nomatch>

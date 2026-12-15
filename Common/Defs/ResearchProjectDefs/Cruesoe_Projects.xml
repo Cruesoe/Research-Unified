@@ -1,25 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <ResearchProjectDef>
-    <defName>Cruesoe_CropCultivation</defName>
-    <label>crop cultivation</label>
-    <description>Sow corn, cotton, haygrass and toxipotatoes.</description>
-    <baseCost>300</baseCost>
-    <techLevel>Neolithic</techLevel>
-    <tags>
-      <li>ClassicStart</li>
-    </tags>
-    <researchViewX>0.00</researchViewX>
-    <researchViewY>2.10</researchViewY>
-  </ResearchProjectDef>
-  <ResearchProjectDef>
     <defName>Cruesoe_Gardening</defName>
     <label>gardening</label>
-    <description>Sow flowers and dye plants, and build plant pots.</description>
+    <description>Sow flowers.</description>
     <baseCost>300</baseCost>
     <techLevel>Neolithic</techLevel>
     <prerequisites>
-      <li>Cruesoe_CropCultivation</li>
+      <li>VFET_Cultivation</li>
     </prerequisites>
     <tags>
       <li>ClassicStart</li>
