@@ -434,13 +434,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]/researchViewX</xpath>
             <value>
-              <researchViewX>18</researchViewX>
+              <researchViewX>39</researchViewX>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]</xpath>
             <value>
-              <researchViewX>18</researchViewX>
+              <researchViewX>39</researchViewX>
             </value>
           </nomatch>
         </li>
@@ -449,13 +449,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]/researchViewY</xpath>
             <value>
-              <researchViewY>1.4</researchViewY>
+              <researchViewY>8.4</researchViewY>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]</xpath>
             <value>
-              <researchViewY>1.4</researchViewY>
+              <researchViewY>8.4</researchViewY>
             </value>
           </nomatch>
         </li>
@@ -641,6 +641,21 @@
         <prerequisites Inherit="False">
           <li>BasicGravtech</li>
         </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]/techLevel</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]/techLevel</xpath>
+      <value>
+        <techLevel>Spacer</techLevel>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]</xpath>
+      <value>
+        <techLevel>Spacer</techLevel>
       </value>
     </nomatch>
   </Operation>

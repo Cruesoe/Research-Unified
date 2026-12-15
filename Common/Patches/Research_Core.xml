@@ -1271,13 +1271,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_BrainWiringImplants"]/researchViewX</xpath>
       <value>
-        <researchViewX>18</researchViewX>
+        <researchViewX>39</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_BrainWiringImplants"]</xpath>
       <value>
-        <researchViewX>18</researchViewX>
+        <researchViewX>39</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -1286,13 +1286,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_BrainWiringImplants"]/researchViewY</xpath>
       <value>
-        <researchViewY>0</researchViewY>
+        <researchViewY>9.1</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_BrainWiringImplants"]</xpath>
       <value>
-        <researchViewY>0</researchViewY>
+        <researchViewY>9.1</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -3894,13 +3894,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_SkinGlands"]/researchViewX</xpath>
             <value>
-              <researchViewX>38</researchViewX>
+              <researchViewX>46</researchViewX>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_SkinGlands"]</xpath>
             <value>
-              <researchViewX>38</researchViewX>
+              <researchViewX>46</researchViewX>
             </value>
           </nomatch>
         </li>
@@ -3909,13 +3909,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_SkinGlands"]/researchViewY</xpath>
             <value>
-              <researchViewY>4.2</researchViewY>
+              <researchViewY>5.6</researchViewY>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_SkinGlands"]</xpath>
             <value>
-              <researchViewY>4.2</researchViewY>
+              <researchViewY>5.6</researchViewY>
             </value>
           </nomatch>
         </li>
@@ -9235,5 +9235,45 @@
         <hiddenPrerequisites Inherit="False" />
       </value>
     </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_BrainWiringImplants"]/techLevel</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_BrainWiringImplants"]/techLevel</xpath>
+      <value>
+        <techLevel>Spacer</techLevel>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_BrainWiringImplants"]</xpath>
+      <value>
+        <techLevel>Spacer</techLevel>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Odyssey</li>
+      <li>Royalty</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_SkinGlands"]/techLevel</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_SkinGlands"]/techLevel</xpath>
+            <value>
+              <techLevel>Ultra</techLevel>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_SkinGlands"]</xpath>
+            <value>
+              <techLevel>Ultra</techLevel>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
   </Operation>
 </Patch>
