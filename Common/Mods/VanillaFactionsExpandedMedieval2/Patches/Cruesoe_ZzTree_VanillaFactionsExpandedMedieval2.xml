@@ -1386,7 +1386,7 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_ComplexWorkshops</li>
-                <li>Cruesoe_ResearchBench</li>
+                <li>ComplexFurniture</li>
               </researchPrerequisites>
             </value>
           </match>
@@ -1395,7 +1395,7 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_ComplexWorkshops</li>
-                <li>Cruesoe_ResearchBench</li>
+                <li>ComplexFurniture</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -1414,7 +1414,7 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_ComplexWorkshops</li>
-                <li>Cruesoe_ResearchBench</li>
+                <li>ComplexFurniture</li>
               </researchPrerequisites>
             </value>
           </match>
@@ -1423,7 +1423,7 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_ComplexWorkshops</li>
-                <li>Cruesoe_ResearchBench</li>
+                <li>ComplexFurniture</li>
               </researchPrerequisites>
             </value>
           </nomatch>

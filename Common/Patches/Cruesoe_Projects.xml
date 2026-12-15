@@ -1,14 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationAdd">
-    <xpath>/Defs/ThingDef[defName="SimpleResearchBench"]</xpath>
-    <value>
-      <researchPrerequisites>
-        <li>ComplexFurniture</li>
-      </researchPrerequisites>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationAdd">
     <xpath>/Defs/ThingDef[defName="Plant_Rose" or defName="Plant_Daylily" or defName="Plant_Dandelion"]/plant</xpath>
     <value>
       <sowResearchPrerequisites>
@@ -27,5 +19,86 @@
     <value>
       <description>Build passive coolers, vents and fireplaces to cool, warm and air rooms without electricity.</description>
     </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="CookMealSimple"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="CookMealSimple"]/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="CookMealSimple"]/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>VFET_Fire</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="CookMealSimple"]</xpath>
+            <value>
+              <researchPrerequisite>VFET_Fire</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="CookMealSimpleBulk"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="CookMealSimpleBulk"]/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="CookMealSimpleBulk"]/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite>VFET_Fire</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="CookMealSimpleBulk"]</xpath>
+            <value>
+              <researchPrerequisite>VFET_Fire</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="SmokeleafJoint"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="SmokeleafJoint"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="SmokeleafJoint"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="SmokeleafJoint"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>VFET_Cultivation</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="SmokeleafJoint"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>VFET_Cultivation</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="SmokeleafJoint"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite>VFET_Cultivation</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
   </Operation>
 </Patch>

@@ -63,7 +63,7 @@
     <label>axes</label>
     <description>Craft sturdy axes and heavy breach axes.</description>
     <baseCost>100</baseCost>
-    <techLevel>Neolithic</techLevel>
+    <techLevel>Medieval</techLevel>
     <researchViewX>15.72</researchViewX>
     <researchViewY>5.49</researchViewY>
     <prerequisites>
@@ -391,7 +391,7 @@
     <researchViewX>13.81</researchViewX>
     <researchViewY>1.83</researchViewY>
     <prerequisites>
-      <li>Cruesoe_SimpleMeals</li>
+      <li>VFET_Fire</li>
       <li>Cruesoe_BasicFurniture</li>
     </prerequisites>
     <tags>
@@ -615,23 +615,6 @@
     </prerequisites>
   </ResearchProjectDef>
   <ResearchProjectDef>
-    <defName>Cruesoe_PlantPots</defName>
-    <label>Plant pots</label>
-    <description>Build small pots capable of displaying beautiful decorative flowers.</description>
-    <baseCost>200</baseCost>
-    <techLevel>Neolithic</techLevel>
-    <researchViewX>11.91</researchViewX>
-    <researchViewY>5.49</researchViewY>
-    <prerequisites>
-      <li>VFET_Furniture</li>
-      <li>VFET_Agriculture</li>
-      <li>Cruesoe_Carpentry</li>
-    </prerequisites>
-    <tags>
-      <li>ClassicStart</li>
-    </tags>
-  </ResearchProjectDef>
-  <ResearchProjectDef>
     <defName>Cruesoe_PrimitiveWeapons</defName>
     <label>primitive weapons</label>
     <description>Craft knives, hatchets and tomahawks for close fighting and throwing.</description>
@@ -671,21 +654,6 @@
       <li>MultiAnalyzer</li>
     </requiredResearchFacilities>
   </ResearchProjectDef>
-  <ResearchProjectDef>
-    <defName>Cruesoe_ResearchBench</defName>
-    <label>Research bench</label>
-    <description>Construct a station capable of researching technologies.</description>
-    <baseCost>500</baseCost>
-    <techLevel>Neolithic</techLevel>
-    <researchViewX>13.81</researchViewX>
-    <researchViewY>4.27</researchViewY>
-    <prerequisites>
-      <li>Cruesoe_BasicFurniture</li>
-    </prerequisites>
-    <tags>
-      <li>ClassicStart</li>
-    </tags>
-  </ResearchProjectDef>
   <ResearchProjectDef MayRequireAnyOf="oskarpotocki.vanillafactionsexpanded.settlersmodule,vanillaexpanded.vwe">
     <defName>Cruesoe_Revolvers</defName>
     <label>revolvers</label>
@@ -697,22 +665,6 @@
     <prerequisites>
       <li>Gunsmithing</li>
     </prerequisites>
-  </ResearchProjectDef>
-  <ResearchProjectDef>
-    <defName>Cruesoe_Sarcophagus</defName>
-    <label>Sarcophagus</label>
-    <description>Build burial chambers for colonists, nobles, and beloved dead.</description>
-    <baseCost>400</baseCost>
-    <techLevel>Neolithic</techLevel>
-    <researchViewX>11.91</researchViewX>
-    <researchViewY>6.10</researchViewY>
-    <prerequisites>
-      <li>VFET_Furniture</li>
-      <li>Cruesoe_Carpentry</li>
-    </prerequisites>
-    <tags>
-      <li>ClassicStart</li>
-    </tags>
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>Cruesoe_SculptingBench</defName>
@@ -757,21 +709,6 @@
       <li>Gunsmithing</li>
     </prerequisites>
   </ResearchProjectDef>
-  <ResearchProjectDef>
-    <defName>Cruesoe_SimpleMeals</defName>
-    <label>Simple meals</label>
-    <description>Learn to prepare basic meals that will satiate your colonists.</description>
-    <baseCost>200</baseCost>
-    <techLevel>Neolithic</techLevel>
-    <researchViewX>10.00</researchViewX>
-    <researchViewY>1.83</researchViewY>
-    <prerequisites>
-      <li>VFET_Fire</li>
-    </prerequisites>
-    <tags>
-      <li>ClassicStart</li>
-    </tags>
-  </ResearchProjectDef>
   <ResearchProjectDef MayRequireAnyOf="dubwise.dubsbadhygiene,shavius.oreno.vfe.dubsbadhygiene">
     <defName>Cruesoe_SinksAndFountains</defName>
     <label>sinks and fountains</label>
@@ -805,7 +742,7 @@
     <label>smithed blades</label>
     <description>Forge spears, ikwas, cleavers and staves with simple smithing.</description>
     <baseCost>150</baseCost>
-    <techLevel>Neolithic</techLevel>
+    <techLevel>Medieval</techLevel>
     <researchViewX>15.72</researchViewX>
     <researchViewY>6.10</researchViewY>
     <prerequisites>
@@ -835,18 +772,6 @@
     <researchViewY>1.22</researchViewY>
     <prerequisites>
       <li>Gunsmithing</li>
-    </prerequisites>
-  </ResearchProjectDef>
-  <ResearchProjectDef>
-    <defName>Cruesoe_Smokeables</defName>
-    <label>Smokeables</label>
-    <description>Prepare smokeleaf joints, chewing smokeleaf and other smokeables.</description>
-    <baseCost>150</baseCost>
-    <techLevel>Neolithic</techLevel>
-    <researchViewX>10.00</researchViewX>
-    <researchViewY>0.61</researchViewY>
-    <prerequisites>
-      <li>VFET_Agriculture</li>
     </prerequisites>
   </ResearchProjectDef>
   <ResearchProjectDef>
@@ -986,18 +911,6 @@ Manufacture an advanced artificial heart. It has synthetic muscle fibers for a r
     <researchViewY>4.88</researchViewY>
     <prerequisites>
       <li MayRequire="ludeon.rimworld.biotech">ToxGas</li>
-    </prerequisites>
-  </ResearchProjectDef>
-  <ResearchProjectDef>
-    <defName>Cruesoe_TribalAccessories</defName>
-    <label>tribal accessories</label>
-    <description>Craft tribal headdresses and other simple accessories.</description>
-    <baseCost>200</baseCost>
-    <techLevel>Neolithic</techLevel>
-    <researchViewX>10.00</researchViewX>
-    <researchViewY>1.22</researchViewY>
-    <prerequisites>
-      <li>VFET_Tribalwear</li>
     </prerequisites>
   </ResearchProjectDef>
   <ResearchProjectDef MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs">

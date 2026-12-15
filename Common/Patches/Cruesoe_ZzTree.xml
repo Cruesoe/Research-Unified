@@ -265,50 +265,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="CookMealSimple"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/RecipeDef[defName="CookMealSimple"]/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/RecipeDef[defName="CookMealSimple"]/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite>Cruesoe_SimpleMeals</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/RecipeDef[defName="CookMealSimple"]</xpath>
-            <value>
-              <researchPrerequisite>Cruesoe_SimpleMeals</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="CookMealSimpleBulk"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/RecipeDef[defName="CookMealSimpleBulk"]/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/RecipeDef[defName="CookMealSimpleBulk"]/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite>Cruesoe_SimpleMeals</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/RecipeDef[defName="CookMealSimpleBulk"]</xpath>
-            <value>
-              <researchPrerequisite>Cruesoe_SimpleMeals</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/TerrainDef[defName="AncientBridge"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -2563,32 +2519,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Sarcophagus"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Sarcophagus"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Sarcophagus"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Sarcophagus</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Sarcophagus"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Sarcophagus</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="Shelf"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -2867,69 +2797,6 @@
             <value>
               <recipeMaker>
                 <researchPrerequisite>Cruesoe_ProstheticParts</researchPrerequisite>
-              </recipeMaker>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="SimpleResearchBench"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="SimpleResearchBench"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="SimpleResearchBench"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_ResearchBench</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="SimpleResearchBench"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_ResearchBench</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="SmokeleafJoint"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="SmokeleafJoint"]/recipeMaker</xpath>
-          <match Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>/Defs/ThingDef[defName="SmokeleafJoint"]/recipeMaker/researchPrerequisite</xpath>
-                <match Class="PatchOperationReplace">
-                  <xpath>/Defs/ThingDef[defName="SmokeleafJoint"]/recipeMaker/researchPrerequisite</xpath>
-                  <value>
-                    <researchPrerequisite>Cruesoe_Smokeables</researchPrerequisite>
-                  </value>
-                </match>
-                <nomatch Class="PatchOperationAdd">
-                  <xpath>/Defs/ThingDef[defName="SmokeleafJoint"]/recipeMaker</xpath>
-                  <value>
-                    <researchPrerequisite>Cruesoe_Smokeables</researchPrerequisite>
-                  </value>
-                </nomatch>
-              </li>
-            </operations>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="SmokeleafJoint"]</xpath>
-            <value>
-              <recipeMaker>
-                <researchPrerequisite>Cruesoe_Smokeables</researchPrerequisite>
               </recipeMaker>
             </value>
           </nomatch>
@@ -3619,26 +3486,6 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="Pemmican"]/prerequisites/li[text()="VFET_Agriculture"]</xpath>
-    <nomatch Class="PatchOperationConditional">
-      <xpath>/Defs/ResearchProjectDef[defName="Pemmican"]/prerequisites</xpath>
-      <match Class="PatchOperationAdd">
-        <xpath>/Defs/ResearchProjectDef[defName="Pemmican"]/prerequisites</xpath>
-        <value>
-          <li>VFET_Agriculture</li>
-        </value>
-      </match>
-      <nomatch Class="PatchOperationAdd">
-        <xpath>/Defs/ResearchProjectDef[defName="Pemmican"]</xpath>
-        <value>
-          <prerequisites>
-            <li>VFET_Agriculture</li>
-          </prerequisites>
-        </value>
-      </nomatch>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="PlateArmor"]/prerequisites/li[text()="ComplexClothing"]</xpath>
     <match Class="PatchOperationRemove">
       <xpath>/Defs/ResearchProjectDef[defName="PlateArmor"]/prerequisites/li[text()="ComplexClothing"]</xpath>
@@ -3677,66 +3524,6 @@
       <value>
         <baseCost>250</baseCost>
       </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="PsychoidBrewing"]/prerequisites/li[text()="VFET_Agriculture"]</xpath>
-    <nomatch Class="PatchOperationConditional">
-      <xpath>/Defs/ResearchProjectDef[defName="PsychoidBrewing"]/prerequisites</xpath>
-      <match Class="PatchOperationAdd">
-        <xpath>/Defs/ResearchProjectDef[defName="PsychoidBrewing"]/prerequisites</xpath>
-        <value>
-          <li>VFET_Agriculture</li>
-        </value>
-      </match>
-      <nomatch Class="PatchOperationAdd">
-        <xpath>/Defs/ResearchProjectDef[defName="PsychoidBrewing"]</xpath>
-        <value>
-          <prerequisites>
-            <li>VFET_Agriculture</li>
-          </prerequisites>
-        </value>
-      </nomatch>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/prerequisites/li[text()="VFET_Bow"]</xpath>
-    <nomatch Class="PatchOperationConditional">
-      <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/prerequisites</xpath>
-      <match Class="PatchOperationAdd">
-        <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/prerequisites</xpath>
-        <value>
-          <li>VFET_Bow</li>
-        </value>
-      </match>
-      <nomatch Class="PatchOperationAdd">
-        <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]</xpath>
-        <value>
-          <prerequisites>
-            <li>VFET_Bow</li>
-          </prerequisites>
-        </value>
-      </nomatch>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/prerequisites/li[text()="Cruesoe_PrimitiveWeapons"]</xpath>
-    <nomatch Class="PatchOperationConditional">
-      <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/prerequisites</xpath>
-      <match Class="PatchOperationAdd">
-        <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]/prerequisites</xpath>
-        <value>
-          <li>Cruesoe_PrimitiveWeapons</li>
-        </value>
-      </match>
-      <nomatch Class="PatchOperationAdd">
-        <xpath>/Defs/ResearchProjectDef[defName="RecurveBow"]</xpath>
-        <value>
-          <prerequisites>
-            <li>Cruesoe_PrimitiveWeapons</li>
-          </prerequisites>
-        </value>
-      </nomatch>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -3809,21 +3596,6 @@
           </prerequisites>
         </value>
       </nomatch>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ResearchProjectDef[defName="Smithing"]/techLevel</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ResearchProjectDef[defName="Smithing"]/techLevel</xpath>
-      <value>
-        <techLevel>Neolithic</techLevel>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ResearchProjectDef[defName="Smithing"]</xpath>
-      <value>
-        <techLevel>Neolithic</techLevel>
-      </value>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">

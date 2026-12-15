@@ -305,43 +305,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Apparel_Shadecone"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Apparel_Shadecone"]/recipeMaker</xpath>
-          <match Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>/Defs/ThingDef[defName="Apparel_Shadecone"]/recipeMaker/researchPrerequisite</xpath>
-                <match Class="PatchOperationReplace">
-                  <xpath>/Defs/ThingDef[defName="Apparel_Shadecone"]/recipeMaker/researchPrerequisite</xpath>
-                  <value>
-                    <researchPrerequisite>Cruesoe_TribalAccessories</researchPrerequisite>
-                  </value>
-                </match>
-                <nomatch Class="PatchOperationAdd">
-                  <xpath>/Defs/ThingDef[defName="Apparel_Shadecone"]/recipeMaker</xpath>
-                  <value>
-                    <researchPrerequisite>Cruesoe_TribalAccessories</researchPrerequisite>
-                  </value>
-                </nomatch>
-              </li>
-            </operations>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Apparel_Shadecone"]</xpath>
-            <value>
-              <recipeMaker>
-                <researchPrerequisite>Cruesoe_TribalAccessories</researchPrerequisite>
-              </recipeMaker>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="Apparel_Tailcap"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -460,34 +423,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li MayRequireAnyOf="asunib.theseareourpeople,ludeon.rimworld.ideology,vanillaexpanded.vfecore">Cruesoe_Electronics</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="PlantPot_Bonsai"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="PlantPot_Bonsai"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="PlantPot_Bonsai"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_PlantPots</li>
-                <li>TreeSowing</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="PlantPot_Bonsai"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_PlantPots</li>
-                <li>TreeSowing</li>
               </researchPrerequisites>
             </value>
           </nomatch>

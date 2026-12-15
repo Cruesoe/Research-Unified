@@ -16,6 +16,31 @@
       </researchPrerequisites>
     </value>
   </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="SimpleResearchBench"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/ThingDef[defName="SimpleResearchBench"]/researchPrerequisites</xpath>
+          <value>
+            <li>ComplexFurniture</li>
+          </value>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/ThingDef[defName="SimpleResearchBench"]</xpath>
+          <value>
+            <researchPrerequisites>
+              <li>ComplexFurniture</li>
+            </researchPrerequisites>
+          </value>
+        </li>
+      </operations>
+    </nomatch>
+  </Operation>
   <Operation Class="PatchOperationAdd">
     <xpath>Defs/ThingDef[defName="Fence" or defName="FenceGate" or defName="AnimalFlap" or defName="AnimalSleepingBox" or defName="AnimalBed" or defName="EggBox" or defName="PenMarker"]</xpath>
     <value>
