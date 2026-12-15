@@ -3,26 +3,43 @@
   <v1.7>
     <li>/</li>
     <li>Common</li>
-    <li IfModNotActive="OskarPotocki.VFE.Tribals">Common/ResearchSpot</li>
+    <li IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals</li>
+    <li IfModActive="Ludeon.RimWorld.Biotech" IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals/Mods/Biotech</li>
+    <li IfModActive="Ludeon.RimWorld.Ideology" IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals/Mods/Ideology</li>
+    <li IfModActive="OskarPotocki.VFE.Medieval2" IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals/Mods/VanillaFactionsExpandedMedieval2</li>
+    <li IfModActive="OskarPotocki.VanillaFactionsExpanded.SettlersModule" IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals/Mods/VanillaFactionsExpandedSettlers</li>
+    <li IfModActive="VanillaExpanded.VAPPE" IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals/Mods/VanillaApparelExpanded</li>
+    <li IfModActive="VanillaExpanded.VARME" IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals/Mods/VanillaArmorExpanded</li>
+    <li IfModActive="VanillaExpanded.VBrewE" IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals/Mods/VanillaBrewingExpanded</li>
+    <li IfModActive="VanillaExpanded.VCookE" IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals/Mods/VanillaCookingExpanded</li>
+    <li IfModActive="VanillaExpanded.VFEArchitect" IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals/Mods/VanillaFurnitureExpandedArchitect</li>
+    <li IfModActive="VanillaExpanded.VFECore" IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals/Mods/VanillaFurnitureExpanded</li>
+    <li IfModActive="VanillaExpanded.VFEFarming" IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals/Mods/VanillaFurnitureExpandedFarming</li>
+    <li IfModActive="VanillaExpanded.VFESecurity" IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals/Mods/VanillaFurnitureExpandedSecurity</li>
+    <li IfModActive="VanillaExpanded.VHE" IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals/Mods/VanillaHairExpanded</li>
+    <li IfModActive="VanillaExpanded.VIEHAR" IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals/Mods/VanillaIdeologyExpandedHatsAndRags</li>
+    <li IfModActive="VanillaExpanded.VPlantsE" IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals/Mods/VanillaPlantsExpanded</li>
+    <li IfModActive="VanillaExpanded.VPlantsEMore" IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals/Mods/VanillaPlantsExpandedMorePlants</li>
+    <li IfModActive="VanillaExpanded.VWE" IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals/Mods/VanillaWeaponsExpanded</li>
+    <li IfModActive="VanillaExpanded.VWETB" IfModNotActive="OskarPotocki.VFE.Tribals">Common/WithoutTribals/Mods/VanillaWeaponsExpandedTribal</li>
+    <li IfModActive="Turkler.Advanced.Armaments">Common/Mods/AdvancedArmaments</li>
     <li IfModActive="Ludeon.RimWorld.Anomaly">Common/Mods/Anomaly</li>
+    <li IfModActive="Mortis.ApexMechanoids">Common/Mods/ApexMechanoids</li>
     <li IfModActive="Ludeon.RimWorld.Biotech">Common/Mods/Biotech</li>
-    <li IfModActive="sbz.Bookcase">Common/Mods/Bookcase</li>
+    <li IfModActive="WhoUp.TweakingThey.BalanceRn">Common/Mods/BuffsNNerfsForTheGenericAmmoExperience</li>
+    <li IfModActive="CETeam.CombatExtended">Common/Mods/CombatExtended</li>
+    <li IfModActive="CETeam.CombatExtendedMelee">Common/Mods/CombatExtendedMelee</li>
+    <li IfModActive="LoveyDovey.FeralMating.WithFoxgirlWife">Common/Mods/ExoticToysForCombatExtended</li>
     <li IfModActive="Ludeon.RimWorld.Ideology">Common/Mods/Ideology</li>
-    <li IfModActive="sbz.NeatStorage">Common/Mods/NeatStorage</li>
+    <li IfModActive="local.moredoorvariants">Common/Mods/MoreDoorVariants</li>
     <li IfModActive="Ludeon.RimWorld.Odyssey">Common/Mods/Odyssey</li>
-    <li IfModActiveAll="Ludeon.RimWorld.Odyssey,vanillaexpanded.gravship">Common/Mods/OdysseyAndVanillaGravshipExpandedChapter1</li>
-    <li IfModActive="ReBuild.COTR.DoorsAndCorners">Common/Mods/ReBuild</li>
-    <li IfModActive="ReGrowth.BOTR.Core">Common/Mods/ReGrowth</li>
     <li IfModActive="forti.rimmarket">Common/Mods/RimMarket</li>
     <li IfModActive="Ludeon.RimWorld.Royalty">Common/Mods/Royalty</li>
-    <li IfModActive="asunib.TheseAreOurPeople">Common/Mods/TheseAreOurPeople</li>
-    <li IfModActiveAll="asunib.TheseAreOurPeople,smashphil.dropspot">Common/Mods/TheseAreOurPeopleAndTradeShipsDropSpot</li>
-    <li IfModActiveAll="asunib.TheseAreOurPeople,OskarPotocki.VanillaFactionsExpanded.Core">Common/Mods/TheseAreOurPeopleAndVanillaExpandedFramework</li>
-    <li IfModActive="cyanobot.toddlers">Common/Mods/Toddlers</li>
-    <li IfModActive="VanillaExpanded.VEE">Common/Mods/VanillaEventsExpanded</li>
-    <li IfModActive="VanillaExpanded.VFECore">Common/Mods/VanillaFurnitureExpanded</li>
+    <li IfModActive="Rosalina.Mating.Press">Common/Mods/TheGenericAmmoExperienceForCombatExtended</li>
+    <li IfModActive="OskarPotocki.VFE.Empire">Common/Mods/VanillaFactionsExpandedEmpire</li>
     <li IfModActive="VanillaExpanded.VFEArchitect">Common/Mods/VanillaFurnitureExpandedArchitect</li>
     <li IfModActive="VanillaExpanded.VHE">Common/Mods/VanillaHairExpanded</li>
+    <li IfModActive="VanillaExpanded.VWE">Common/Mods/VanillaWeaponsExpanded</li>
     <li>1.7</li>
     <li IfModActive="LazyFridayStudio.UIRethemed.Core">1.7/Mods/UIRethemedCore</li>
   </v1.7>

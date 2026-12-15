@@ -31,20 +31,19 @@ Not compatible with Research: Total or Research: Inflation, which change researc
     <li>cruesoe.research.inflation</li>
   </incompatibleWith>
   <loadAfter>
-    <li>asunib.TheseAreOurPeople</li>
-    <li>cyanobot.toddlers</li>
+    <li>CETeam.CombatExtended</li>
+    <li>CETeam.CombatExtendedMelee</li>
     <li>forti.rimmarket</li>
     <li>LazyFridayStudio.UIRethemed.Core</li>
-    <li>OskarPotocki.VanillaFactionsExpanded.Core</li>
-    <li>ReBuild.COTR.DoorsAndCorners</li>
-    <li>ReGrowth.BOTR.Core</li>
-    <li>sbz.Bookcase</li>
-    <li>sbz.NeatStorage</li>
-    <li>smashphil.dropspot</li>
-    <li>vanillaexpanded.gravship</li>
-    <li>VanillaExpanded.VEE</li>
+    <li>local.moredoorvariants</li>
+    <li>LoveyDovey.FeralMating.WithFoxgirlWife</li>
+    <li>Mortis.ApexMechanoids</li>
+    <li>OskarPotocki.VFE.Empire</li>
+    <li>Rosalina.Mating.Press</li>
+    <li>Turkler.Advanced.Armaments</li>
     <li>VanillaExpanded.VFEArchitect</li>
-    <li>VanillaExpanded.VFECore</li>
     <li>VanillaExpanded.VHE</li>
+    <li>VanillaExpanded.VWE</li>
+    <li>WhoUp.TweakingThey.BalanceRn</li>
   </loadAfter>
 </ModMetaData>
