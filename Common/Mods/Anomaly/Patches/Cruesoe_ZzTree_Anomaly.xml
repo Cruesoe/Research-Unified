@@ -1,33 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Apparel_LabCoat"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="Apparel_LabCoat"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Apparel_LabCoat"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Apparel_LabCoat"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequire="vanillaexpanded.vappe">VAE_SterileAttire</researchPrerequisite>
-            </value>
+          <xpath>/Defs/ThingDef[defName="Apparel_LabCoat"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="Apparel_LabCoat"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="Apparel_LabCoat"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="vanillaexpanded.vappe">VAE_SterileAttire</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="Apparel_LabCoat"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="vanillaexpanded.vappe">VAE_SterileAttire</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Apparel_LabCoat"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="Apparel_LabCoat"]</xpath>
             <value>
-              <researchPrerequisite MayRequire="vanillaexpanded.vappe">VAE_SterileAttire</researchPrerequisite>
+              <recipeMaker>
+                <researchPrerequisite MayRequire="vanillaexpanded.vappe">VAE_SterileAttire</researchPrerequisite>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="Apparel_LabCoat"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequire="vanillaexpanded.vappe">VAE_SterileAttire</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
 </Patch>

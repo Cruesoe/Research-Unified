@@ -1,94 +1,467 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="AestheticShaper"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="AestheticShaper"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="AestheticShaper"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="AestheticShaper"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_FleshShapingImplants</researchPrerequisite>
-            </value>
+          <xpath>/Defs/ThingDef[defName="AestheticShaper"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="AestheticShaper"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="AestheticShaper"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_FleshShapingImplants</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="AestheticShaper"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_FleshShapingImplants</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="AestheticShaper"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="AestheticShaper"]</xpath>
             <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_FleshShapingImplants</researchPrerequisite>
+              <recipeMaker>
+                <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_FleshShapingImplants</researchPrerequisite>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="AestheticShaper"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_FleshShapingImplants</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Apparel_Beret"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="Apparel_Beret"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Apparel_Beret"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Apparel_Beret"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-                <li>ComplexClothing</li>
-              </researchPrerequisites>
-            </value>
+          <xpath>/Defs/ThingDef[defName="Apparel_Beret"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="Apparel_Beret"]/recipeMaker/researchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="Apparel_Beret"]/recipeMaker/researchPrerequisites</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                      <li>ComplexClothing</li>
+                    </researchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="Apparel_Beret"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                      <li>ComplexClothing</li>
+                    </researchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Apparel_Beret"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="Apparel_Beret"]</xpath>
             <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-                <li>ComplexClothing</li>
-              </researchPrerequisites>
+              <recipeMaker>
+                <researchPrerequisites Inherit="False">
+                  <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                  <li>ComplexClothing</li>
+                </researchPrerequisites>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="Apparel_Beret"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisites Inherit="False">
-            <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-            <li>ComplexClothing</li>
-          </researchPrerequisites>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Apparel_Coronet"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="Apparel_Coronet"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Apparel_Coronet"]/recipeMaker/researchPrerequisites</xpath>
+          <xpath>/Defs/ThingDef[defName="Apparel_Coronet"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="Apparel_Coronet"]/recipeMaker/researchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="Apparel_Coronet"]/recipeMaker/researchPrerequisites</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">RoyalApparel</li>
+                      <li>Smithing</li>
+                    </researchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="Apparel_Coronet"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">RoyalApparel</li>
+                      <li>Smithing</li>
+                    </researchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Apparel_Coronet"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisites Inherit="False">
+                  <li MayRequire="ludeon.rimworld.royalty">RoyalApparel</li>
+                  <li>Smithing</li>
+                </researchPrerequisites>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Apparel_Corset"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Apparel_Corset"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="Apparel_Corset"]/recipeMaker/researchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="Apparel_Corset"]/recipeMaker/researchPrerequisites</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                      <li>ComplexClothing</li>
+                    </researchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="Apparel_Corset"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                      <li>ComplexClothing</li>
+                    </researchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Apparel_Corset"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisites Inherit="False">
+                  <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                  <li>ComplexClothing</li>
+                </researchPrerequisites>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Apparel_Crown"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Apparel_Crown"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="Apparel_Crown"]/recipeMaker/researchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="Apparel_Crown"]/recipeMaker/researchPrerequisites</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">RoyalApparel</li>
+                      <li>Smithing</li>
+                    </researchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="Apparel_Crown"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">RoyalApparel</li>
+                      <li>Smithing</li>
+                    </researchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Apparel_Crown"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisites Inherit="False">
+                  <li MayRequire="ludeon.rimworld.royalty">RoyalApparel</li>
+                  <li>Smithing</li>
+                </researchPrerequisites>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Apparel_HatLadies"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Apparel_HatLadies"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="Apparel_HatLadies"]/recipeMaker/researchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="Apparel_HatLadies"]/recipeMaker/researchPrerequisites</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                      <li>ComplexClothing</li>
+                    </researchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="Apparel_HatLadies"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                      <li>ComplexClothing</li>
+                    </researchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Apparel_HatLadies"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisites Inherit="False">
+                  <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                  <li>ComplexClothing</li>
+                </researchPrerequisites>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Apparel_HatTop"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Apparel_HatTop"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="Apparel_HatTop"]/recipeMaker/researchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="Apparel_HatTop"]/recipeMaker/researchPrerequisites</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                      <li>ComplexClothing</li>
+                    </researchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="Apparel_HatTop"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                      <li>ComplexClothing</li>
+                    </researchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Apparel_HatTop"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisites Inherit="False">
+                  <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                  <li>ComplexClothing</li>
+                </researchPrerequisites>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Apparel_ShirtRuffle"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Apparel_ShirtRuffle"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="Apparel_ShirtRuffle"]/recipeMaker/researchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="Apparel_ShirtRuffle"]/recipeMaker/researchPrerequisites</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                      <li>ComplexClothing</li>
+                    </researchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="Apparel_ShirtRuffle"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                      <li>ComplexClothing</li>
+                    </researchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Apparel_ShirtRuffle"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisites Inherit="False">
+                  <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                  <li>ComplexClothing</li>
+                </researchPrerequisites>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Apparel_VestRoyal"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Apparel_VestRoyal"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="Apparel_VestRoyal"]/recipeMaker/researchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="Apparel_VestRoyal"]/recipeMaker/researchPrerequisites</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                      <li>ComplexClothing</li>
+                    </researchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="Apparel_VestRoyal"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                      <li>ComplexClothing</li>
+                    </researchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Apparel_VestRoyal"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisites Inherit="False">
+                  <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                  <li>ComplexClothing</li>
+                </researchPrerequisites>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="ArmorskinGland"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ArmorskinGland"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="ArmorskinGland"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="ArmorskinGland"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.odyssey,ludeon.rimworld.royalty">Cruesoe_SkinGlands</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="ArmorskinGland"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.odyssey,ludeon.rimworld.royalty">Cruesoe_SkinGlands</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ArmorskinGland"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.odyssey,ludeon.rimworld.royalty">Cruesoe_SkinGlands</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Brazier"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Brazier"]/researchPrerequisites</xpath>
           <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Apparel_Coronet"]/recipeMaker/researchPrerequisites</xpath>
+            <xpath>/Defs/ThingDef[defName="Brazier"]/researchPrerequisites</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">RoyalApparel</li>
+                <li MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vanillafactionsexpanded.settlersmodule,scpchemfuel.appliances">Cruesoe_BraziersAndLamps</li>
                 <li>Smithing</li>
               </researchPrerequisites>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Apparel_Coronet"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="Brazier"]</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">RoyalApparel</li>
+                <li MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vanillafactionsexpanded.settlersmodule,scpchemfuel.appliances">Cruesoe_BraziersAndLamps</li>
                 <li>Smithing</li>
               </researchPrerequisites>
             </value>
@@ -96,77 +469,64 @@
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="Apparel_Coronet"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisites Inherit="False">
-            <li MayRequire="ludeon.rimworld.royalty">RoyalApparel</li>
-            <li>Smithing</li>
-          </researchPrerequisites>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Apparel_Corset"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="CircadianHalfCycler"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Apparel_Corset"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Apparel_Corset"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-                <li>ComplexClothing</li>
-              </researchPrerequisites>
-            </value>
+          <xpath>/Defs/ThingDef[defName="CircadianHalfCycler"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="CircadianHalfCycler"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="CircadianHalfCycler"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_CircadianImplants</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="CircadianHalfCycler"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_CircadianImplants</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Apparel_Corset"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="CircadianHalfCycler"]</xpath>
             <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-                <li>ComplexClothing</li>
-              </researchPrerequisites>
+              <recipeMaker>
+                <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_CircadianImplants</researchPrerequisite>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="Apparel_Corset"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisites Inherit="False">
-            <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-            <li>ComplexClothing</li>
-          </researchPrerequisites>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Apparel_Crown"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="DarklightBrazier"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Apparel_Crown"]/recipeMaker/researchPrerequisites</xpath>
+          <xpath>/Defs/ThingDef[defName="DarklightBrazier"]/researchPrerequisites</xpath>
           <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Apparel_Crown"]/recipeMaker/researchPrerequisites</xpath>
+            <xpath>/Defs/ThingDef[defName="DarklightBrazier"]/researchPrerequisites</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">RoyalApparel</li>
+                <li MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vanillafactionsexpanded.settlersmodule,scpchemfuel.appliances">Cruesoe_BraziersAndLamps</li>
                 <li>Smithing</li>
               </researchPrerequisites>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Apparel_Crown"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="DarklightBrazier"]</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">RoyalApparel</li>
+                <li MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vanillafactionsexpanded.settlersmodule,scpchemfuel.appliances">Cruesoe_BraziersAndLamps</li>
                 <li>Smithing</li>
               </researchPrerequisites>
             </value>
@@ -174,862 +534,733 @@
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="Apparel_Crown"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisites Inherit="False">
-            <li MayRequire="ludeon.rimworld.royalty">RoyalApparel</li>
-            <li>Smithing</li>
-          </researchPrerequisites>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Apparel_HatLadies"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="DetoxifierStomach"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Apparel_HatLadies"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Apparel_HatLadies"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-                <li>ComplexClothing</li>
-              </researchPrerequisites>
-            </value>
+          <xpath>/Defs/ThingDef[defName="DetoxifierStomach"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="DetoxifierStomach"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="DetoxifierStomach"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_MetabolicStomachs</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="DetoxifierStomach"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_MetabolicStomachs</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Apparel_HatLadies"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="DetoxifierStomach"]</xpath>
             <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-                <li>ComplexClothing</li>
-              </researchPrerequisites>
+              <recipeMaker>
+                <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_MetabolicStomachs</researchPrerequisite>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="Apparel_HatLadies"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisites Inherit="False">
-            <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-            <li>ComplexClothing</li>
-          </researchPrerequisites>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Apparel_HatTop"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="Drape"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Apparel_HatTop"]/recipeMaker/researchPrerequisites</xpath>
+          <xpath>/Defs/ThingDef[defName="Drape"]/researchPrerequisites</xpath>
           <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Apparel_HatTop"]/recipeMaker/researchPrerequisites</xpath>
+            <xpath>/Defs/ThingDef[defName="Drape"]/researchPrerequisites</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-                <li>ComplexClothing</li>
+                <li>ComplexFurniture</li>
+                <li>VFET_Furniture</li>
               </researchPrerequisites>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Apparel_HatTop"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="Drape"]</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-                <li>ComplexClothing</li>
+                <li>ComplexFurniture</li>
+                <li>VFET_Furniture</li>
               </researchPrerequisites>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="Apparel_HatTop"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisites Inherit="False">
-            <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-            <li>ComplexClothing</li>
-          </researchPrerequisites>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Apparel_ShirtRuffle"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="DrillArm"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Apparel_ShirtRuffle"]/recipeMaker/researchPrerequisites</xpath>
+          <xpath>/Defs/ThingDef[defName="DrillArm"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="DrillArm"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="DrillArm"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_UtilityLimbs</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="DrillArm"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_UtilityLimbs</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="DrillArm"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_UtilityLimbs</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="ElbowBlade"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ElbowBlade"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="ElbowBlade"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="ElbowBlade"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_CompactWeapons</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="ElbowBlade"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_CompactWeapons</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ElbowBlade"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_CompactWeapons</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="ElbowBlade"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="ElbowBlade"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="ElbowBlade"]/recipeMaker/researchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="ElbowBlade"]/recipeMaker/researchPrerequisites</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">CompactWeaponry</li>
+                    </researchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="ElbowBlade"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">CompactWeaponry</li>
+                    </researchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="ElbowBlade"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisites Inherit="False">
+                  <li MayRequire="ludeon.rimworld.royalty">CompactWeaponry</li>
+                </researchPrerequisites>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="FieldHand"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="FieldHand"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="FieldHand"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="FieldHand"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_UtilityLimbs</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="FieldHand"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_UtilityLimbs</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="FieldHand"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_UtilityLimbs</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="HealingEnhancer"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="HealingEnhancer"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="HealingEnhancer"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="HealingEnhancer"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_HealingImplants</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="HealingEnhancer"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_HealingImplants</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="HealingEnhancer"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_HealingImplants</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Immunoenhancer"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Immunoenhancer"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="Immunoenhancer"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="Immunoenhancer"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_MolecularImplants</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="Immunoenhancer"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_MolecularImplants</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Immunoenhancer"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_MolecularImplants</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="KneeSpike"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="KneeSpike"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="KneeSpike"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="KneeSpike"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_CompactWeapons</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="KneeSpike"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_CompactWeapons</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="KneeSpike"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_CompactWeapons</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="KneeSpike"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="KneeSpike"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="KneeSpike"]/recipeMaker/researchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="KneeSpike"]/recipeMaker/researchPrerequisites</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">CompactWeaponry</li>
+                    </researchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="KneeSpike"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">CompactWeaponry</li>
+                    </researchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="KneeSpike"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisites Inherit="False">
+                  <li MayRequire="ludeon.rimworld.royalty">CompactWeaponry</li>
+                </researchPrerequisites>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="LearningAssistant"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="LearningAssistant"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="LearningAssistant"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="LearningAssistant"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_NeuralImplants</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="LearningAssistant"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_NeuralImplants</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="LearningAssistant"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_NeuralImplants</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="LearningAssistant"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="LearningAssistant"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="LearningAssistant"]/recipeMaker/researchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="LearningAssistant"]/recipeMaker/researchPrerequisites</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NeuralComputation</li>
+                    </researchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="LearningAssistant"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NeuralComputation</li>
+                    </researchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="LearningAssistant"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisites Inherit="False">
+                  <li MayRequire="ludeon.rimworld.royalty">NeuralComputation</li>
+                </researchPrerequisites>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="LoveEnhancer"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="LoveEnhancer"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="LoveEnhancer"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="LoveEnhancer"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_FleshShapingImplants</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="LoveEnhancer"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_FleshShapingImplants</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="LoveEnhancer"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_FleshShapingImplants</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="MeleeWeapon_Axe"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="MeleeWeapon_Axe"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="MeleeWeapon_Axe"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="MeleeWeapon_Axe"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Cruesoe_Axes</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="MeleeWeapon_Axe"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Cruesoe_Axes</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="MeleeWeapon_Axe"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite>Cruesoe_Axes</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="MeleeWeapon_Warhammer"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="MeleeWeapon_Warhammer"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="MeleeWeapon_Warhammer"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="MeleeWeapon_Warhammer"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vfe.medieval2,vanillaexpanded.vwe">Cruesoe_HeavyMaces</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="MeleeWeapon_Warhammer"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vfe.medieval2,vanillaexpanded.vwe">Cruesoe_HeavyMaces</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="MeleeWeapon_Warhammer"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vfe.medieval2,vanillaexpanded.vwe">Cruesoe_HeavyMaces</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Mindscrew"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Mindscrew"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="Mindscrew"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="Mindscrew"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Cruesoe_BrainWiringImplants</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="Mindscrew"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Cruesoe_BrainWiringImplants</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Mindscrew"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite>Cruesoe_BrainWiringImplants</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="NatureShrine_Large"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="NatureShrine_Large"]/researchPrerequisites</xpath>
           <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Apparel_ShirtRuffle"]/recipeMaker/researchPrerequisites</xpath>
+            <xpath>/Defs/ThingDef[defName="NatureShrine_Large"]/researchPrerequisites</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-                <li>ComplexClothing</li>
+                <li>VFET_Furniture</li>
               </researchPrerequisites>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Apparel_ShirtRuffle"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="NatureShrine_Large"]</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-                <li>ComplexClothing</li>
+                <li>VFET_Furniture</li>
               </researchPrerequisites>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="Apparel_ShirtRuffle"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisites Inherit="False">
-            <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-            <li>ComplexClothing</li>
-          </researchPrerequisites>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Apparel_VestRoyal"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="NatureShrine_Small"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Apparel_VestRoyal"]/recipeMaker/researchPrerequisites</xpath>
+          <xpath>/Defs/ThingDef[defName="NatureShrine_Small"]/researchPrerequisites</xpath>
           <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Apparel_VestRoyal"]/recipeMaker/researchPrerequisites</xpath>
+            <xpath>/Defs/ThingDef[defName="NatureShrine_Small"]/researchPrerequisites</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-                <li>ComplexClothing</li>
+                <li>VFET_Furniture</li>
               </researchPrerequisites>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Apparel_VestRoyal"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="NatureShrine_Small"]</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-                <li>ComplexClothing</li>
+                <li>VFET_Furniture</li>
               </researchPrerequisites>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="Apparel_VestRoyal"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisites Inherit="False">
-            <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-            <li>ComplexClothing</li>
-          </researchPrerequisites>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="ArmorskinGland"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="NuclearStomach"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="ArmorskinGland"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="ArmorskinGland"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.odyssey,ludeon.rimworld.royalty">Cruesoe_SkinGlands</researchPrerequisite>
-            </value>
+          <xpath>/Defs/ThingDef[defName="NuclearStomach"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="NuclearStomach"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="NuclearStomach"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_MetabolicStomachs</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="NuclearStomach"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_MetabolicStomachs</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="ArmorskinGland"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="NuclearStomach"]</xpath>
             <value>
-              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.odyssey,ludeon.rimworld.royalty">Cruesoe_SkinGlands</researchPrerequisite>
+              <recipeMaker>
+                <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_MetabolicStomachs</researchPrerequisite>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="ArmorskinGland"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.odyssey,ludeon.rimworld.royalty">Cruesoe_SkinGlands</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Brazier"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="Brazier"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vanillafactionsexpanded.settlersmodule,scpchemfuel.appliances">Cruesoe_BraziersAndLamps</li>
-          <li>Smithing</li>
-        </researchPrerequisites>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="Brazier"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vanillafactionsexpanded.settlersmodule,scpchemfuel.appliances">Cruesoe_BraziersAndLamps</li>
-          <li>Smithing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="CircadianHalfCycler"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="StoneskinGland"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="CircadianHalfCycler"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="CircadianHalfCycler"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_CircadianImplants</researchPrerequisite>
-            </value>
+          <xpath>/Defs/ThingDef[defName="StoneskinGland"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="StoneskinGland"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="StoneskinGland"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.odyssey,ludeon.rimworld.royalty">Cruesoe_SkinGlands</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="StoneskinGland"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.odyssey,ludeon.rimworld.royalty">Cruesoe_SkinGlands</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="CircadianHalfCycler"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="StoneskinGland"]</xpath>
             <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_CircadianImplants</researchPrerequisite>
+              <recipeMaker>
+                <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.odyssey,ludeon.rimworld.royalty">Cruesoe_SkinGlands</researchPrerequisite>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="CircadianHalfCycler"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_CircadianImplants</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="DarklightBrazier"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="DarklightBrazier"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vanillafactionsexpanded.settlersmodule,scpchemfuel.appliances">Cruesoe_BraziersAndLamps</li>
-          <li>Smithing</li>
-        </researchPrerequisites>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="DarklightBrazier"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vanillafactionsexpanded.settlersmodule,scpchemfuel.appliances">Cruesoe_BraziersAndLamps</li>
-          <li>Smithing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="DetoxifierStomach"]/recipeMaker</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="DetoxifierStomach"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="DetoxifierStomach"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_MetabolicStomachs</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="DetoxifierStomach"]/recipeMaker</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_MetabolicStomachs</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="DetoxifierStomach"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_MetabolicStomachs</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Drape"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="Drape"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>ComplexFurniture</li>
-          <li>VFET_Furniture</li>
-        </researchPrerequisites>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="Drape"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>ComplexFurniture</li>
-          <li>VFET_Furniture</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="DrillArm"]/recipeMaker</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="DrillArm"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="DrillArm"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_UtilityLimbs</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="DrillArm"]/recipeMaker</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_UtilityLimbs</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="DrillArm"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_UtilityLimbs</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="ElbowBlade"]/recipeMaker</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="ElbowBlade"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="ElbowBlade"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_CompactWeapons</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="ElbowBlade"]/recipeMaker</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_CompactWeapons</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="ElbowBlade"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_CompactWeapons</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="ElbowBlade"]/recipeMaker</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="ElbowBlade"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="ElbowBlade"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">CompactWeaponry</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="ElbowBlade"]/recipeMaker</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">CompactWeaponry</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="ElbowBlade"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisites Inherit="False">
-            <li MayRequire="ludeon.rimworld.royalty">CompactWeaponry</li>
-          </researchPrerequisites>
-        </recipeMaker>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="FieldHand"]/recipeMaker</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="FieldHand"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="FieldHand"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_UtilityLimbs</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="FieldHand"]/recipeMaker</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_UtilityLimbs</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="FieldHand"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_UtilityLimbs</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="HealingEnhancer"]/recipeMaker</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="HealingEnhancer"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="HealingEnhancer"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_HealingImplants</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="HealingEnhancer"]/recipeMaker</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_HealingImplants</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="HealingEnhancer"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_HealingImplants</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Immunoenhancer"]/recipeMaker</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Immunoenhancer"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Immunoenhancer"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_MolecularImplants</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Immunoenhancer"]/recipeMaker</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_MolecularImplants</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="Immunoenhancer"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_MolecularImplants</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="KneeSpike"]/recipeMaker</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="KneeSpike"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="KneeSpike"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_CompactWeapons</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="KneeSpike"]/recipeMaker</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_CompactWeapons</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="KneeSpike"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_CompactWeapons</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="KneeSpike"]/recipeMaker</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="KneeSpike"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="KneeSpike"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">CompactWeaponry</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="KneeSpike"]/recipeMaker</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">CompactWeaponry</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="KneeSpike"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisites Inherit="False">
-            <li MayRequire="ludeon.rimworld.royalty">CompactWeaponry</li>
-          </researchPrerequisites>
-        </recipeMaker>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="LearningAssistant"]/recipeMaker</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="LearningAssistant"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="LearningAssistant"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_NeuralImplants</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="LearningAssistant"]/recipeMaker</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_NeuralImplants</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="LearningAssistant"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_NeuralImplants</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="LearningAssistant"]/recipeMaker</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="LearningAssistant"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="LearningAssistant"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NeuralComputation</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="LearningAssistant"]/recipeMaker</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NeuralComputation</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="LearningAssistant"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisites Inherit="False">
-            <li MayRequire="ludeon.rimworld.royalty">NeuralComputation</li>
-          </researchPrerequisites>
-        </recipeMaker>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="LoveEnhancer"]/recipeMaker</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="LoveEnhancer"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="LoveEnhancer"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_FleshShapingImplants</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="LoveEnhancer"]/recipeMaker</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_FleshShapingImplants</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="LoveEnhancer"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_FleshShapingImplants</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="MeleeWeapon_Axe"]/recipeMaker</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="MeleeWeapon_Axe"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="MeleeWeapon_Axe"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite>Cruesoe_Axes</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="MeleeWeapon_Axe"]/recipeMaker</xpath>
-            <value>
-              <researchPrerequisite>Cruesoe_Axes</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="MeleeWeapon_Axe"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite>Cruesoe_Axes</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="MeleeWeapon_Warhammer"]/recipeMaker</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="MeleeWeapon_Warhammer"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="MeleeWeapon_Warhammer"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vfe.medieval2,vanillaexpanded.vwe">Cruesoe_HeavyMaces</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="MeleeWeapon_Warhammer"]/recipeMaker</xpath>
-            <value>
-              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vfe.medieval2,vanillaexpanded.vwe">Cruesoe_HeavyMaces</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="MeleeWeapon_Warhammer"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.royalty,oskarpotocki.vfe.medieval2,vanillaexpanded.vwe">Cruesoe_HeavyMaces</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Mindscrew"]/recipeMaker</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Mindscrew"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Mindscrew"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite>Cruesoe_BrainWiringImplants</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Mindscrew"]/recipeMaker</xpath>
-            <value>
-              <researchPrerequisite>Cruesoe_BrainWiringImplants</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="Mindscrew"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite>Cruesoe_BrainWiringImplants</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="NatureShrine_Large"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="NatureShrine_Large"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>VFET_Furniture</li>
-        </researchPrerequisites>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="NatureShrine_Large"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>VFET_Furniture</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="NatureShrine_Small"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="NatureShrine_Small"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>VFET_Furniture</li>
-        </researchPrerequisites>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="NatureShrine_Small"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>VFET_Furniture</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="NuclearStomach"]/recipeMaker</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="NuclearStomach"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="NuclearStomach"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_MetabolicStomachs</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="NuclearStomach"]/recipeMaker</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_MetabolicStomachs</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="NuclearStomach"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequire="ludeon.rimworld.royalty">Cruesoe_MetabolicStomachs</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="StoneskinGland"]/recipeMaker</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="StoneskinGland"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="StoneskinGland"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.odyssey,ludeon.rimworld.royalty">Cruesoe_SkinGlands</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="StoneskinGland"]/recipeMaker</xpath>
-            <value>
-              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.odyssey,ludeon.rimworld.royalty">Cruesoe_SkinGlands</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="StoneskinGland"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.odyssey,ludeon.rimworld.royalty">Cruesoe_SkinGlands</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="ArtificialMetabolism"]/hiddenPrerequisites/li[text()="Prosthetics"]</xpath>

@@ -1,333 +1,403 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="SEX_AutoChargeShotgun"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="SEX_AutoChargeShotgun"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="SEX_AutoChargeShotgun"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="SEX_AutoChargeShotgun"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.empire,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargeRiflesAndShotguns</researchPrerequisite>
-            </value>
+          <xpath>/Defs/ThingDef[defName="SEX_AutoChargeShotgun"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="SEX_AutoChargeShotgun"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="SEX_AutoChargeShotgun"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.empire,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargeRiflesAndShotguns</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="SEX_AutoChargeShotgun"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.empire,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargeRiflesAndShotguns</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="SEX_AutoChargeShotgun"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="SEX_AutoChargeShotgun"]</xpath>
             <value>
-              <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.empire,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargeRiflesAndShotguns</researchPrerequisite>
+              <recipeMaker>
+                <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.empire,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargeRiflesAndShotguns</researchPrerequisite>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="SEX_AutoChargeShotgun"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.empire,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargeRiflesAndShotguns</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="SEX_AutoShotgun"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="SEX_AutoShotgun"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="SEX_AutoShotgun"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="SEX_AutoShotgun"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
-            </value>
+          <xpath>/Defs/ThingDef[defName="SEX_AutoShotgun"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="SEX_AutoShotgun"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="SEX_AutoShotgun"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="SEX_AutoShotgun"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="SEX_AutoShotgun"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="SEX_AutoShotgun"]</xpath>
             <value>
-              <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
+              <recipeMaker>
+                <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="SEX_AutoShotgun"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="SEX_AutoShotgun"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="SEX_AutoShotgun"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="SEX_AutoShotgun"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="SEX_AutoShotgun"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Shotguns</li>
-              </researchPrerequisites>
-            </value>
+          <xpath>/Defs/ThingDef[defName="SEX_AutoShotgun"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="SEX_AutoShotgun"]/recipeMaker/researchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="SEX_AutoShotgun"]/recipeMaker/researchPrerequisites</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li>Cruesoe_Shotguns</li>
+                    </researchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="SEX_AutoShotgun"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li>Cruesoe_Shotguns</li>
+                    </researchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="SEX_AutoShotgun"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="SEX_AutoShotgun"]</xpath>
             <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Shotguns</li>
-              </researchPrerequisites>
+              <recipeMaker>
+                <researchPrerequisites Inherit="False">
+                  <li>Cruesoe_Shotguns</li>
+                </researchPrerequisites>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="SEX_AutoShotgun"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisites Inherit="False">
-            <li>Cruesoe_Shotguns</li>
-          </researchPrerequisites>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="SEX_ChargePistolCarbine"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="SEX_ChargePistolCarbine"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="SEX_ChargePistolCarbine"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="SEX_ChargePistolCarbine"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.deserters,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargePistols</researchPrerequisite>
-            </value>
+          <xpath>/Defs/ThingDef[defName="SEX_ChargePistolCarbine"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="SEX_ChargePistolCarbine"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="SEX_ChargePistolCarbine"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.deserters,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargePistols</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="SEX_ChargePistolCarbine"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.deserters,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargePistols</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="SEX_ChargePistolCarbine"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="SEX_ChargePistolCarbine"]</xpath>
             <value>
-              <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.deserters,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargePistols</researchPrerequisite>
+              <recipeMaker>
+                <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.deserters,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargePistols</researchPrerequisite>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="SEX_ChargePistolCarbine"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.deserters,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargePistols</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="SEX_ChargedBattleRifle"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="SEX_ChargedBattleRifle"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="SEX_ChargedBattleRifle"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="SEX_ChargedBattleRifle"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.empire,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargeRiflesAndShotguns</researchPrerequisite>
-            </value>
+          <xpath>/Defs/ThingDef[defName="SEX_ChargedBattleRifle"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="SEX_ChargedBattleRifle"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="SEX_ChargedBattleRifle"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.empire,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargeRiflesAndShotguns</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="SEX_ChargedBattleRifle"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.empire,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargeRiflesAndShotguns</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="SEX_ChargedBattleRifle"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="SEX_ChargedBattleRifle"]</xpath>
             <value>
-              <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.empire,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargeRiflesAndShotguns</researchPrerequisite>
+              <recipeMaker>
+                <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.empire,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargeRiflesAndShotguns</researchPrerequisite>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="SEX_ChargedBattleRifle"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.empire,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargeRiflesAndShotguns</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="SEX_GrenadeLauncher"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="SEX_GrenadeLauncher"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="SEX_GrenadeLauncher"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="SEX_GrenadeLauncher"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
-            </value>
+          <xpath>/Defs/ThingDef[defName="SEX_GrenadeLauncher"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="SEX_GrenadeLauncher"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="SEX_GrenadeLauncher"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="SEX_GrenadeLauncher"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="SEX_GrenadeLauncher"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="SEX_GrenadeLauncher"]</xpath>
             <value>
-              <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
+              <recipeMaker>
+                <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="SEX_GrenadeLauncher"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="SEX_GrenadeLauncher"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="SEX_GrenadeLauncher"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="SEX_GrenadeLauncher"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="SEX_GrenadeLauncher"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="turkler.advanced.armaments">SEX_PoweredWeapons</li>
-                <li MayRequire="ceteam.combatextended">CE_Launchers</li>
-                <li MayRequireAnyOf="turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_GrenadeLaunchers</li>
-              </researchPrerequisites>
-            </value>
+          <xpath>/Defs/ThingDef[defName="SEX_GrenadeLauncher"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="SEX_GrenadeLauncher"]/recipeMaker/researchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="SEX_GrenadeLauncher"]/recipeMaker/researchPrerequisites</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="turkler.advanced.armaments">SEX_PoweredWeapons</li>
+                      <li MayRequire="ceteam.combatextended">CE_Launchers</li>
+                      <li MayRequireAnyOf="turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_GrenadeLaunchers</li>
+                    </researchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="SEX_GrenadeLauncher"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="turkler.advanced.armaments">SEX_PoweredWeapons</li>
+                      <li MayRequire="ceteam.combatextended">CE_Launchers</li>
+                      <li MayRequireAnyOf="turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_GrenadeLaunchers</li>
+                    </researchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="SEX_GrenadeLauncher"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="SEX_GrenadeLauncher"]</xpath>
             <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="turkler.advanced.armaments">SEX_PoweredWeapons</li>
-                <li MayRequire="ceteam.combatextended">CE_Launchers</li>
-                <li MayRequireAnyOf="turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_GrenadeLaunchers</li>
-              </researchPrerequisites>
+              <recipeMaker>
+                <researchPrerequisites Inherit="False">
+                  <li MayRequire="turkler.advanced.armaments">SEX_PoweredWeapons</li>
+                  <li MayRequire="ceteam.combatextended">CE_Launchers</li>
+                  <li MayRequireAnyOf="turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_GrenadeLaunchers</li>
+                </researchPrerequisites>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="SEX_GrenadeLauncher"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisites Inherit="False">
-            <li MayRequire="turkler.advanced.armaments">SEX_PoweredWeapons</li>
-            <li MayRequire="ceteam.combatextended">CE_Launchers</li>
-            <li MayRequireAnyOf="turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_GrenadeLaunchers</li>
-          </researchPrerequisites>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="SEX_GrenadeSniperRifle"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="SEX_GrenadeSniperRifle"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="SEX_GrenadeSniperRifle"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="SEX_GrenadeSniperRifle"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
-            </value>
+          <xpath>/Defs/ThingDef[defName="SEX_GrenadeSniperRifle"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="SEX_GrenadeSniperRifle"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="SEX_GrenadeSniperRifle"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="SEX_GrenadeSniperRifle"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="SEX_GrenadeSniperRifle"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="SEX_GrenadeSniperRifle"]</xpath>
             <value>
-              <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
+              <recipeMaker>
+                <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="SEX_GrenadeSniperRifle"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="SEX_MissilePod"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="SEX_MissilePod"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="SEX_MissilePod"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="SEX_MissilePod"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
-            </value>
+          <xpath>/Defs/ThingDef[defName="SEX_MissilePod"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="SEX_MissilePod"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="SEX_MissilePod"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="SEX_MissilePod"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="SEX_MissilePod"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="SEX_MissilePod"]</xpath>
             <value>
-              <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
+              <recipeMaker>
+                <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="SEX_MissilePod"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequire="turkler.advanced.armaments">Cruesoe_PoweredWeapons</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="SEX_MissilePod"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="SEX_MissilePod"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="SEX_MissilePod"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="SEX_MissilePod"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="turkler.advanced.armaments">SEX_PoweredWeapons</li>
-                <li MayRequire="ceteam.combatextended">CE_AdvancedLaunchers</li>
-                <li MayRequireAnyOf="turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_GrenadeLaunchers</li>
-              </researchPrerequisites>
-            </value>
+          <xpath>/Defs/ThingDef[defName="SEX_MissilePod"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="SEX_MissilePod"]/recipeMaker/researchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="SEX_MissilePod"]/recipeMaker/researchPrerequisites</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="turkler.advanced.armaments">SEX_PoweredWeapons</li>
+                      <li MayRequire="ceteam.combatextended">CE_AdvancedLaunchers</li>
+                      <li MayRequireAnyOf="turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_GrenadeLaunchers</li>
+                    </researchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="SEX_MissilePod"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="turkler.advanced.armaments">SEX_PoweredWeapons</li>
+                      <li MayRequire="ceteam.combatextended">CE_AdvancedLaunchers</li>
+                      <li MayRequireAnyOf="turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_GrenadeLaunchers</li>
+                    </researchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="SEX_MissilePod"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="SEX_MissilePod"]</xpath>
             <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="turkler.advanced.armaments">SEX_PoweredWeapons</li>
-                <li MayRequire="ceteam.combatextended">CE_AdvancedLaunchers</li>
-                <li MayRequireAnyOf="turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_GrenadeLaunchers</li>
-              </researchPrerequisites>
+              <recipeMaker>
+                <researchPrerequisites Inherit="False">
+                  <li MayRequire="turkler.advanced.armaments">SEX_PoweredWeapons</li>
+                  <li MayRequire="ceteam.combatextended">CE_AdvancedLaunchers</li>
+                  <li MayRequireAnyOf="turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_GrenadeLaunchers</li>
+                </researchPrerequisites>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="SEX_MissilePod"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisites Inherit="False">
-            <li MayRequire="turkler.advanced.armaments">SEX_PoweredWeapons</li>
-            <li MayRequire="ceteam.combatextended">CE_AdvancedLaunchers</li>
-            <li MayRequireAnyOf="turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_GrenadeLaunchers</li>
-          </researchPrerequisites>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
 </Patch>

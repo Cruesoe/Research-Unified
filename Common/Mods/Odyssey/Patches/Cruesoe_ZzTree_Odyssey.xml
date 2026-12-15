@@ -1,257 +1,327 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="Cyclops"]/researchPrerequisite</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="Cyclops"]/researchPrerequisite</xpath>
-      <value>
-        <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,ludeon.rimworld.odyssey,sarg.alphamechs">Cruesoe_FrontLineMechs</researchPrerequisite>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="Cyclops"]</xpath>
-      <value>
-        <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,ludeon.rimworld.odyssey,sarg.alphamechs">Cruesoe_FrontLineMechs</researchPrerequisite>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/TerrainDef[defName="FlagstoneVacstone"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/TerrainDef[defName="FlagstoneVacstone"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>VFET_Construction</li>
-        </researchPrerequisites>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/TerrainDef[defName="FlagstoneVacstone"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>VFET_Construction</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Apparel_PackHunter"]/recipeMaker</xpath>
+    <xpath>/Defs/RecipeDef[defName="Cyclops"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Apparel_PackHunter"]/recipeMaker/researchPrerequisite</xpath>
+          <xpath>/Defs/RecipeDef[defName="Cyclops"]/researchPrerequisite</xpath>
           <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Apparel_PackHunter"]/recipeMaker/researchPrerequisite</xpath>
+            <xpath>/Defs/RecipeDef[defName="Cyclops"]/researchPrerequisite</xpath>
             <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.odyssey">Cruesoe_HunterPack</researchPrerequisite>
+              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,ludeon.rimworld.odyssey,sarg.alphamechs">Cruesoe_FrontLineMechs</researchPrerequisite>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Apparel_PackHunter"]/recipeMaker</xpath>
+            <xpath>/Defs/RecipeDef[defName="Cyclops"]</xpath>
             <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.odyssey">Cruesoe_HunterPack</researchPrerequisite>
+              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.biotech,ludeon.rimworld.odyssey,sarg.alphamechs">Cruesoe_FrontLineMechs</researchPrerequisite>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="Apparel_PackHunter"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequire="ludeon.rimworld.odyssey">Cruesoe_HunterPack</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Building_KidOutfitStand"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="Building_KidOutfitStand"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_BasicStorage</li>
-          <li>VFET_Furniture</li>
-        </researchPrerequisites>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="Building_KidOutfitStand"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_BasicStorage</li>
-          <li>VFET_Furniture</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Building_OutfitStand"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="Building_OutfitStand"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_BasicStorage</li>
-          <li>VFET_Furniture</li>
-        </researchPrerequisites>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="Building_OutfitStand"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_BasicStorage</li>
-          <li>VFET_Furniture</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="GravshipHull"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="GravshipHull"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_Carpentry</li>
-          <li MayRequire="ludeon.rimworld.odyssey">BasicGravtech</li>
-        </researchPrerequisites>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="GravshipHull"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_Carpentry</li>
-          <li MayRequire="ludeon.rimworld.odyssey">BasicGravtech</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Gun_BeamRepeater"]/recipeMaker</xpath>
+    <xpath>/Defs/TerrainDef[defName="FlagstoneVacstone"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Gun_BeamRepeater"]/recipeMaker/researchPrerequisite</xpath>
+          <xpath>/Defs/TerrainDef[defName="FlagstoneVacstone"]/researchPrerequisites</xpath>
           <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Gun_BeamRepeater"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.odyssey">Cruesoe_BeamRepeater</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Gun_BeamRepeater"]/recipeMaker</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.odyssey">Cruesoe_BeamRepeater</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="Gun_BeamRepeater"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequire="ludeon.rimworld.odyssey">Cruesoe_BeamRepeater</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="PilotAssistant"]/recipeMaker</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="PilotAssistant"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="PilotAssistant"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.odyssey">Cruesoe_GravshipImplants</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="PilotAssistant"]/recipeMaker</xpath>
-            <value>
-              <researchPrerequisite MayRequire="ludeon.rimworld.odyssey">Cruesoe_GravshipImplants</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="PilotAssistant"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequire="ludeon.rimworld.odyssey">Cruesoe_GravshipImplants</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="PilotAssistant"]/recipeMaker</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="PilotAssistant"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="PilotAssistant"]/recipeMaker/researchPrerequisites</xpath>
+            <xpath>/Defs/TerrainDef[defName="FlagstoneVacstone"]/researchPrerequisites</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.odyssey">AdvancedGravtech</li>
+                <li>VFET_Construction</li>
               </researchPrerequisites>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="PilotAssistant"]/recipeMaker</xpath>
+            <xpath>/Defs/TerrainDef[defName="FlagstoneVacstone"]</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.odyssey">AdvancedGravtech</li>
+                <li>VFET_Construction</li>
               </researchPrerequisites>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="PilotAssistant"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisites Inherit="False">
-            <li MayRequire="ludeon.rimworld.odyssey">AdvancedGravtech</li>
-          </researchPrerequisites>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VacskinGland"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="Apparel_PackHunter"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="VacskinGland"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="VacskinGland"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.odyssey,ludeon.rimworld.royalty">Cruesoe_SkinGlands</researchPrerequisite>
-            </value>
+          <xpath>/Defs/ThingDef[defName="Apparel_PackHunter"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="Apparel_PackHunter"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="Apparel_PackHunter"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.odyssey">Cruesoe_HunterPack</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="Apparel_PackHunter"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.odyssey">Cruesoe_HunterPack</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="VacskinGland"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="Apparel_PackHunter"]</xpath>
             <value>
-              <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.odyssey,ludeon.rimworld.royalty">Cruesoe_SkinGlands</researchPrerequisite>
+              <recipeMaker>
+                <researchPrerequisite MayRequire="ludeon.rimworld.odyssey">Cruesoe_HunterPack</researchPrerequisite>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VacskinGland"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.odyssey,ludeon.rimworld.royalty">Cruesoe_SkinGlands</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Building_KidOutfitStand"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Building_KidOutfitStand"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="Building_KidOutfitStand"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Cruesoe_BasicStorage</li>
+                <li>VFET_Furniture</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Building_KidOutfitStand"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Cruesoe_BasicStorage</li>
+                <li>VFET_Furniture</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Building_OutfitStand"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Building_OutfitStand"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="Building_OutfitStand"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Cruesoe_BasicStorage</li>
+                <li>VFET_Furniture</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Building_OutfitStand"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Cruesoe_BasicStorage</li>
+                <li>VFET_Furniture</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="GravshipHull"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="GravshipHull"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="GravshipHull"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Cruesoe_Carpentry</li>
+                <li MayRequire="ludeon.rimworld.odyssey">BasicGravtech</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="GravshipHull"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Cruesoe_Carpentry</li>
+                <li MayRequire="ludeon.rimworld.odyssey">BasicGravtech</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Gun_BeamRepeater"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Gun_BeamRepeater"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="Gun_BeamRepeater"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="Gun_BeamRepeater"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.odyssey">Cruesoe_BeamRepeater</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="Gun_BeamRepeater"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.odyssey">Cruesoe_BeamRepeater</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Gun_BeamRepeater"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite MayRequire="ludeon.rimworld.odyssey">Cruesoe_BeamRepeater</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="PilotAssistant"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="PilotAssistant"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="PilotAssistant"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="PilotAssistant"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.odyssey">Cruesoe_GravshipImplants</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="PilotAssistant"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequire="ludeon.rimworld.odyssey">Cruesoe_GravshipImplants</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="PilotAssistant"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite MayRequire="ludeon.rimworld.odyssey">Cruesoe_GravshipImplants</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="PilotAssistant"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="PilotAssistant"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="PilotAssistant"]/recipeMaker/researchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="PilotAssistant"]/recipeMaker/researchPrerequisites</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.odyssey">AdvancedGravtech</li>
+                    </researchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="PilotAssistant"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.odyssey">AdvancedGravtech</li>
+                    </researchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="PilotAssistant"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisites Inherit="False">
+                  <li MayRequire="ludeon.rimworld.odyssey">AdvancedGravtech</li>
+                </researchPrerequisites>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VacskinGland"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VacskinGland"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VacskinGland"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VacskinGland"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.odyssey,ludeon.rimworld.royalty">Cruesoe_SkinGlands</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VacskinGland"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.odyssey,ludeon.rimworld.royalty">Cruesoe_SkinGlands</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VacskinGland"]</xpath>
+            <value>
+              <recipeMaker>
+                <researchPrerequisite MayRequireAnyOf="ludeon.rimworld.odyssey,ludeon.rimworld.royalty">Cruesoe_SkinGlands</researchPrerequisite>
+              </recipeMaker>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="BasicGravtech"]/techLevel</xpath>

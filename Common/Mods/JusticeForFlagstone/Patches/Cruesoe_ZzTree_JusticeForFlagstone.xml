@@ -1,22 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/TerrainDef[defName="JfF_FlagstoneJade"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/TerrainDef[defName="JfF_FlagstoneJade"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>VFET_Construction</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/TerrainDef[defName="JfF_FlagstoneJade"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/TerrainDef[defName="JfF_FlagstoneJade"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/TerrainDef[defName="JfF_FlagstoneJade"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>VFET_Construction</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/TerrainDef[defName="JfF_FlagstoneJade"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>VFET_Construction</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/TerrainDef[defName="JfF_FlagstoneJade"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>VFET_Construction</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
 </Patch>

@@ -1,217 +1,294 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFEP_Box_Broadsword"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFEP_Box_Broadsword"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketMeleeWeapons</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFEP_Box_Broadsword"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEP_Box_Broadsword"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEP_Box_Broadsword"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketMeleeWeapons</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEP_Box_Broadsword"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketMeleeWeapons</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFEP_Box_Broadsword"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketMeleeWeapons</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFEP_Box_CombatKnife"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFEP_Box_CombatKnife"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketMeleeWeapons</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFEP_Box_CombatKnife"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEP_Box_CombatKnife"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEP_Box_CombatKnife"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketMeleeWeapons</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEP_Box_CombatKnife"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketMeleeWeapons</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFEP_Box_CombatKnife"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketMeleeWeapons</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFEP_Box_GravityHammer"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFEP_Box_GravityHammer"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketMeleeWeapons</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFEP_Box_GravityHammer"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEP_Box_GravityHammer"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEP_Box_GravityHammer"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketMeleeWeapons</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEP_Box_GravityHammer"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketMeleeWeapons</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFEP_Box_GravityHammer"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketMeleeWeapons</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFEP_Box_GrenadeLauncher"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFEP_Box_GrenadeLauncher"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFEP_Box_GrenadeLauncher"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEP_Box_GrenadeLauncher"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEP_Box_GrenadeLauncher"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEP_Box_GrenadeLauncher"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFEP_Box_GrenadeLauncher"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFEP_Box_HandheldCannon"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFEP_Box_HandheldCannon"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFEP_Box_HandheldCannon"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEP_Box_HandheldCannon"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEP_Box_HandheldCannon"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEP_Box_HandheldCannon"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFEP_Box_HandheldCannon"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFEP_Box_HeavyFlamer"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFEP_Box_HeavyFlamer"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
-          <li>BiofuelRefining</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFEP_Box_HeavyFlamer"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEP_Box_HeavyFlamer"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEP_Box_HeavyFlamer"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
+                <li>BiofuelRefining</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEP_Box_HeavyFlamer"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
+                <li>BiofuelRefining</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFEP_Box_HeavyFlamer"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
-          <li>BiofuelRefining</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFEP_Box_Minigun"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFEP_Box_Minigun"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
-          <li>MultibarrelWeapons</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFEP_Box_Minigun"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEP_Box_Minigun"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEP_Box_Minigun"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
+                <li>MultibarrelWeapons</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEP_Box_Minigun"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
+                <li>MultibarrelWeapons</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFEP_Box_Minigun"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
-          <li>MultibarrelWeapons</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFEP_Box_Slugthrower"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFEP_Box_Slugthrower"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFEP_Box_Slugthrower"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEP_Box_Slugthrower"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEP_Box_Slugthrower"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEP_Box_Slugthrower"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFEP_Box_Slugthrower"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFEP_Box_UraniumSlugRifle"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFEP_Box_UraniumSlugRifle"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFEP_Box_UraniumSlugRifle"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEP_Box_UraniumSlugRifle"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEP_Box_UraniumSlugRifle"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEP_Box_UraniumSlugRifle"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFEP_Box_UraniumSlugRifle"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_WarcasketGuns</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFEP_Turret_Cannon"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFEP_Turret_Cannon"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_Cannon</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFEP_Turret_Cannon"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEP_Turret_Cannon"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEP_Turret_Cannon"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_Cannon</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEP_Turret_Cannon"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_Cannon</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFEP_Turret_Cannon"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.pirates">Cruesoe_Cannon</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFEP_Turret_FieldGun"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFEP_Turret_FieldGun"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="oskarpotocki.vfe.pirates,vanillaexpanded.vfesecurity">Cruesoe_Artillery</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFEP_Turret_FieldGun"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEP_Turret_FieldGun"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEP_Turret_FieldGun"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="oskarpotocki.vfe.pirates,vanillaexpanded.vfesecurity">Cruesoe_Artillery</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEP_Turret_FieldGun"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="oskarpotocki.vfe.pirates,vanillaexpanded.vfesecurity">Cruesoe_Artillery</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFEP_Turret_FieldGun"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="oskarpotocki.vfe.pirates,vanillaexpanded.vfesecurity">Cruesoe_Artillery</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/VFEPirates.WarcasketDef[defName="VFEP_WarcasketHelmet_Barrage"]/researchPrerequisites</xpath>

@@ -1,80 +1,108 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="RimMarket_AuctionBlock"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="RimMarket_AuctionBlock"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="forti.rimmarket">RimMarket_MarketStalls</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="RimMarket_AuctionBlock"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="RimMarket_AuctionBlock"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="RimMarket_AuctionBlock"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="forti.rimmarket">RimMarket_MarketStalls</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="RimMarket_AuctionBlock"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="forti.rimmarket">RimMarket_MarketStalls</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="RimMarket_AuctionBlock"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="forti.rimmarket">RimMarket_MarketStalls</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="RimMarket_CaravanCamp"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="RimMarket_CaravanCamp"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="forti.rimmarket">RimMarket_MarketStalls</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="RimMarket_CaravanCamp"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="RimMarket_CaravanCamp"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="RimMarket_CaravanCamp"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="forti.rimmarket">RimMarket_MarketStalls</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="RimMarket_CaravanCamp"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="forti.rimmarket">RimMarket_MarketStalls</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="RimMarket_CaravanCamp"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="forti.rimmarket">RimMarket_MarketStalls</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="RimMarket_GuardRestSpot"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="RimMarket_GuardRestSpot"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="forti.rimmarket">RimMarket_MarketStalls</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="RimMarket_GuardRestSpot"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="RimMarket_GuardRestSpot"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="RimMarket_GuardRestSpot"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="forti.rimmarket">RimMarket_MarketStalls</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="RimMarket_GuardRestSpot"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="forti.rimmarket">RimMarket_MarketStalls</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="RimMarket_GuardRestSpot"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="forti.rimmarket">RimMarket_MarketStalls</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="RimMarket_MarketMarker"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="RimMarket_MarketMarker"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="forti.rimmarket">RimMarket_MarketStalls</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="RimMarket_MarketMarker"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="RimMarket_MarketMarker"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="RimMarket_MarketMarker"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="forti.rimmarket">RimMarket_MarketStalls</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="RimMarket_MarketMarker"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="forti.rimmarket">RimMarket_MarketStalls</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="RimMarket_MarketMarker"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="forti.rimmarket">RimMarket_MarketStalls</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="RimMarket_MarketStalls"]/prerequisites</xpath>

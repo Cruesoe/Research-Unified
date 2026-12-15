@@ -1,119 +1,161 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="VQE_AssembleAutobroadcasterDrone"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="VQE_AssembleAutobroadcasterDrone"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaquestsexpanded.dronefactory">Cruesoe_WorkDrones</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="VQE_AssembleAutobroadcasterDrone"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="VQE_AssembleAutobroadcasterDrone"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="VQE_AssembleAutobroadcasterDrone"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaquestsexpanded.dronefactory">Cruesoe_WorkDrones</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="VQE_AssembleAutobroadcasterDrone"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaquestsexpanded.dronefactory">Cruesoe_WorkDrones</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="VQE_AssembleAutobroadcasterDrone"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaquestsexpanded.dronefactory">Cruesoe_WorkDrones</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="VQE_AssembleBattleDrone"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="VQE_AssembleBattleDrone"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaquestsexpanded.dronefactory">Cruesoe_CombatDrones</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="VQE_AssembleBattleDrone"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="VQE_AssembleBattleDrone"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="VQE_AssembleBattleDrone"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaquestsexpanded.dronefactory">Cruesoe_CombatDrones</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="VQE_AssembleBattleDrone"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaquestsexpanded.dronefactory">Cruesoe_CombatDrones</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="VQE_AssembleBattleDrone"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaquestsexpanded.dronefactory">Cruesoe_CombatDrones</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="VQE_AssembleHaulerDrone"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="VQE_AssembleHaulerDrone"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaquestsexpanded.dronefactory">Cruesoe_WorkDrones</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="VQE_AssembleHaulerDrone"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="VQE_AssembleHaulerDrone"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="VQE_AssembleHaulerDrone"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaquestsexpanded.dronefactory">Cruesoe_WorkDrones</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="VQE_AssembleHaulerDrone"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaquestsexpanded.dronefactory">Cruesoe_WorkDrones</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="VQE_AssembleHaulerDrone"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaquestsexpanded.dronefactory">Cruesoe_WorkDrones</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="VQE_AssembleMinerDrone"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="VQE_AssembleMinerDrone"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaquestsexpanded.dronefactory">Cruesoe_WorkDrones</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="VQE_AssembleMinerDrone"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="VQE_AssembleMinerDrone"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="VQE_AssembleMinerDrone"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaquestsexpanded.dronefactory">Cruesoe_WorkDrones</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="VQE_AssembleMinerDrone"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaquestsexpanded.dronefactory">Cruesoe_WorkDrones</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="VQE_AssembleMinerDrone"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaquestsexpanded.dronefactory">Cruesoe_WorkDrones</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="VQE_AssembleTurretDrone"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="VQE_AssembleTurretDrone"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaquestsexpanded.dronefactory">Cruesoe_CombatDrones</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="VQE_AssembleTurretDrone"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="VQE_AssembleTurretDrone"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="VQE_AssembleTurretDrone"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaquestsexpanded.dronefactory">Cruesoe_CombatDrones</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="VQE_AssembleTurretDrone"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaquestsexpanded.dronefactory">Cruesoe_CombatDrones</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="VQE_AssembleTurretDrone"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaquestsexpanded.dronefactory">Cruesoe_CombatDrones</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFEFactory_DroneAutofactory"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFEFactory_DroneAutofactory"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="vanillaexpanded.vfefactory,vanillaquestsexpanded.dronefactory">Cruesoe_AutomatedCrafting</li>
-          <li MayRequire="vanillaquestsexpanded.dronefactory">VQE_Dronetech</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFEFactory_DroneAutofactory"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFEFactory_DroneAutofactory"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFEFactory_DroneAutofactory"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="vanillaexpanded.vfefactory,vanillaquestsexpanded.dronefactory">Cruesoe_AutomatedCrafting</li>
+                <li MayRequire="vanillaquestsexpanded.dronefactory">VQE_Dronetech</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFEFactory_DroneAutofactory"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="vanillaexpanded.vfefactory,vanillaquestsexpanded.dronefactory">Cruesoe_AutomatedCrafting</li>
+                <li MayRequire="vanillaquestsexpanded.dronefactory">VQE_Dronetech</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFEFactory_DroneAutofactory"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="vanillaexpanded.vfefactory,vanillaquestsexpanded.dronefactory">Cruesoe_AutomatedCrafting</li>
-          <li MayRequire="vanillaquestsexpanded.dronefactory">VQE_Dronetech</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
 </Patch>

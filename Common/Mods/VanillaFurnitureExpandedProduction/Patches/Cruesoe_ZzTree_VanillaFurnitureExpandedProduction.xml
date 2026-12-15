@@ -1,67 +1,88 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFE_TableButcherElectric"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFE_TableButcherElectric"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Electricity</li>
-          <li>Cruesoe_ButcherTable</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFE_TableButcherElectric"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFE_TableButcherElectric"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFE_TableButcherElectric"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Electricity</li>
+                <li>Cruesoe_ButcherTable</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFE_TableButcherElectric"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Electricity</li>
+                <li>Cruesoe_ButcherTable</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFE_TableButcherElectric"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Electricity</li>
-          <li>Cruesoe_ButcherTable</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFE_TableMachiningLarge"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFE_TableMachiningLarge"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaexpanded.vfeproduction">VFE_Manufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFE_TableMachiningLarge"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFE_TableMachiningLarge"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFE_TableMachiningLarge"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaexpanded.vfeproduction">VFE_Manufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFE_TableMachiningLarge"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaexpanded.vfeproduction">VFE_Manufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFE_TableMachiningLarge"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaexpanded.vfeproduction">VFE_Manufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFE_TableStoveLarge"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFE_TableStoveLarge"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Fabrication</li>
-          <li>Electricity</li>
-          <li>Cruesoe_FueledStove</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFE_TableStoveLarge"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFE_TableStoveLarge"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFE_TableStoveLarge"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Fabrication</li>
+                <li>Electricity</li>
+                <li>Cruesoe_FueledStove</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFE_TableStoveLarge"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Fabrication</li>
+                <li>Electricity</li>
+                <li>Cruesoe_FueledStove</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFE_TableStoveLarge"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Fabrication</li>
-          <li>Electricity</li>
-          <li>Cruesoe_FueledStove</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="VFE_Manufacturing"]/prerequisites</xpath>

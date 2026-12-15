@@ -1,54 +1,68 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFED_Gun_ChargeCycler"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="VFED_Gun_ChargeCycler"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="VFED_Gun_ChargeCycler"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="VFED_Gun_ChargeCycler"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.deserters,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargePistols</researchPrerequisite>
-            </value>
+          <xpath>/Defs/ThingDef[defName="VFED_Gun_ChargeCycler"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VFED_Gun_ChargeCycler"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VFED_Gun_ChargeCycler"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.deserters,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargePistols</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VFED_Gun_ChargeCycler"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.deserters,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargePistols</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="VFED_Gun_ChargeCycler"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="VFED_Gun_ChargeCycler"]</xpath>
             <value>
-              <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.deserters,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargePistols</researchPrerequisite>
+              <recipeMaker>
+                <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.deserters,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargePistols</researchPrerequisite>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFED_Gun_ChargeCycler"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite MayRequireAnyOf="oskarpotocki.vfe.deserters,turkler.advanced.armaments,vanillaexpanded.vwe">Cruesoe_ChargePistols</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFED_RemoteTrapIED_AntigrainWarhead"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFED_RemoteTrapIED_AntigrainWarhead"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.deserters">VFED_RemoteDemolition</li>
-          <li>Cruesoe_SpacerIEDs</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFED_RemoteTrapIED_AntigrainWarhead"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFED_RemoteTrapIED_AntigrainWarhead"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFED_RemoteTrapIED_AntigrainWarhead"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="oskarpotocki.vfe.deserters">VFED_RemoteDemolition</li>
+                <li>Cruesoe_SpacerIEDs</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFED_RemoteTrapIED_AntigrainWarhead"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="oskarpotocki.vfe.deserters">VFED_RemoteDemolition</li>
+                <li>Cruesoe_SpacerIEDs</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFED_RemoteTrapIED_AntigrainWarhead"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="oskarpotocki.vfe.deserters">VFED_RemoteDemolition</li>
-          <li>Cruesoe_SpacerIEDs</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
 </Patch>

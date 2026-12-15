@@ -1,61 +1,82 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFE_RugGrand"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFE_RugGrand"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaexpanded.vfeart">VFE_Res_Rugs</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFE_RugGrand"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFE_RugGrand"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFE_RugGrand"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaexpanded.vfeart">VFE_Res_Rugs</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFE_RugGrand"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaexpanded.vfeart">VFE_Res_Rugs</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFE_RugGrand"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaexpanded.vfeart">VFE_Res_Rugs</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFE_RugLarge"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFE_RugLarge"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaexpanded.vfeart">VFE_Res_Rugs</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFE_RugLarge"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFE_RugLarge"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFE_RugLarge"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaexpanded.vfeart">VFE_Res_Rugs</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFE_RugLarge"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaexpanded.vfeart">VFE_Res_Rugs</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFE_RugLarge"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaexpanded.vfeart">VFE_Res_Rugs</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFE_RugSmall"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFE_RugSmall"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaexpanded.vfeart">VFE_Res_Rugs</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFE_RugSmall"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFE_RugSmall"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFE_RugSmall"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaexpanded.vfeart">VFE_Res_Rugs</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFE_RugSmall"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaexpanded.vfeart">VFE_Res_Rugs</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFE_RugSmall"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaexpanded.vfeart">VFE_Res_Rugs</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="VFE_Res_ArtfulDisplay"]/prerequisites</xpath>

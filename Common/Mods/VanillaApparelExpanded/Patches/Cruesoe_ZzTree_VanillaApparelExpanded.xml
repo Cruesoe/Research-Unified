@@ -1,378 +1,455 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VAE_Apparel_Apron"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="VAE_Apparel_Apron"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="VAE_Apparel_Apron"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="VAE_Apparel_Apron"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
-            </value>
+          <xpath>/Defs/ThingDef[defName="VAE_Apparel_Apron"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VAE_Apparel_Apron"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VAE_Apparel_Apron"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VAE_Apparel_Apron"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="VAE_Apparel_Apron"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="VAE_Apparel_Apron"]</xpath>
             <value>
-              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+              <recipeMaker>
+                <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VAE_Apparel_Apron"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VAE_Apparel_Blouse"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="VAE_Apparel_Blouse"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="VAE_Apparel_Blouse"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="VAE_Apparel_Blouse"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
-            </value>
+          <xpath>/Defs/ThingDef[defName="VAE_Apparel_Blouse"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VAE_Apparel_Blouse"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VAE_Apparel_Blouse"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VAE_Apparel_Blouse"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="VAE_Apparel_Blouse"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="VAE_Apparel_Blouse"]</xpath>
             <value>
-              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+              <recipeMaker>
+                <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VAE_Apparel_Blouse"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VAE_Apparel_ShirtandTie"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="VAE_Apparel_ShirtandTie"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="VAE_Apparel_ShirtandTie"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="VAE_Apparel_ShirtandTie"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-                <li>ComplexClothing</li>
-              </researchPrerequisites>
-            </value>
+          <xpath>/Defs/ThingDef[defName="VAE_Apparel_ShirtandTie"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VAE_Apparel_ShirtandTie"]/recipeMaker/researchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VAE_Apparel_ShirtandTie"]/recipeMaker/researchPrerequisites</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                      <li>ComplexClothing</li>
+                    </researchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VAE_Apparel_ShirtandTie"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                      <li>ComplexClothing</li>
+                    </researchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="VAE_Apparel_ShirtandTie"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="VAE_Apparel_ShirtandTie"]</xpath>
             <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-                <li>ComplexClothing</li>
-              </researchPrerequisites>
+              <recipeMaker>
+                <researchPrerequisites Inherit="False">
+                  <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                  <li>ComplexClothing</li>
+                </researchPrerequisites>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VAE_Apparel_ShirtandTie"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisites Inherit="False">
-            <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-            <li>ComplexClothing</li>
-          </researchPrerequisites>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VAE_Apparel_Skirt"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="VAE_Apparel_Skirt"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="VAE_Apparel_Skirt"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="VAE_Apparel_Skirt"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-                <li>ComplexClothing</li>
-              </researchPrerequisites>
-            </value>
+          <xpath>/Defs/ThingDef[defName="VAE_Apparel_Skirt"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VAE_Apparel_Skirt"]/recipeMaker/researchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VAE_Apparel_Skirt"]/recipeMaker/researchPrerequisites</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                      <li>ComplexClothing</li>
+                    </researchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VAE_Apparel_Skirt"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                      <li>ComplexClothing</li>
+                    </researchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="VAE_Apparel_Skirt"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="VAE_Apparel_Skirt"]</xpath>
             <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-                <li>ComplexClothing</li>
-              </researchPrerequisites>
+              <recipeMaker>
+                <researchPrerequisites Inherit="False">
+                  <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                  <li>ComplexClothing</li>
+                </researchPrerequisites>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VAE_Apparel_Skirt"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisites Inherit="False">
-            <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-            <li>ComplexClothing</li>
-          </researchPrerequisites>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VAE_Apparel_SuitJacket"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="VAE_Apparel_SuitJacket"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="VAE_Apparel_SuitJacket"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="VAE_Apparel_SuitJacket"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-                <li>ComplexClothing</li>
-              </researchPrerequisites>
-            </value>
+          <xpath>/Defs/ThingDef[defName="VAE_Apparel_SuitJacket"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VAE_Apparel_SuitJacket"]/recipeMaker/researchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VAE_Apparel_SuitJacket"]/recipeMaker/researchPrerequisites</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                      <li>ComplexClothing</li>
+                    </researchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VAE_Apparel_SuitJacket"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                      <li>ComplexClothing</li>
+                    </researchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="VAE_Apparel_SuitJacket"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="VAE_Apparel_SuitJacket"]</xpath>
             <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-                <li>ComplexClothing</li>
-              </researchPrerequisites>
+              <recipeMaker>
+                <researchPrerequisites Inherit="False">
+                  <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                  <li>ComplexClothing</li>
+                </researchPrerequisites>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VAE_Apparel_SuitJacket"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisites Inherit="False">
-            <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-            <li>ComplexClothing</li>
-          </researchPrerequisites>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VAE_Apparel_Trousers"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="VAE_Apparel_Trousers"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="VAE_Apparel_Trousers"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="VAE_Apparel_Trousers"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-                <li>ComplexClothing</li>
-              </researchPrerequisites>
-            </value>
+          <xpath>/Defs/ThingDef[defName="VAE_Apparel_Trousers"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VAE_Apparel_Trousers"]/recipeMaker/researchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VAE_Apparel_Trousers"]/recipeMaker/researchPrerequisites</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                      <li>ComplexClothing</li>
+                    </researchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VAE_Apparel_Trousers"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                      <li>ComplexClothing</li>
+                    </researchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="VAE_Apparel_Trousers"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="VAE_Apparel_Trousers"]</xpath>
             <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-                <li>ComplexClothing</li>
-              </researchPrerequisites>
+              <recipeMaker>
+                <researchPrerequisites Inherit="False">
+                  <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                  <li>ComplexClothing</li>
+                </researchPrerequisites>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VAE_Apparel_Trousers"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisites Inherit="False">
-            <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-            <li>ComplexClothing</li>
-          </researchPrerequisites>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VAE_Apparel_Tunic"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="VAE_Apparel_Tunic"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="VAE_Apparel_Tunic"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="VAE_Apparel_Tunic"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
-            </value>
+          <xpath>/Defs/ThingDef[defName="VAE_Apparel_Tunic"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VAE_Apparel_Tunic"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VAE_Apparel_Tunic"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VAE_Apparel_Tunic"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="VAE_Apparel_Tunic"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="VAE_Apparel_Tunic"]</xpath>
             <value>
-              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+              <recipeMaker>
+                <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VAE_Apparel_Tunic"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VAE_Footwear_Shoes"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="VAE_Footwear_Shoes"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="VAE_Footwear_Shoes"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="VAE_Footwear_Shoes"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
-            </value>
+          <xpath>/Defs/ThingDef[defName="VAE_Footwear_Shoes"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VAE_Footwear_Shoes"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VAE_Footwear_Shoes"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VAE_Footwear_Shoes"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="VAE_Footwear_Shoes"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="VAE_Footwear_Shoes"]</xpath>
             <value>
-              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+              <recipeMaker>
+                <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VAE_Footwear_Shoes"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VAE_Handwear_Gloves"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="VAE_Handwear_Gloves"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="VAE_Handwear_Gloves"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="VAE_Handwear_Gloves"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
-            </value>
+          <xpath>/Defs/ThingDef[defName="VAE_Handwear_Gloves"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VAE_Handwear_Gloves"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VAE_Handwear_Gloves"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VAE_Handwear_Gloves"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="VAE_Handwear_Gloves"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="VAE_Handwear_Gloves"]</xpath>
             <value>
-              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+              <recipeMaker>
+                <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VAE_Handwear_Gloves"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VAE_Headgear_Fedora"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="VAE_Headgear_Fedora"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="VAE_Headgear_Fedora"]/recipeMaker/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="VAE_Headgear_Fedora"]/recipeMaker/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-                <li>ComplexClothing</li>
-              </researchPrerequisites>
-            </value>
+          <xpath>/Defs/ThingDef[defName="VAE_Headgear_Fedora"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VAE_Headgear_Fedora"]/recipeMaker/researchPrerequisites</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VAE_Headgear_Fedora"]/recipeMaker/researchPrerequisites</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                      <li>ComplexClothing</li>
+                    </researchPrerequisites>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VAE_Headgear_Fedora"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisites Inherit="False">
+                      <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                      <li>ComplexClothing</li>
+                    </researchPrerequisites>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="VAE_Headgear_Fedora"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="VAE_Headgear_Fedora"]</xpath>
             <value>
-              <researchPrerequisites Inherit="False">
-                <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-                <li>ComplexClothing</li>
-              </researchPrerequisites>
+              <recipeMaker>
+                <researchPrerequisites Inherit="False">
+                  <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
+                  <li>ComplexClothing</li>
+                </researchPrerequisites>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VAE_Headgear_Fedora"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisites Inherit="False">
-            <li MayRequire="ludeon.rimworld.royalty">NobleApparel</li>
-            <li>ComplexClothing</li>
-          </researchPrerequisites>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VAE_Headgear_Scarf"]/recipeMaker</xpath>
+    <xpath>/Defs/ThingDef[defName="VAE_Headgear_Scarf"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="VAE_Headgear_Scarf"]/recipeMaker/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="VAE_Headgear_Scarf"]/recipeMaker/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
-            </value>
+          <xpath>/Defs/ThingDef[defName="VAE_Headgear_Scarf"]/recipeMaker</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>/Defs/ThingDef[defName="VAE_Headgear_Scarf"]/recipeMaker/researchPrerequisite</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>/Defs/ThingDef[defName="VAE_Headgear_Scarf"]/recipeMaker/researchPrerequisite</xpath>
+                  <value>
+                    <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+                  </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>/Defs/ThingDef[defName="VAE_Headgear_Scarf"]/recipeMaker</xpath>
+                  <value>
+                    <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+                  </value>
+                </nomatch>
+              </li>
+            </operations>
           </match>
           <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="VAE_Headgear_Scarf"]/recipeMaker</xpath>
+            <xpath>/Defs/ThingDef[defName="VAE_Headgear_Scarf"]</xpath>
             <value>
-              <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+              <recipeMaker>
+                <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
+              </recipeMaker>
             </value>
           </nomatch>
         </li>
       </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VAE_Headgear_Scarf"]</xpath>
-      <value>
-        <recipeMaker>
-          <researchPrerequisite>Cruesoe_TailorBench</researchPrerequisite>
-        </recipeMaker>
-      </value>
-    </nomatch>
   </Operation>
 </Patch>

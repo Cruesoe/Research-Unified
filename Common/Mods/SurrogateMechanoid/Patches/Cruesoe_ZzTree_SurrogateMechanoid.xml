@@ -1,18 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="Surrogate"]/researchPrerequisite</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="Surrogate"]/researchPrerequisite</xpath>
-      <value>
-        <researchPrerequisite MayRequireAnyOf="sarg.alphamechs,sov.det.surrogatemech">Cruesoe_ServiceMechs</researchPrerequisite>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="Surrogate"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="Surrogate"]/researchPrerequisite</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="Surrogate"]/researchPrerequisite</xpath>
+            <value>
+              <researchPrerequisite MayRequireAnyOf="sarg.alphamechs,sov.det.surrogatemech">Cruesoe_ServiceMechs</researchPrerequisite>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="Surrogate"]</xpath>
+            <value>
+              <researchPrerequisite MayRequireAnyOf="sarg.alphamechs,sov.det.surrogatemech">Cruesoe_ServiceMechs</researchPrerequisite>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="Surrogate"]</xpath>
-      <value>
-        <researchPrerequisite MayRequireAnyOf="sarg.alphamechs,sov.det.surrogatemech">Cruesoe_ServiceMechs</researchPrerequisite>
-      </value>
-    </nomatch>
   </Operation>
 </Patch>

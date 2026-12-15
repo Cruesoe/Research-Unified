@@ -1,1188 +1,1587 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_AP"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_AP"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="ceteam.combatextended">CE_TurretHeavyWeapons</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_AP"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_AP"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_AP"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ceteam.combatextended">CE_TurretHeavyWeapons</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_AP"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ceteam.combatextended">CE_TurretHeavyWeapons</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_AP"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="ceteam.combatextended">CE_TurretHeavyWeapons</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_FMJ"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_FMJ"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="ceteam.combatextended">CE_TurretHeavyWeapons</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_FMJ"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_FMJ"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_FMJ"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ceteam.combatextended">CE_TurretHeavyWeapons</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_FMJ"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ceteam.combatextended">CE_TurretHeavyWeapons</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_FMJ"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="ceteam.combatextended">CE_TurretHeavyWeapons</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_HE"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_HE"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequire="ceteam.combatextended">CE_TurretHeavyWeapons</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_HE"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_HE"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_HE"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequire="ceteam.combatextended">CE_TurretHeavyWeapons</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_HE"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequire="ceteam.combatextended">CE_TurretHeavyWeapons</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_HE"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequire="ceteam.combatextended">CE_TurretHeavyWeapons</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_Incendiary"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_Incendiary"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequire="ceteam.combatextended">CE_TurretHeavyWeapons</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_Incendiary"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_Incendiary"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_Incendiary"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequire="ceteam.combatextended">CE_TurretHeavyWeapons</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_Incendiary"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequire="ceteam.combatextended">CE_TurretHeavyWeapons</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_Incendiary"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequire="ceteam.combatextended">CE_TurretHeavyWeapons</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_Sabot"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_Sabot"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequire="ceteam.combatextended">CE_TurretHeavyWeapons</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_Sabot"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_Sabot"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_Sabot"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequire="ceteam.combatextended">CE_TurretHeavyWeapons</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_Sabot"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequire="ceteam.combatextended">CE_TurretHeavyWeapons</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_AntiMateriel_Sabot"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequire="ceteam.combatextended">CE_TurretHeavyWeapons</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_AP"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_AP"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>HeavyTurrets</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_AP"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_AP"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_AP"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>HeavyTurrets</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_AP"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>HeavyTurrets</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_AP"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>HeavyTurrets</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_HE"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_HE"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>HeavyTurrets</li>
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_HE"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_HE"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_HE"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>HeavyTurrets</li>
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_HE"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>HeavyTurrets</li>
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_HE"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>HeavyTurrets</li>
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_Incendiary"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_Incendiary"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>HeavyTurrets</li>
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_Incendiary"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_Incendiary"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_Incendiary"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>HeavyTurrets</li>
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_Incendiary"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>HeavyTurrets</li>
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_Incendiary"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>HeavyTurrets</li>
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_Sabot"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_Sabot"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>HeavyTurrets</li>
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_Sabot"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_Sabot"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_Sabot"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>HeavyTurrets</li>
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_Sabot"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>HeavyTurrets</li>
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Autocannon_Sabot"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>HeavyTurrets</li>
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_BlunderbussShot"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_BlunderbussShot"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Smithing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_BlunderbussShot"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_BlunderbussShot"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_BlunderbussShot"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_BlunderbussShot"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_BlunderbussShot"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Smithing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Bursting"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Bursting"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Smithing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Bursting"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Bursting"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Bursting"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Bursting"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Bursting"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Smithing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Grape"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Grape"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Smithing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Grape"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Grape"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Grape"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Grape"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Grape"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Smithing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Incendiary"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Incendiary"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Smithing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Incendiary"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Incendiary"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Incendiary"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Incendiary"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Incendiary"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Smithing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Round"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Round"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Smithing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Round"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Round"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Round"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Round"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Round"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Smithing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_ChargedDemolition"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_ChargedDemolition"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li>Gunsmithing</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_ChargedDemolition"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_ChargedDemolition"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_ChargedDemolition"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li>Gunsmithing</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_ChargedDemolition"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li>Gunsmithing</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_ChargedDemolition"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li>Gunsmithing</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Flare"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Flare"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Flare"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_Flare"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Flare"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Flare"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Flare"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Fuel_Incendiary"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Fuel_Incendiary"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Fuel_Incendiary"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_Fuel_Incendiary"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Fuel_Incendiary"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Fuel_Incendiary"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Fuel_Incendiary"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Fuel_Thermobaric"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Fuel_Thermobaric"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Fuel_Thermobaric"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_Fuel_Thermobaric"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Fuel_Thermobaric"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Fuel_Thermobaric"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Fuel_Thermobaric"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_LaserChargePack_Mech"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_LaserChargePack_Mech"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-          <li MayRequire="ludeon.rimworld.biotech">BasicMechtech</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_LaserChargePack_Mech"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_LaserChargePack_Mech"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_LaserChargePack_Mech"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+                <li MayRequire="ludeon.rimworld.biotech">BasicMechtech</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_LaserChargePack_Mech"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+                <li MayRequire="ludeon.rimworld.biotech">BasicMechtech</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_LaserChargePack_Mech"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-          <li MayRequire="ludeon.rimworld.biotech">BasicMechtech</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_MechShell_Incendiary"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_MechShell_Incendiary"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-          <li MayRequire="ludeon.rimworld.biotech">BasicMechtech</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_MechShell_Incendiary"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_MechShell_Incendiary"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_MechShell_Incendiary"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+                <li MayRequire="ludeon.rimworld.biotech">BasicMechtech</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_MechShell_Incendiary"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+                <li MayRequire="ludeon.rimworld.biotech">BasicMechtech</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_MechShell_Incendiary"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-          <li MayRequire="ludeon.rimworld.biotech">BasicMechtech</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Mech_Charged"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Mech_Charged"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-          <li MayRequire="ludeon.rimworld.biotech">BasicMechtech</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Mech_Charged"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_Mech_Charged"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Mech_Charged"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+                <li MayRequire="ludeon.rimworld.biotech">BasicMechtech</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Mech_Charged"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+                <li MayRequire="ludeon.rimworld.biotech">BasicMechtech</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Mech_Charged"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-          <li MayRequire="ludeon.rimworld.biotech">BasicMechtech</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_MortarGrenade"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_MortarGrenade"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Smithing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_MortarGrenade"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_MortarGrenade"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_MortarGrenade"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_MortarGrenade"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_MortarGrenade"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Smithing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_MusketBall"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_MusketBall"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Smithing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_MusketBall"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_MusketBall"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_MusketBall"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_MusketBall"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_MusketBall"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Smithing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_PistolMagnum_AP"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_PistolMagnum_AP"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_PistolMagnum_AP"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_PistolMagnum_AP"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_PistolMagnum_AP"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_PistolMagnum_AP"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_PistolMagnum_AP"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_PistolMagnum_FMJ"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_PistolMagnum_FMJ"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_PistolMagnum_FMJ"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_PistolMagnum_FMJ"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_PistolMagnum_FMJ"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_PistolMagnum_FMJ"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_PistolMagnum_FMJ"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_PistolMagnum_HP"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_PistolMagnum_HP"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_PistolMagnum_HP"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_PistolMagnum_HP"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_PistolMagnum_HP"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_PistolMagnum_HP"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_PistolMagnum_HP"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Pistol_AP"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Pistol_AP"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Pistol_AP"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_Pistol_AP"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Pistol_AP"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Pistol_AP"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Pistol_AP"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Pistol_FMJ"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Pistol_FMJ"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Pistol_FMJ"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_Pistol_FMJ"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Pistol_FMJ"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Pistol_FMJ"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Pistol_FMJ"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Pistol_HP"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Pistol_HP"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Pistol_HP"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_Pistol_HP"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Pistol_HP"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Pistol_HP"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Pistol_HP"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_AP"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_AP"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_AP"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_AP"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_AP"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_AP"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_AP"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_FMJ"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_FMJ"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_FMJ"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_FMJ"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_FMJ"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_FMJ"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_FMJ"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_HE"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_HE"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Gunsmithing</li>
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_HE"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_HE"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_HE"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Gunsmithing</li>
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_HE"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Gunsmithing</li>
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_HE"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Gunsmithing</li>
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_HP"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_HP"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_HP"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_HP"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_HP"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_HP"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_HP"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_Incendiary"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_Incendiary"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Gunsmithing</li>
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_Incendiary"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_Incendiary"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_Incendiary"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Gunsmithing</li>
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_Incendiary"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Gunsmithing</li>
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_Incendiary"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Gunsmithing</li>
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_Sabot"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_Sabot"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Gunsmithing</li>
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_Sabot"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_Sabot"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_Sabot"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Gunsmithing</li>
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_Sabot"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Gunsmithing</li>
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleIntermediate_Sabot"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Gunsmithing</li>
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_AP"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_AP"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_AP"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_AP"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_AP"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_AP"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_AP"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_FMJ"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_FMJ"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_FMJ"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_FMJ"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_FMJ"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_FMJ"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_FMJ"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_HE"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_HE"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_HE"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_HE"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_HE"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_HE"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_HE"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_Incendiary"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_Incendiary"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_Incendiary"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_Incendiary"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_Incendiary"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_Incendiary"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_Incendiary"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_Sabot"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_Sabot"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_Sabot"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_Sabot"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_Sabot"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_Sabot"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_RifleMagnum_Sabot"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_AP"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_AP"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_AP"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_AP"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_AP"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_AP"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_AP"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_FMJ"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_FMJ"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_FMJ"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_FMJ"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_FMJ"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_FMJ"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_FMJ"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_HE"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_HE"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_HE"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_HE"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_HE"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_HE"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_HE"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_HP"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_HP"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_HP"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_HP"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_HP"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_HP"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_HP"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_Incendiary"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_Incendiary"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_Incendiary"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_Incendiary"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_Incendiary"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_Incendiary"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_Incendiary"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_Sabot"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_Sabot"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_Sabot"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_Sabot"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_Sabot"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_Sabot"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Rifle_Sabot"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="ceteam.combatextended">CE_AdvancedAmmo</li>
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Slugthrowers</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_Beanbag"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_Beanbag"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Scatterguns</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_Beanbag"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_Beanbag"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_Beanbag"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Scatterguns</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_Beanbag"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Scatterguns</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_Beanbag"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Scatterguns</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_Buck"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_Buck"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Scatterguns</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_Buck"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_Buck"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_Buck"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Scatterguns</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_Buck"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Scatterguns</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_Buck"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Scatterguns</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_ElectroSlug"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_ElectroSlug"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Scatterguns</li>
-          <li>MicroelectronicsBasics</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_ElectroSlug"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_ElectroSlug"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_ElectroSlug"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Scatterguns</li>
+                <li>MicroelectronicsBasics</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_ElectroSlug"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Scatterguns</li>
+                <li>MicroelectronicsBasics</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_ElectroSlug"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Scatterguns</li>
-          <li>MicroelectronicsBasics</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_Slug"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_Slug"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Scatterguns</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_Slug"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_Slug"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_Slug"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Scatterguns</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_Slug"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="whoup.tweakingthey.balancern">SEX_Scatterguns</li>
+                <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_Shotgun_Slug"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="whoup.tweakingthey.balancern">SEX_Scatterguns</li>
-          <li MayRequireAnyOf="ceteam.combatextended,vanillaexpanded.vfesecurity,whoup.tweakingthey.balancern">Cruesoe_AmmunitionManufacturing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Plasteel"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Plasteel"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>VFET_Bow</li>
-          <li>Smithing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Plasteel"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Plasteel"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Plasteel"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>VFET_Bow</li>
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Plasteel"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>VFET_Bow</li>
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Plasteel"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>VFET_Bow</li>
-          <li>Smithing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Steel"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Steel"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>VFET_Bow</li>
-          <li>Smithing</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Steel"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Steel"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Steel"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>VFET_Bow</li>
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Steel"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>VFET_Bow</li>
+                <li>Smithing</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Steel"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>VFET_Bow</li>
-          <li>Smithing</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Stone"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Stone"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>VFET_Bow</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Stone"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Stone"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Stone"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>VFET_Bow</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Stone"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>VFET_Bow</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Stone"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>VFET_Bow</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeFragGrenade"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeFragGrenade"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_FragGrenades</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeFragGrenade"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeFragGrenade"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeFragGrenade"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Cruesoe_FragGrenades</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeFragGrenade"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Cruesoe_FragGrenades</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeFragGrenade"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_FragGrenades</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeMolotovCocktail"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeMolotovCocktail"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_MolotovCocktails</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeMolotovCocktail"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeMolotovCocktail"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeMolotovCocktail"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Cruesoe_MolotovCocktails</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeMolotovCocktail"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Cruesoe_MolotovCocktails</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeMolotovCocktail"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_MolotovCocktails</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeSmokeGrenade"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeSmokeGrenade"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="vanillaexpanded.vwe,whoup.tweakingthey.balancern">Cruesoe_SmokeAndTearGasGrenades</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeSmokeGrenade"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeSmokeGrenade"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeSmokeGrenade"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="vanillaexpanded.vwe,whoup.tweakingthey.balancern">Cruesoe_SmokeAndTearGasGrenades</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeSmokeGrenade"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequireAnyOf="vanillaexpanded.vwe,whoup.tweakingthey.balancern">Cruesoe_SmokeAndTearGasGrenades</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeSmokeGrenade"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequireAnyOf="vanillaexpanded.vwe,whoup.tweakingthey.balancern">Cruesoe_SmokeAndTearGasGrenades</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeVWEThrowingKnives"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/RecipeDef[defName="MakeVWEThrowingKnives"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Smithing</li>
-          <li>Cruesoe_PrimitiveWeapons</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/RecipeDef[defName="MakeVWEThrowingKnives"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/RecipeDef[defName="MakeVWEThrowingKnives"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/RecipeDef[defName="MakeVWEThrowingKnives"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Smithing</li>
+                <li>Cruesoe_PrimitiveWeapons</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/RecipeDef[defName="MakeVWEThrowingKnives"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Smithing</li>
+                <li>Cruesoe_PrimitiveWeapons</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/RecipeDef[defName="MakeVWEThrowingKnives"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Smithing</li>
-          <li>Cruesoe_PrimitiveWeapons</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
 </Patch>

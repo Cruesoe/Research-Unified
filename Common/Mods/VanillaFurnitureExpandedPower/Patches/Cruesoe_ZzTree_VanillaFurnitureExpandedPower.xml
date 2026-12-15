@@ -1,115 +1,150 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFE_AdvancedSolarGenerator"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFE_AdvancedSolarGenerator"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaexpanded.vfepower">VFE_AdvancedPowerSources</li>
-          <li>SolarPanels</li>
-          <li>Fabrication</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFE_AdvancedSolarGenerator"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFE_AdvancedSolarGenerator"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFE_AdvancedSolarGenerator"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaexpanded.vfepower">VFE_AdvancedPowerSources</li>
+                <li>SolarPanels</li>
+                <li>Fabrication</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFE_AdvancedSolarGenerator"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaexpanded.vfepower">VFE_AdvancedPowerSources</li>
+                <li>SolarPanels</li>
+                <li>Fabrication</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFE_AdvancedSolarGenerator"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaexpanded.vfepower">VFE_AdvancedPowerSources</li>
-          <li>SolarPanels</li>
-          <li>Fabrication</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFE_AdvancedWatermillGenerator"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFE_AdvancedWatermillGenerator"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaexpanded.vfepower">VFE_AdvancedPowerSources</li>
-          <li>WatermillGenerator</li>
-          <li>Fabrication</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFE_AdvancedWatermillGenerator"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFE_AdvancedWatermillGenerator"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFE_AdvancedWatermillGenerator"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaexpanded.vfepower">VFE_AdvancedPowerSources</li>
+                <li>WatermillGenerator</li>
+                <li>Fabrication</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFE_AdvancedWatermillGenerator"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaexpanded.vfepower">VFE_AdvancedPowerSources</li>
+                <li>WatermillGenerator</li>
+                <li>Fabrication</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFE_AdvancedWatermillGenerator"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaexpanded.vfepower">VFE_AdvancedPowerSources</li>
-          <li>WatermillGenerator</li>
-          <li>Fabrication</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFE_AdvancedWindTurbine"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFE_AdvancedWindTurbine"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaexpanded.vfepower">VFE_AdvancedPowerSources</li>
-          <li>Cruesoe_WindPower</li>
-          <li>Fabrication</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFE_AdvancedWindTurbine"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFE_AdvancedWindTurbine"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFE_AdvancedWindTurbine"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaexpanded.vfepower">VFE_AdvancedPowerSources</li>
+                <li>Cruesoe_WindPower</li>
+                <li>Fabrication</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFE_AdvancedWindTurbine"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaexpanded.vfepower">VFE_AdvancedPowerSources</li>
+                <li>Cruesoe_WindPower</li>
+                <li>Fabrication</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFE_AdvancedWindTurbine"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaexpanded.vfepower">VFE_AdvancedPowerSources</li>
-          <li>Cruesoe_WindPower</li>
-          <li>Fabrication</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFE_PortableChemfuelPoweredGenerator"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VFE_PortableChemfuelPoweredGenerator"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_FueledGenerators</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VFE_PortableChemfuelPoweredGenerator"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VFE_PortableChemfuelPoweredGenerator"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VFE_PortableChemfuelPoweredGenerator"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Cruesoe_FueledGenerators</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VFE_PortableChemfuelPoweredGenerator"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li>Cruesoe_FueledGenerators</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VFE_PortableChemfuelPoweredGenerator"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li>Cruesoe_FueledGenerators</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VPE_AdvancedGeothermalGenerator"]/researchPrerequisites</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>/Defs/ThingDef[defName="VPE_AdvancedGeothermalGenerator"]/researchPrerequisites</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaexpanded.vfepower">VFE_AdvancedPowerSources</li>
-          <li>GeothermalPower</li>
-          <li>Fabrication</li>
-        </researchPrerequisites>
-      </value>
+    <xpath>/Defs/ThingDef[defName="VPE_AdvancedGeothermalGenerator"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="VPE_AdvancedGeothermalGenerator"]/researchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="VPE_AdvancedGeothermalGenerator"]/researchPrerequisites</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaexpanded.vfepower">VFE_AdvancedPowerSources</li>
+                <li>GeothermalPower</li>
+                <li>Fabrication</li>
+              </researchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="VPE_AdvancedGeothermalGenerator"]</xpath>
+            <value>
+              <researchPrerequisites Inherit="False">
+                <li MayRequire="vanillaexpanded.vfepower">VFE_AdvancedPowerSources</li>
+                <li>GeothermalPower</li>
+                <li>Fabrication</li>
+              </researchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
     </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>/Defs/ThingDef[defName="VPE_AdvancedGeothermalGenerator"]</xpath>
-      <value>
-        <researchPrerequisites Inherit="False">
-          <li MayRequire="vanillaexpanded.vfepower">VFE_AdvancedPowerSources</li>
-          <li>GeothermalPower</li>
-          <li>Fabrication</li>
-        </researchPrerequisites>
-      </value>
-    </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="VFE_IndustrialGenerators"]/prerequisites</xpath>
