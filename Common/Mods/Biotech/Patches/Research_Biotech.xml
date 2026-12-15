@@ -91,6 +91,501 @@
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AdvancedLaborMechs"]/researchViewX</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AdvancedLaborMechs"]/researchViewX</xpath>
+      <value>
+        <researchViewX>96.93</researchViewX>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AdvancedLaborMechs"]</xpath>
+      <value>
+        <researchViewX>96.93</researchViewX>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AdvancedLaborMechs"]/researchViewY</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AdvancedLaborMechs"]/researchViewY</xpath>
+      <value>
+        <researchViewY>4.88</researchViewY>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AdvancedLaborMechs"]</xpath>
+      <value>
+        <researchViewY>4.88</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AdvancedLaborMechs"]/tab</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AdvancedLaborMechs"]/tab</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AdvancedLaborMechs"]</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AdvancedMechanitorGear"]/researchViewX</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AdvancedMechanitorGear"]/researchViewX</xpath>
+      <value>
+        <researchViewX>86.93</researchViewX>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AdvancedMechanitorGear"]</xpath>
+      <value>
+        <researchViewX>86.93</researchViewX>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AdvancedMechanitorGear"]/researchViewY</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AdvancedMechanitorGear"]/researchViewY</xpath>
+      <value>
+        <researchViewY>7.32</researchViewY>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AdvancedMechanitorGear"]</xpath>
+      <value>
+        <researchViewY>7.32</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AdvancedMechanitorGear"]/tab</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AdvancedMechanitorGear"]/tab</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AdvancedMechanitorGear"]</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_BasicMechanitorImplants"]/researchViewX</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_BasicMechanitorImplants"]/researchViewX</xpath>
+      <value>
+        <researchViewX>81.21</researchViewX>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_BasicMechanitorImplants"]</xpath>
+      <value>
+        <researchViewX>81.21</researchViewX>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_BasicMechanitorImplants"]/researchViewY</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_BasicMechanitorImplants"]/researchViewY</xpath>
+      <value>
+        <researchViewY>7.32</researchViewY>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_BasicMechanitorImplants"]</xpath>
+      <value>
+        <researchViewY>7.32</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_BasicMechanitorImplants"]/tab</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_BasicMechanitorImplants"]/tab</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_BasicMechanitorImplants"]</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_EliteMechanitorGear"]/researchViewX</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_EliteMechanitorGear"]/researchViewX</xpath>
+      <value>
+        <researchViewX>96.93</researchViewX>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_EliteMechanitorGear"]</xpath>
+      <value>
+        <researchViewX>96.93</researchViewX>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_EliteMechanitorGear"]/researchViewY</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_EliteMechanitorGear"]/researchViewY</xpath>
+      <value>
+        <researchViewY>5.49</researchViewY>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_EliteMechanitorGear"]</xpath>
+      <value>
+        <researchViewY>5.49</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_EliteMechanitorGear"]/tab</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_EliteMechanitorGear"]/tab</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_EliteMechanitorGear"]</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Flamebow"]/researchViewX</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Flamebow"]/researchViewX</xpath>
+      <value>
+        <researchViewX>16.91</researchViewX>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Flamebow"]</xpath>
+      <value>
+        <researchViewX>16.91</researchViewX>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Flamebow"]/researchViewY</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Flamebow"]/researchViewY</xpath>
+      <value>
+        <researchViewY>8.54</researchViewY>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Flamebow"]</xpath>
+      <value>
+        <researchViewY>8.54</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Flamebow"]/tab</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Flamebow"]/tab</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Flamebow"]</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_GasMask"]/researchViewX</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_GasMask"]/researchViewX</xpath>
+      <value>
+        <researchViewX>55.97</researchViewX>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_GasMask"]</xpath>
+      <value>
+        <researchViewX>55.97</researchViewX>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_GasMask"]/researchViewY</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_GasMask"]/researchViewY</xpath>
+      <value>
+        <researchViewY>3.05</researchViewY>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_GasMask"]</xpath>
+      <value>
+        <researchViewY>3.05</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_GasMask"]/tab</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_GasMask"]/tab</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_GasMask"]</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_HeavyCombatMechs"]/researchViewX</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_HeavyCombatMechs"]/researchViewX</xpath>
+      <value>
+        <researchViewX>96.93</researchViewX>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_HeavyCombatMechs"]</xpath>
+      <value>
+        <researchViewX>96.93</researchViewX>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_HeavyCombatMechs"]/researchViewY</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_HeavyCombatMechs"]/researchViewY</xpath>
+      <value>
+        <researchViewY>4.27</researchViewY>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_HeavyCombatMechs"]</xpath>
+      <value>
+        <researchViewY>4.27</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_HeavyCombatMechs"]/tab</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_HeavyCombatMechs"]/tab</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_HeavyCombatMechs"]</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_MechBooster"]/researchViewX</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_MechBooster"]/researchViewX</xpath>
+      <value>
+        <researchViewX>96.93</researchViewX>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_MechBooster"]</xpath>
+      <value>
+        <researchViewX>96.93</researchViewX>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_MechBooster"]/researchViewY</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_MechBooster"]/researchViewY</xpath>
+      <value>
+        <researchViewY>6.1</researchViewY>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_MechBooster"]</xpath>
+      <value>
+        <researchViewY>6.1</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_MechBooster"]/tab</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_MechBooster"]/tab</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_MechBooster"]</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_MechanitorGear"]/researchViewX</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_MechanitorGear"]/researchViewX</xpath>
+      <value>
+        <researchViewX>85.02</researchViewX>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_MechanitorGear"]</xpath>
+      <value>
+        <researchViewX>85.02</researchViewX>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_MechanitorGear"]/researchViewY</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_MechanitorGear"]/researchViewY</xpath>
+      <value>
+        <researchViewY>7.32</researchViewY>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_MechanitorGear"]</xpath>
+      <value>
+        <researchViewY>7.32</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_MechanitorGear"]/tab</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_MechanitorGear"]/tab</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_MechanitorGear"]</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Nursery"]/researchViewX</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Nursery"]/researchViewX</xpath>
+      <value>
+        <researchViewX>32.63</researchViewX>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Nursery"]</xpath>
+      <value>
+        <researchViewX>32.63</researchViewX>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Nursery"]/researchViewY</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Nursery"]/researchViewY</xpath>
+      <value>
+        <researchViewY>0</researchViewY>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Nursery"]</xpath>
+      <value>
+        <researchViewY>0</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Nursery"]/tab</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Nursery"]/tab</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Nursery"]</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_RemoteMechlinkUpgrades"]/researchViewX</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_RemoteMechlinkUpgrades"]/researchViewX</xpath>
+      <value>
+        <researchViewX>96.93</researchViewX>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_RemoteMechlinkUpgrades"]</xpath>
+      <value>
+        <researchViewX>96.93</researchViewX>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_RemoteMechlinkUpgrades"]/researchViewY</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_RemoteMechlinkUpgrades"]/researchViewY</xpath>
+      <value>
+        <researchViewY>6.71</researchViewY>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_RemoteMechlinkUpgrades"]</xpath>
+      <value>
+        <researchViewY>6.71</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_RemoteMechlinkUpgrades"]/tab</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_RemoteMechlinkUpgrades"]/tab</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_RemoteMechlinkUpgrades"]</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ResearchProjectDef[defName="Deathrest"]/researchViewX</xpath>
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Deathrest"]/researchViewX</xpath>

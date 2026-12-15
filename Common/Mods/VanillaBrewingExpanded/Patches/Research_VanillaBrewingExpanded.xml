@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Tobacco"]/researchViewX</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Tobacco"]/researchViewX</xpath>
+      <value>
+        <researchViewX>40.72</researchViewX>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Tobacco"]</xpath>
+      <value>
+        <researchViewX>40.72</researchViewX>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Tobacco"]/researchViewY</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Tobacco"]/researchViewY</xpath>
+      <value>
+        <researchViewY>6.71</researchViewY>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Tobacco"]</xpath>
+      <value>
+        <researchViewY>6.71</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Tobacco"]/tab</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Tobacco"]/tab</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_Tobacco"]</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

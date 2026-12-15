@@ -166,7 +166,8 @@
     <researchViewX>83.83</researchViewX>
     <researchViewY>5.49</researchViewY>
     <prerequisites>
-      <li MayRequire="vanillaexpanded.vwe">VWE_LaserTargetingSystems</li>
+      <li MayRequire="vanillaexpanded.vwe">VWE_HeavyWeapons</li>
+      <li>ChargedShot</li>
     </prerequisites>
     <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
     <requiredResearchFacilities>

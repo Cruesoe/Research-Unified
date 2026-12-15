@@ -360,4 +360,49 @@
       </value>
     </nomatch>
   </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_ChargedRocket"]/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/RecipeDef[defName="MakeAmmo_ChargedRocket"]/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite>Cruesoe_AdvancedChargeWeapons</researchPrerequisite>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/RecipeDef[defName="MakeAmmo_ChargedRocket"]</xpath>
+      <value>
+        <researchPrerequisite>Cruesoe_AdvancedChargeWeapons</researchPrerequisite>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_ChargedRocket_BB"]/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/RecipeDef[defName="MakeAmmo_ChargedRocket_BB"]/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite>Cruesoe_AdvancedChargeWeapons</researchPrerequisite>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/RecipeDef[defName="MakeAmmo_ChargedRocket_BB"]</xpath>
+      <value>
+        <researchPrerequisite>Cruesoe_AdvancedChargeWeapons</researchPrerequisite>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_ChargedRocket_ICP"]/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/RecipeDef[defName="MakeAmmo_ChargedRocket_ICP"]/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite>Cruesoe_AdvancedChargeWeapons</researchPrerequisite>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/RecipeDef[defName="MakeAmmo_ChargedRocket_ICP"]</xpath>
+      <value>
+        <researchPrerequisite>Cruesoe_AdvancedChargeWeapons</researchPrerequisite>
+      </value>
+    </nomatch>
+  </Operation>
 </Patch>
