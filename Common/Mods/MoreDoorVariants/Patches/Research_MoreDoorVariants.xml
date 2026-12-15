@@ -20,13 +20,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="MDV_ProtectiveDoors"]/researchViewY</xpath>
       <value>
-        <researchViewY>7</researchViewY>
+        <researchViewY>2</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="MDV_ProtectiveDoors"]</xpath>
       <value>
-        <researchViewY>7</researchViewY>
+        <researchViewY>2</researchViewY>
       </value>
     </nomatch>
   </Operation>
