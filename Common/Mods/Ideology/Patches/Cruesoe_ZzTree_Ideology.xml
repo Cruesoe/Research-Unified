@@ -83,58 +83,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="AnimalistSlab_Broad"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="AnimalistSlab_Broad"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="AnimalistSlab_Broad"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="AnimalistSlab_Broad"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="AnimalistSlab_Medium"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="AnimalistSlab_Medium"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="AnimalistSlab_Medium"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="AnimalistSlab_Medium"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="Apparel_AuthorityCap"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -548,58 +496,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="RusticRug_Broad"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="RusticRug_Broad"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="RusticRug_Broad"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="RusticRug_Broad"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="RusticRug_Medium"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="RusticRug_Medium"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="RusticRug_Medium"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="RusticRug_Medium"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="SlabBed"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -644,58 +540,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_ClothBeds</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="SpikecoreFloorStar_Broad"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="SpikecoreFloorStar_Broad"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="SpikecoreFloorStar_Broad"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="SpikecoreFloorStar_Broad"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="SpikecoreFloorStar_Medium"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="SpikecoreFloorStar_Medium"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="SpikecoreFloorStar_Medium"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="SpikecoreFloorStar_Medium"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
               </researchPrerequisites>
             </value>
           </nomatch>

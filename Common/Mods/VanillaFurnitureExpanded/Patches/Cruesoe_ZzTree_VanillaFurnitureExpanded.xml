@@ -57,32 +57,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Bed_StoneSlab"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Bed_StoneSlab"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Bed_StoneSlab"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Bed_StoneSlab"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="Bin_Large"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -163,7 +137,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>ComplexFurniture</li>
-                <li>VFET_Furniture</li>
               </researchPrerequisites>
             </value>
           </match>
@@ -172,7 +145,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>ComplexFurniture</li>
-                <li>VFET_Furniture</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -269,7 +241,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_GamingTables</li>
-                <li>VFET_Furniture</li>
               </researchPrerequisites>
             </value>
           </match>
@@ -278,7 +249,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_GamingTables</li>
-                <li>VFET_Furniture</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -367,32 +337,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Seat_Cushion"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Seat_Cushion"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Seat_Cushion"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Seat_Cushion"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="Seat_ModernChair"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -445,60 +389,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Table_1x1c"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Table_1x1c"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Table_1x1c"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Table_1x1c"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Table_Counter"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Table_Counter"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Table_Counter"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>ComplexFurniture</li>
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Table_Counter"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>ComplexFurniture</li>
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="VFE_AnimalSarcophagus"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -517,32 +407,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_Sarcophagus</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFE_Bed_StoneSlabDouble"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="VFE_Bed_StoneSlabDouble"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="VFE_Bed_StoneSlabDouble"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="VFE_Bed_StoneSlabDouble"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -587,7 +451,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_ElectricLights</li>
-                <li>VFET_Furniture</li>
                 <li>Smithing</li>
               </researchPrerequisites>
             </value>
@@ -597,7 +460,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_ElectricLights</li>
-                <li>VFET_Furniture</li>
                 <li>Smithing</li>
               </researchPrerequisites>
             </value>

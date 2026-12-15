@@ -1,32 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="ASF_CellarWood"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="ASF_CellarWood"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="ASF_CellarWood"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="ASF_CellarWood"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="ASF_CoveredClayPot"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -63,7 +37,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_BasicStorage</li>
-                <li>VFET_Agriculture</li>
               </researchPrerequisites>
             </value>
           </match>
@@ -72,59 +45,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_BasicStorage</li>
-                <li>VFET_Agriculture</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="ASF_MeatRack"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="ASF_MeatRack"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="ASF_MeatRack"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="ASF_MeatRack"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="ASF_StoragePit"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="ASF_StoragePit"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="ASF_StoragePit"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="ASF_StoragePit"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -143,7 +63,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_BasicStorage</li>
-                <li>VFET_Construction</li>
               </researchPrerequisites>
             </value>
           </match>
@@ -152,7 +71,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_BasicStorage</li>
-                <li>VFET_Construction</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -187,32 +105,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="ASF_WeaponRack"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="ASF_WeaponRack"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="ASF_WeaponRack"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="ASF_WeaponRack"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="ASF_WovenBasket"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -223,8 +115,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_BasicStorage</li>
-                <li>VFET_Agriculture</li>
-                <li>VFET_Construction</li>
               </researchPrerequisites>
             </value>
           </match>
@@ -233,8 +123,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_BasicStorage</li>
-                <li>VFET_Agriculture</li>
-                <li>VFET_Construction</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -253,8 +141,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_BasicStorage</li>
-                <li>VFET_Agriculture</li>
-                <li>VFET_Construction</li>
               </researchPrerequisites>
             </value>
           </match>
@@ -263,8 +149,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_BasicStorage</li>
-                <li>VFET_Agriculture</li>
-                <li>VFET_Construction</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -283,8 +167,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_BasicStorage</li>
-                <li>VFET_Agriculture</li>
-                <li>VFET_Construction</li>
               </researchPrerequisites>
             </value>
           </match>
@@ -293,8 +175,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_BasicStorage</li>
-                <li>VFET_Agriculture</li>
-                <li>VFET_Construction</li>
               </researchPrerequisites>
             </value>
           </nomatch>

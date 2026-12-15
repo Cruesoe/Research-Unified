@@ -92,7 +92,6 @@
             <xpath>/Defs/ThingDef[defName="RB_ACUnitFloor"]/researchPrerequisites</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
                 <li MayRequire="vanillaexpanded.temperature">VTE_HVAC</li>
               </researchPrerequisites>
             </value>
@@ -101,7 +100,6 @@
             <xpath>/Defs/ThingDef[defName="RB_ACUnitFloor"]</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
                 <li MayRequire="vanillaexpanded.temperature">VTE_HVAC</li>
               </researchPrerequisites>
             </value>
@@ -120,7 +118,6 @@
             <xpath>/Defs/ThingDef[defName="RB_BarriersWall"]/researchPrerequisites</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
                 <li>Smithing</li>
               </researchPrerequisites>
             </value>
@@ -129,7 +126,6 @@
             <xpath>/Defs/ThingDef[defName="RB_BarriersWall"]</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
                 <li>Smithing</li>
               </researchPrerequisites>
             </value>
@@ -233,7 +229,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_Carpentry</li>
-                <li>VFET_Agriculture</li>
               </researchPrerequisites>
             </value>
           </match>
@@ -242,7 +237,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_Carpentry</li>
-                <li>VFET_Agriculture</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -260,7 +254,6 @@
             <xpath>/Defs/ThingDef[defName="RB_FloorLamp"]/researchPrerequisites</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
                 <li>Electricity</li>
               </researchPrerequisites>
             </value>
@@ -269,7 +262,6 @@
             <xpath>/Defs/ThingDef[defName="RB_FloorLamp"]</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
                 <li>Electricity</li>
               </researchPrerequisites>
             </value>
@@ -378,7 +370,6 @@
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_Architecture</li>
                 <li>Cruesoe_Carpentry</li>
-                <li>VFET_Agriculture</li>
               </researchPrerequisites>
             </value>
           </match>
@@ -388,7 +379,6 @@
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_Architecture</li>
                 <li>Cruesoe_Carpentry</li>
-                <li>VFET_Agriculture</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -406,7 +396,6 @@
             <xpath>/Defs/ThingDef[defName="RB_OrnateWall"]/researchPrerequisites</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
                 <li>Cruesoe_FineFurnishings</li>
               </researchPrerequisites>
             </value>
@@ -415,7 +404,6 @@
             <xpath>/Defs/ThingDef[defName="RB_OrnateWall"]</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
                 <li>Cruesoe_FineFurnishings</li>
               </researchPrerequisites>
             </value>
@@ -473,32 +461,6 @@
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_Architecture</li>
                 <li>Smithing</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="RB_RusticWall"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="RB_RusticWall"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="RB_RusticWall"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="RB_RusticWall"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
               </researchPrerequisites>
             </value>
           </nomatch>

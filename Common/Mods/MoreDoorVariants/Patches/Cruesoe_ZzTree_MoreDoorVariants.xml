@@ -12,7 +12,6 @@
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_Carpentry</li>
                 <li>Smithing</li>
-                <li>VFET_Agriculture</li>
               </researchPrerequisites>
             </value>
           </match>
@@ -22,35 +21,6 @@
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_Carpentry</li>
                 <li>Smithing</li>
-                <li>VFET_Agriculture</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="MDV_HayFlap"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="MDV_HayFlap"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="MDV_HayFlap"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
-                <li>VFET_Agriculture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="MDV_HayFlap"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
-                <li>VFET_Agriculture</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -69,7 +39,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_Carpentry</li>
-                <li>VFET_Agriculture</li>
               </researchPrerequisites>
             </value>
           </match>
@@ -78,7 +47,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_Carpentry</li>
-                <li>VFET_Agriculture</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -98,7 +66,6 @@
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_Architecture</li>
                 <li>Cruesoe_Carpentry</li>
-                <li>VFET_Agriculture</li>
               </researchPrerequisites>
             </value>
           </match>
@@ -108,7 +75,6 @@
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_Architecture</li>
                 <li>Cruesoe_Carpentry</li>
-                <li>VFET_Agriculture</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -127,7 +93,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_Architecture</li>
-                <li>VFET_Furniture</li>
               </researchPrerequisites>
             </value>
           </match>
@@ -136,7 +101,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_Architecture</li>
-                <li>VFET_Furniture</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -155,7 +119,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_Architecture</li>
-                <li>VFET_Furniture</li>
               </researchPrerequisites>
             </value>
           </match>
@@ -164,7 +127,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_Architecture</li>
-                <li>VFET_Furniture</li>
               </researchPrerequisites>
             </value>
           </nomatch>

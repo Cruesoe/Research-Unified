@@ -309,50 +309,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="Make_Kibble"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/RecipeDef[defName="Make_Kibble"]/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/RecipeDef[defName="Make_Kibble"]/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite>VFET_AnimalHandling</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/RecipeDef[defName="Make_Kibble"]</xpath>
-            <value>
-              <researchPrerequisite>VFET_AnimalHandling</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="Make_Patchleather"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/RecipeDef[defName="Make_Patchleather"]/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/RecipeDef[defName="Make_Patchleather"]/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/RecipeDef[defName="Make_Patchleather"]</xpath>
-            <value>
-              <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/TerrainDef[defName="AncientBridge"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -368,32 +324,6 @@
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/TerrainDef[defName="AncientBridge"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Carpentry</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/TerrainDef[defName="Bridge"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/TerrainDef[defName="Bridge"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/TerrainDef[defName="Bridge"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Carpentry</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/TerrainDef[defName="Bridge"]</xpath>
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_Carpentry</li>
@@ -427,146 +357,6 @@
                 <li>Cruesoe_Carpentry</li>
                 <li>Stonecutting</li>
                 <li>Smithing</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/TerrainDef[defName="FlagstoneGranite"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/TerrainDef[defName="FlagstoneGranite"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/TerrainDef[defName="FlagstoneGranite"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Carpentry</li>
-                <li>Stonecutting</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/TerrainDef[defName="FlagstoneGranite"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Carpentry</li>
-                <li>Stonecutting</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/TerrainDef[defName="FlagstoneLimestone"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/TerrainDef[defName="FlagstoneLimestone"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/TerrainDef[defName="FlagstoneLimestone"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Carpentry</li>
-                <li>Stonecutting</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/TerrainDef[defName="FlagstoneLimestone"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Carpentry</li>
-                <li>Stonecutting</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/TerrainDef[defName="FlagstoneMarble"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/TerrainDef[defName="FlagstoneMarble"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/TerrainDef[defName="FlagstoneMarble"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Carpentry</li>
-                <li>Stonecutting</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/TerrainDef[defName="FlagstoneMarble"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Carpentry</li>
-                <li>Stonecutting</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/TerrainDef[defName="FlagstoneSandstone"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/TerrainDef[defName="FlagstoneSandstone"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/TerrainDef[defName="FlagstoneSandstone"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Carpentry</li>
-                <li>Stonecutting</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/TerrainDef[defName="FlagstoneSandstone"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Carpentry</li>
-                <li>Stonecutting</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/TerrainDef[defName="FlagstoneSlate"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/TerrainDef[defName="FlagstoneSlate"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/TerrainDef[defName="FlagstoneSlate"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Carpentry</li>
-                <li>Stonecutting</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/TerrainDef[defName="FlagstoneSlate"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Carpentry</li>
-                <li>Stonecutting</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -719,32 +509,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/TerrainDef[defName="StrawMatting"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/TerrainDef[defName="StrawMatting"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/TerrainDef[defName="StrawMatting"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Carpentry</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/TerrainDef[defName="StrawMatting"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Carpentry</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/TerrainDef[defName="TileGranite"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -877,110 +641,6 @@
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_Carpentry</li>
                 <li>Stonecutting</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/TerrainDef[defName="WoodPlankFloor"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/TerrainDef[defName="WoodPlankFloor"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/TerrainDef[defName="WoodPlankFloor"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Carpentry</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/TerrainDef[defName="WoodPlankFloor"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Carpentry</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="AnimalBed"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="AnimalBed"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="AnimalBed"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="AnimalBed"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="AnimalFlap"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="AnimalFlap"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="AnimalFlap"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_AnimalHandling</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="AnimalFlap"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_AnimalHandling</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="AnimalSleepingBox"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="AnimalSleepingBox"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="AnimalSleepingBox"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="AnimalSleepingBox"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_BasicFurniture</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -1220,154 +880,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Apparel_TribalA"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Apparel_TribalA"]/recipeMaker</xpath>
-          <match Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>/Defs/ThingDef[defName="Apparel_TribalA"]/recipeMaker/researchPrerequisite</xpath>
-                <match Class="PatchOperationReplace">
-                  <xpath>/Defs/ThingDef[defName="Apparel_TribalA"]/recipeMaker/researchPrerequisite</xpath>
-                  <value>
-                    <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
-                  </value>
-                </match>
-                <nomatch Class="PatchOperationAdd">
-                  <xpath>/Defs/ThingDef[defName="Apparel_TribalA"]/recipeMaker</xpath>
-                  <value>
-                    <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
-                  </value>
-                </nomatch>
-              </li>
-            </operations>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Apparel_TribalA"]</xpath>
-            <value>
-              <recipeMaker>
-                <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
-              </recipeMaker>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Apparel_TribalHeaddress"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Apparel_TribalHeaddress"]/recipeMaker</xpath>
-          <match Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>/Defs/ThingDef[defName="Apparel_TribalHeaddress"]/recipeMaker/researchPrerequisite</xpath>
-                <match Class="PatchOperationReplace">
-                  <xpath>/Defs/ThingDef[defName="Apparel_TribalHeaddress"]/recipeMaker/researchPrerequisite</xpath>
-                  <value>
-                    <researchPrerequisite>Cruesoe_TribalAccessories</researchPrerequisite>
-                  </value>
-                </match>
-                <nomatch Class="PatchOperationAdd">
-                  <xpath>/Defs/ThingDef[defName="Apparel_TribalHeaddress"]/recipeMaker</xpath>
-                  <value>
-                    <researchPrerequisite>Cruesoe_TribalAccessories</researchPrerequisite>
-                  </value>
-                </nomatch>
-              </li>
-            </operations>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Apparel_TribalHeaddress"]</xpath>
-            <value>
-              <recipeMaker>
-                <researchPrerequisite>Cruesoe_TribalAccessories</researchPrerequisite>
-              </recipeMaker>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Apparel_WarMask"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Apparel_WarMask"]/recipeMaker</xpath>
-          <match Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>/Defs/ThingDef[defName="Apparel_WarMask"]/recipeMaker/researchPrerequisite</xpath>
-                <match Class="PatchOperationReplace">
-                  <xpath>/Defs/ThingDef[defName="Apparel_WarMask"]/recipeMaker/researchPrerequisite</xpath>
-                  <value>
-                    <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
-                  </value>
-                </match>
-                <nomatch Class="PatchOperationAdd">
-                  <xpath>/Defs/ThingDef[defName="Apparel_WarMask"]/recipeMaker</xpath>
-                  <value>
-                    <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
-                  </value>
-                </nomatch>
-              </li>
-            </operations>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Apparel_WarMask"]</xpath>
-            <value>
-              <recipeMaker>
-                <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
-              </recipeMaker>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Apparel_WarVeil"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Apparel_WarVeil"]/recipeMaker</xpath>
-          <match Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>/Defs/ThingDef[defName="Apparel_WarVeil"]/recipeMaker/researchPrerequisite</xpath>
-                <match Class="PatchOperationReplace">
-                  <xpath>/Defs/ThingDef[defName="Apparel_WarVeil"]/recipeMaker/researchPrerequisite</xpath>
-                  <value>
-                    <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
-                  </value>
-                </match>
-                <nomatch Class="PatchOperationAdd">
-                  <xpath>/Defs/ThingDef[defName="Apparel_WarVeil"]/recipeMaker</xpath>
-                  <value>
-                    <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
-                  </value>
-                </nomatch>
-              </li>
-            </operations>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Apparel_WarVeil"]</xpath>
-            <value>
-              <recipeMaker>
-                <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
-              </recipeMaker>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="Armchair"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -1394,32 +906,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Barricade"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Barricade"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Barricade"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Barricade"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="Bed"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -1438,58 +924,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_ClothBeds</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Bedroll"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Bedroll"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Bedroll"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Bedroll"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="BedrollDouble"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="BedrollDouble"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="BedrollDouble"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="BedrollDouble"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_BasicFurniture</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -2139,32 +1573,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Column"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Column"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Column"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Carpentry</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Column"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Carpentry</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="Couch"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -2209,34 +1617,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Door"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Door"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Door"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Carpentry</li>
-                <li>VFET_Agriculture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Door"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Carpentry</li>
-                <li>VFET_Agriculture</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -2291,32 +1671,6 @@
               <researchPrerequisites Inherit="False">
                 <li>ComplexFurniture</li>
                 <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="EggBox"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="EggBox"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="EggBox"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_AnimalHandling</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="EggBox"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_AnimalHandling</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -2437,58 +1791,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Fence"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Fence"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Fence"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_AnimalHandling</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Fence"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_AnimalHandling</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="FenceGate"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="FenceGate"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="FenceGate"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_AnimalHandling</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="FenceGate"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_AnimalHandling</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="Flake"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -2519,60 +1821,6 @@
               <recipeMaker>
                 <researchPrerequisite>Cruesoe_HardDrugs</researchPrerequisite>
               </recipeMaker>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="FueledStove"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="FueledStove"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="FueledStove"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_FueledStove</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="FueledStove"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_FueledStove</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="GameOfUrBoard"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="GameOfUrBoard"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="GameOfUrBoard"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Games</li>
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="GameOfUrBoard"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Games</li>
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
             </value>
           </nomatch>
         </li>
@@ -3002,32 +2250,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="HoopstoneRing"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="HoopstoneRing"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="HoopstoneRing"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Games</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="HoopstoneRing"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Games</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="Joywire"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -3176,43 +2398,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="MeleeWeapon_Knife"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="MeleeWeapon_Knife"]/recipeMaker</xpath>
-          <match Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
-                <xpath>/Defs/ThingDef[defName="MeleeWeapon_Knife"]/recipeMaker/researchPrerequisite</xpath>
-                <match Class="PatchOperationReplace">
-                  <xpath>/Defs/ThingDef[defName="MeleeWeapon_Knife"]/recipeMaker/researchPrerequisite</xpath>
-                  <value>
-                    <researchPrerequisite>Cruesoe_PrimitiveWeapons</researchPrerequisite>
-                  </value>
-                </match>
-                <nomatch Class="PatchOperationAdd">
-                  <xpath>/Defs/ThingDef[defName="MeleeWeapon_Knife"]/recipeMaker</xpath>
-                  <value>
-                    <researchPrerequisite>Cruesoe_PrimitiveWeapons</researchPrerequisite>
-                  </value>
-                </nomatch>
-              </li>
-            </operations>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="MeleeWeapon_Knife"]</xpath>
-            <value>
-              <recipeMaker>
-                <researchPrerequisite>Cruesoe_PrimitiveWeapons</researchPrerequisite>
-              </recipeMaker>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="MeleeWeapon_LongSword"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -3335,7 +2520,6 @@
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_Architecture</li>
                 <li>Cruesoe_Carpentry</li>
-                <li>VFET_Agriculture</li>
               </researchPrerequisites>
             </value>
           </match>
@@ -3345,59 +2529,6 @@
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_Architecture</li>
                 <li>Cruesoe_Carpentry</li>
-                <li>VFET_Agriculture</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="PenMarker"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="PenMarker"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="PenMarker"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_AnimalHandling</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="PenMarker"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_AnimalHandling</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="PlantPot"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="PlantPot"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="PlantPot"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_PlantPots</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="PlantPot"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_PlantPots</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -3424,32 +2555,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_GamingTables</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Sandbags"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Sandbags"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Sandbags"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Sandbags"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -3859,32 +2964,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Stool"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Stool"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Stool"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Stool"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="SunLamp"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -3911,162 +2990,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Table1x2c"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Table1x2c"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Table1x2c"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Table1x2c"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Table2x2c"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Table2x2c"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Table2x2c"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Table2x2c"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Table2x4c"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Table2x4c"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Table2x4c"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Table2x4c"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Table3x3c"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Table3x3c"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Table3x3c"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Table3x3c"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_BasicFurniture</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="TableButcher"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="TableButcher"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="TableButcher"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_ButcherTable</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="TableButcher"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_ButcherTable</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="TableSculpting"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="TableSculpting"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="TableSculpting"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_SculptingBench</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="TableSculpting"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_SculptingBench</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="TrapIED_AntigrainWarhead"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -4085,58 +3008,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_SpacerIEDs</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="TrapSpike"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="TrapSpike"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="TrapSpike"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Weapons</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="TrapSpike"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Weapons</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Wall"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Wall"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Wall"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Carpentry</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Wall"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>Cruesoe_Carpentry</li>
               </researchPrerequisites>
             </value>
           </nomatch>

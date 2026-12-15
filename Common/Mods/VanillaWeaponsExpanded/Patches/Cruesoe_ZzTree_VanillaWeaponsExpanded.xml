@@ -952,43 +952,6 @@
           <match Class="PatchOperationSequence">
             <operations>
               <li Class="PatchOperationConditional">
-                <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Axe"]/recipeMaker/researchPrerequisite</xpath>
-                <match Class="PatchOperationReplace">
-                  <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Axe"]/recipeMaker/researchPrerequisite</xpath>
-                  <value>
-                    <researchPrerequisite>Cruesoe_PrimitiveWeapons</researchPrerequisite>
-                  </value>
-                </match>
-                <nomatch Class="PatchOperationAdd">
-                  <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Axe"]/recipeMaker</xpath>
-                  <value>
-                    <researchPrerequisite>Cruesoe_PrimitiveWeapons</researchPrerequisite>
-                  </value>
-                </nomatch>
-              </li>
-            </operations>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Axe"]</xpath>
-            <value>
-              <recipeMaker>
-                <researchPrerequisite>Cruesoe_PrimitiveWeapons</researchPrerequisite>
-              </recipeMaker>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Axe"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Axe"]/recipeMaker</xpath>
-          <match Class="PatchOperationSequence">
-            <operations>
-              <li Class="PatchOperationConditional">
                 <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Axe"]/recipeMaker/researchPrerequisites</xpath>
                 <match Class="PatchOperationReplace">
                   <xpath>/Defs/ThingDef[defName="VWE_MeleeWeapon_Axe"]/recipeMaker/researchPrerequisites</xpath>

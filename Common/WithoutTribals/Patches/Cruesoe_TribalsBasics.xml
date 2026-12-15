@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Campfire" or defName="TorchLamp"]</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>VFET_Fire</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="TableSculpting"]</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>VFET_Culture</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Fence" or defName="FenceGate" or defName="AnimalFlap" or defName="AnimalSleepingBox" or defName="AnimalBed" or defName="EggBox" or defName="PenMarker"]</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>VFET_AnimalHandling</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Wall" or defName="Door" or defName="Column" or defName="Barricade" or defName="Sandbags" or defName="FueledStove" or defName="TableButcher"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/ThingDef[defName="Wall" or defName="Door" or defName="Column" or defName="Barricade" or defName="Sandbags" or defName="FueledStove" or defName="TableButcher"]/researchPrerequisites</xpath>
+          <value>
+            <li>VFET_Construction</li>
+          </value>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/ThingDef[defName="Wall" or defName="Door" or defName="Column" or defName="Barricade" or defName="Sandbags" or defName="FueledStove" or defName="TableButcher"]</xpath>
+          <value>
+            <researchPrerequisites>
+              <li>VFET_Construction</li>
+            </researchPrerequisites>
+          </value>
+        </li>
+      </operations>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/TerrainDef[defName="Bridge" or defName="WoodPlankFloor" or @Name="FlagstoneBase" or defName="StrawMatting"]</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>VFET_Construction</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Bedroll" or defName="BedrollDouble" or @Name="TableGatherSpotBase" or defName="Stool" or defName="HoopstoneRing" or defName="GameOfUrBoard"]</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>VFET_Furniture</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Apparel_TribalA" or defName="Apparel_WarVeil" or defName="Apparel_WarMask"]/recipeMaker</xpath>
+    <value>
+      <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Apparel_TribalHeaddress"]/recipeMaker/researchPrerequisite</xpath>
+    <value>
+      <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="MeleeWeapon_Knife" or defName="MeleeWeapon_Club"]/recipeMaker</xpath>
+    <value>
+      <researchPrerequisite>VFET_Weapons</researchPrerequisite>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Bow_Short"]/recipeMaker</xpath>
+    <value>
+      <researchPrerequisite>VFET_Bow</researchPrerequisite>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="ButcherSpot" or defName="TrapSpike"]</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>VFET_Hunting</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="PlantPot"]</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>VFET_Agriculture</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Plant_Rice" or defName="Plant_Potato" or defName="Plant_Corn" or defName="Plant_Haygrass" or defName="Plant_Cotton"]/plant</xpath>
+    <value>
+      <sowResearchPrerequisites>
+        <li>VFET_Agriculture</li>
+      </sowResearchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Plant_Strawberry"]/plant/sowResearchPrerequisites</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/ThingDef[defName="Plant_Strawberry"]/plant/sowResearchPrerequisites</xpath>
+          <value>
+            <li>VFET_Agriculture</li>
+          </value>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/ThingDef[defName="Plant_Strawberry"]/plant</xpath>
+          <value>
+            <sowResearchPrerequisites>
+              <li>VFET_Agriculture</li>
+            </sowResearchPrerequisites>
+          </value>
+        </li>
+      </operations>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Plant_Hops" or defName="Plant_Smokeleaf" or defName="Plant_Psychoid" or defName="Plant_Tinctoria"]/plant</xpath>
+    <value>
+      <sowResearchPrerequisites>
+        <li>VFET_Cultivation</li>
+      </sowResearchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Plant_Healroot"]/plant</xpath>
+    <value>
+      <sowResearchPrerequisites>
+        <li>VFET_Medicine</li>
+      </sowResearchPrerequisites>
+    </value>
+  </Operation>
+</Patch>

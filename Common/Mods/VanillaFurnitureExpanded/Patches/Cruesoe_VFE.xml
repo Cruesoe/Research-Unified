@@ -1,18 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <Operation Class="PatchOperationAdd">
-    <xpath>/Defs/ThingDef[defName="Table_1x1c"]</xpath>
-    <value>
-      <researchPrerequisites>
-        <li>Cruesoe_BasicFurniture</li>
-      </researchPrerequisites>
-    </value>
-  </Operation>
   <Operation Class="PatchOperationRemove">
     <xpath>/Defs/ThingDef[@Name="VFE_FirepitBase"]/designationCategory</xpath>
   </Operation>
   <Operation Class="PatchOperationAdd">
-    <xpath>/Defs/ThingDef[defName="Bed_StoneSlab" or defName="VFE_Bed_StoneSlabDouble"]</xpath>
+    <xpath>/Defs/ThingDef[defName="VFE_Bed_StoneSlabDouble"]</xpath>
     <value>
       <researchPrerequisites Inherit="False">
         <li>Stonecutting</li>

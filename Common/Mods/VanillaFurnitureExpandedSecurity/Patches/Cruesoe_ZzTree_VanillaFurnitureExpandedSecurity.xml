@@ -221,7 +221,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_FieldFortifications</li>
-                <li>VFET_Construction</li>
               </researchPrerequisites>
             </value>
           </match>
@@ -230,7 +229,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li MayRequire="vanillaexpanded.vfesecurity">Cruesoe_FieldFortifications</li>
-                <li>VFET_Construction</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -257,32 +255,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_Carpentry</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="VFES_Trench"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="VFES_Trench"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="VFES_Trench"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="VFES_Trench"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
               </researchPrerequisites>
             </value>
           </nomatch>

@@ -23,32 +23,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/TerrainDef[defName="FlagstoneVacstone"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/TerrainDef[defName="FlagstoneVacstone"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/TerrainDef[defName="FlagstoneVacstone"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/TerrainDef[defName="FlagstoneVacstone"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Construction</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="Apparel_PackHunter"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>
@@ -96,7 +70,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_BasicStorage</li>
-                <li>VFET_Furniture</li>
               </researchPrerequisites>
             </value>
           </match>
@@ -105,7 +78,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_BasicStorage</li>
-                <li>VFET_Furniture</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -124,7 +96,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_BasicStorage</li>
-                <li>VFET_Furniture</li>
               </researchPrerequisites>
             </value>
           </match>
@@ -133,7 +104,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>Cruesoe_BasicStorage</li>
-                <li>VFET_Furniture</li>
               </researchPrerequisites>
             </value>
           </nomatch>

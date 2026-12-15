@@ -61,66 +61,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Table_interactive_1x1c"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Table_interactive_1x1c"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Table_interactive_1x1c"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
-                <li MayRequire="vanillaexpanded.vfespacer">SpacerElectronics</li>
-                <li>Fabrication</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Table_interactive_1x1c"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
-                <li MayRequire="vanillaexpanded.vfespacer">SpacerElectronics</li>
-                <li>Fabrication</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="Table_interactive_2x2c"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="Table_interactive_2x2c"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="Table_interactive_2x2c"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
-                <li MayRequire="vanillaexpanded.vfespacer">SpacerElectronics</li>
-                <li>Fabrication</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="Table_interactive_2x2c"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
-                <li MayRequire="vanillaexpanded.vfespacer">SpacerElectronics</li>
-                <li>Fabrication</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="VFES_ModernArmchair"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>

@@ -583,7 +583,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>ComplexFurniture</li>
-                <li>VFET_Furniture</li>
               </researchPrerequisites>
             </value>
           </match>
@@ -592,7 +591,6 @@
             <value>
               <researchPrerequisites Inherit="False">
                 <li>ComplexFurniture</li>
-                <li>VFET_Furniture</li>
               </researchPrerequisites>
             </value>
           </nomatch>
@@ -1130,58 +1128,6 @@
               <recipeMaker>
                 <researchPrerequisite>Cruesoe_BrainWiringImplants</researchPrerequisite>
               </recipeMaker>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="NatureShrine_Large"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="NatureShrine_Large"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="NatureShrine_Large"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="NatureShrine_Large"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/ThingDef[defName="NatureShrine_Small"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/ThingDef[defName="NatureShrine_Small"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/ThingDef[defName="NatureShrine_Small"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/ThingDef[defName="NatureShrine_Small"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Furniture</li>
-              </researchPrerequisites>
             </value>
           </nomatch>
         </li>

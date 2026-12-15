@@ -14013,28 +14013,6 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeVWEThrowingShard"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/RecipeDef[defName="MakeVWEThrowingShard"]/researchPrerequisite</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/RecipeDef[defName="MakeVWEThrowingShard"]/researchPrerequisite</xpath>
-            <value>
-              <researchPrerequisite>VFET_Bow</researchPrerequisite>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/RecipeDef[defName="MakeVWEThrowingShard"]</xpath>
-            <value>
-              <researchPrerequisite>VFET_Bow</researchPrerequisite>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="AmmoBench"]</xpath>
     <match Class="PatchOperationSequence">
       <operations>

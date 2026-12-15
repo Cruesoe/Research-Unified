@@ -1406,7 +1406,6 @@
             <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Plasteel"]/researchPrerequisites</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li>VFET_Bow</li>
                 <li>Smithing</li>
               </researchPrerequisites>
             </value>
@@ -1415,7 +1414,6 @@
             <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Plasteel"]</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li>VFET_Bow</li>
                 <li>Smithing</li>
               </researchPrerequisites>
             </value>
@@ -1434,7 +1432,6 @@
             <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Steel"]/researchPrerequisites</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li>VFET_Bow</li>
                 <li>Smithing</li>
               </researchPrerequisites>
             </value>
@@ -1443,34 +1440,7 @@
             <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Steel"]</xpath>
             <value>
               <researchPrerequisites Inherit="False">
-                <li>VFET_Bow</li>
                 <li>Smithing</li>
-              </researchPrerequisites>
-            </value>
-          </nomatch>
-        </li>
-      </operations>
-    </match>
-  </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Stone"]</xpath>
-    <match Class="PatchOperationSequence">
-      <operations>
-        <li Class="PatchOperationConditional">
-          <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Stone"]/researchPrerequisites</xpath>
-          <match Class="PatchOperationReplace">
-            <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Stone"]/researchPrerequisites</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Bow</li>
-              </researchPrerequisites>
-            </value>
-          </match>
-          <nomatch Class="PatchOperationAdd">
-            <xpath>/Defs/RecipeDef[defName="MakeAmmo_SlingBullet_Stone"]</xpath>
-            <value>
-              <researchPrerequisites Inherit="False">
-                <li>VFET_Bow</li>
               </researchPrerequisites>
             </value>
           </nomatch>

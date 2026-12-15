@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="VAE_Apparel_PeltCoat" or defName="VAE_Apparel_TribalPoncho" or defName="VAE_Apparel_TribalKilt"]/recipeMaker</xpath>
+    <value>
+      <researchPrerequisite>VFET_Tribalwear</researchPrerequisite>
+    </value>
+  </Operation>
+</Patch>
