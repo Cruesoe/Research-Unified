@@ -29,5 +29,15 @@
         <to>Cruesoe_Heraldry</to>
       </li>
     </replacements>
+    <removedWhenUnused>
+      <li>DeepWells</li>
+      <li>GDE_ArmoredDoors</li>
+      <li>GDE_BiggerGarageDoors</li>
+      <li>LongBlades</li>
+      <li>MultiSplitAirCon</li>
+      <li>SEX_AdvancedOptics</li>
+      <li>SEX_Grenades</li>
+      <li>VFEP_WarcasketRemoval</li>
+    </removedWhenUnused>
   </ResearchUnified.ReplacedProjectsDef>
 </Defs>
