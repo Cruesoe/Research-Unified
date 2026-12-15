@@ -5,13 +5,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AutomatedExtraction"]/researchViewX</xpath>
       <value>
-        <researchViewX>69.3</researchViewX>
+        <researchViewX>29</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AutomatedExtraction"]</xpath>
       <value>
-        <researchViewX>69.3</researchViewX>
+        <researchViewX>29</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -20,13 +20,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AutomatedExtraction"]/researchViewY</xpath>
       <value>
-        <researchViewY>1.83</researchViewY>
+        <researchViewY>5.6</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AutomatedExtraction"]</xpath>
       <value>
-        <researchViewY>1.83</researchViewY>
+        <researchViewY>5.6</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -50,13 +50,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AutomatedFoodProduction"]/researchViewX</xpath>
       <value>
-        <researchViewX>69.3</researchViewX>
+        <researchViewX>29</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AutomatedFoodProduction"]</xpath>
       <value>
-        <researchViewX>69.3</researchViewX>
+        <researchViewX>29</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -65,13 +65,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AutomatedFoodProduction"]/researchViewY</xpath>
       <value>
-        <researchViewY>2.44</researchViewY>
+        <researchViewY>6.3</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_AutomatedFoodProduction"]</xpath>
       <value>
-        <researchViewY>2.44</researchViewY>
+        <researchViewY>6.3</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -95,13 +95,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_FactoryManufacturing"]/researchViewX</xpath>
       <value>
-        <researchViewX>69.3</researchViewX>
+        <researchViewX>29</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_FactoryManufacturing"]</xpath>
       <value>
-        <researchViewX>69.3</researchViewX>
+        <researchViewX>29</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -110,13 +110,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_FactoryManufacturing"]/researchViewY</xpath>
       <value>
-        <researchViewY>6.1</researchViewY>
+        <researchViewY>9.1</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_FactoryManufacturing"]</xpath>
       <value>
-        <researchViewY>6.1</researchViewY>
+        <researchViewY>9.1</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -140,13 +140,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_FactoryProcessing"]/researchViewX</xpath>
       <value>
-        <researchViewX>69.3</researchViewX>
+        <researchViewX>29</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_FactoryProcessing"]</xpath>
       <value>
-        <researchViewX>69.3</researchViewX>
+        <researchViewX>29</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -155,13 +155,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_FactoryProcessing"]/researchViewY</xpath>
       <value>
-        <researchViewY>5.49</researchViewY>
+        <researchViewY>8.4</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_FactoryProcessing"]</xpath>
       <value>
-        <researchViewY>5.49</researchViewY>
+        <researchViewY>8.4</researchViewY>
       </value>
     </nomatch>
   </Operation>

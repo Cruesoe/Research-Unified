@@ -5,13 +5,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_MedievalStorage"]/researchViewX</xpath>
       <value>
-        <researchViewX>32.63</researchViewX>
+        <researchViewX>12</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_MedievalStorage"]</xpath>
       <value>
-        <researchViewX>32.63</researchViewX>
+        <researchViewX>12</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -20,13 +20,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_MedievalStorage"]/researchViewY</xpath>
       <value>
-        <researchViewY>0.61</researchViewY>
+        <researchViewY>3.5</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_MedievalStorage"]</xpath>
       <value>
-        <researchViewY>0.61</researchViewY>
+        <researchViewY>3.5</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -89,7 +89,7 @@
       <xpath>/Defs/ThingDef[defName="sbz_WeaponRack"]/researchPrerequisites</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li>Cruesoe_Storage</li>
+          <li>Cruesoe_BasicStorage</li>
         </researchPrerequisites>
       </value>
     </match>
@@ -97,7 +97,7 @@
       <xpath>/Defs/ThingDef[defName="sbz_WeaponRack"]</xpath>
       <value>
         <researchPrerequisites Inherit="False">
-          <li>Cruesoe_Storage</li>
+          <li>Cruesoe_BasicStorage</li>
         </researchPrerequisites>
       </value>
     </nomatch>

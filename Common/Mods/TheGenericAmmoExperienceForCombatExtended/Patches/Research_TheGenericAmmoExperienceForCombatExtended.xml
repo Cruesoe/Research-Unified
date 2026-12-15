@@ -5,13 +5,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Autoloaders"]/researchViewX</xpath>
       <value>
-        <researchViewX>17</researchViewX>
+        <researchViewX>33</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Autoloaders"]</xpath>
       <value>
-        <researchViewX>17</researchViewX>
+        <researchViewX>33</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -20,13 +20,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Autoloaders"]/researchViewY</xpath>
       <value>
-        <researchViewY>5.9</researchViewY>
+        <researchViewY>0.7</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Autoloaders"]</xpath>
       <value>
-        <researchViewY>5.9</researchViewY>
+        <researchViewY>0.7</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -50,13 +50,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Plosives"]/researchViewX</xpath>
       <value>
-        <researchViewX>7</researchViewX>
+        <researchViewX>6</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Plosives"]</xpath>
       <value>
-        <researchViewX>7</researchViewX>
+        <researchViewX>6</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -65,13 +65,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Plosives"]/researchViewY</xpath>
       <value>
-        <researchViewY>6.1</researchViewY>
+        <researchViewY>1.4</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Plosives"]</xpath>
       <value>
-        <researchViewY>6.1</researchViewY>
+        <researchViewY>1.4</researchViewY>
       </value>
     </nomatch>
   </Operation>

@@ -50,13 +50,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Cannons"]/researchViewX</xpath>
       <value>
-        <researchViewX>9.5</researchViewX>
+        <researchViewX>13</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Cannons"]</xpath>
       <value>
-        <researchViewX>9.5</researchViewX>
+        <researchViewX>13</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -65,13 +65,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Cannons"]/researchViewY</xpath>
       <value>
-        <researchViewY>6.1</researchViewY>
+        <researchViewY>4.2</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Cannons"]</xpath>
       <value>
-        <researchViewY>6.1</researchViewY>
+        <researchViewY>4.2</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -95,13 +95,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Flamethrowers"]/researchViewX</xpath>
       <value>
-        <researchViewX>13</researchViewX>
+        <researchViewX>27</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Flamethrowers"]</xpath>
       <value>
-        <researchViewX>13</researchViewX>
+        <researchViewX>27</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -110,13 +110,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Flamethrowers"]/researchViewY</xpath>
       <value>
-        <researchViewY>4.1</researchViewY>
+        <researchViewY>0.7</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Flamethrowers"]</xpath>
       <value>
-        <researchViewY>4.1</researchViewY>
+        <researchViewY>0.7</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -185,13 +185,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_MountedWeapons"]/researchViewX</xpath>
       <value>
-        <researchViewX>15</researchViewX>
+        <researchViewX>31</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_MountedWeapons"]</xpath>
       <value>
-        <researchViewX>15</researchViewX>
+        <researchViewX>31</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -200,13 +200,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_MountedWeapons"]/researchViewY</xpath>
       <value>
-        <researchViewY>4</researchViewY>
+        <researchViewY>0.7</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_MountedWeapons"]</xpath>
       <value>
-        <researchViewY>4</researchViewY>
+        <researchViewY>0.7</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -230,13 +230,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_RiotArmor"]/researchViewX</xpath>
       <value>
-        <researchViewX>13</researchViewX>
+        <researchViewX>27</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_RiotArmor"]</xpath>
       <value>
-        <researchViewX>13</researchViewX>
+        <researchViewX>27</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -245,13 +245,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_RiotArmor"]/researchViewY</xpath>
       <value>
-        <researchViewY>6.2</researchViewY>
+        <researchViewY>0</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_RiotArmor"]</xpath>
       <value>
-        <researchViewY>6.2</researchViewY>
+        <researchViewY>0</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -275,13 +275,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Scatterguns"]/researchViewX</xpath>
       <value>
-        <researchViewX>13</researchViewX>
+        <researchViewX>27</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Scatterguns"]</xpath>
       <value>
-        <researchViewX>13</researchViewX>
+        <researchViewX>27</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -290,13 +290,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Scatterguns"]/researchViewY</xpath>
       <value>
-        <researchViewY>3.7</researchViewY>
+        <researchViewY>4.9</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Scatterguns"]</xpath>
       <value>
-        <researchViewY>3.7</researchViewY>
+        <researchViewY>4.9</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -320,13 +320,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Slugthrowers"]/researchViewX</xpath>
       <value>
-        <researchViewX>13</researchViewX>
+        <researchViewX>27</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Slugthrowers"]</xpath>
       <value>
-        <researchViewX>13</researchViewX>
+        <researchViewX>27</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -335,13 +335,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Slugthrowers"]/researchViewY</xpath>
       <value>
-        <researchViewY>3.3</researchViewY>
+        <researchViewY>4.2</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="SEX_Slugthrowers"]</xpath>
       <value>
-        <researchViewY>3.3</researchViewY>
+        <researchViewY>4.2</researchViewY>
       </value>
     </nomatch>
   </Operation>

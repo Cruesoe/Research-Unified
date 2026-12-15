@@ -11,13 +11,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ResearchProjectDef[defName="AdvancedGravtech"]/researchViewX</xpath>
             <value>
-              <researchViewX>22</researchViewX>
+              <researchViewX>42</researchViewX>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="AdvancedGravtech"]</xpath>
             <value>
-              <researchViewX>22</researchViewX>
+              <researchViewX>42</researchViewX>
             </value>
           </nomatch>
         </li>
@@ -26,13 +26,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ResearchProjectDef[defName="AdvancedGravtech"]/researchViewY</xpath>
             <value>
-              <researchViewY>4.8</researchViewY>
+              <researchViewY>0</researchViewY>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="AdvancedGravtech"]</xpath>
             <value>
-              <researchViewY>4.8</researchViewY>
+              <researchViewY>0</researchViewY>
             </value>
           </nomatch>
         </li>
@@ -65,13 +65,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ResearchProjectDef[defName="BasicGravtech"]/researchViewX</xpath>
             <value>
-              <researchViewX>14</researchViewX>
+              <researchViewX>38</researchViewX>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="BasicGravtech"]</xpath>
             <value>
-              <researchViewX>14</researchViewX>
+              <researchViewX>38</researchViewX>
             </value>
           </nomatch>
         </li>
@@ -80,13 +80,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ResearchProjectDef[defName="BasicGravtech"]/researchViewY</xpath>
             <value>
-              <researchViewY>4.8</researchViewY>
+              <researchViewY>5.6</researchViewY>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="BasicGravtech"]</xpath>
             <value>
-              <researchViewY>4.8</researchViewY>
+              <researchViewY>5.6</researchViewY>
             </value>
           </nomatch>
         </li>
@@ -113,13 +113,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="BeamWeapons"]/researchViewX</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>40</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="BeamWeapons"]</xpath>
       <value>
-        <researchViewX>27</researchViewX>
+        <researchViewX>40</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -128,13 +128,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="BeamWeapons"]/researchViewY</xpath>
       <value>
-        <researchViewY>9.1</researchViewY>
+        <researchViewY>1.4</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="BeamWeapons"]</xpath>
       <value>
-        <researchViewY>9.1</researchViewY>
+        <researchViewY>1.4</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -158,13 +158,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_BeamRepeater"]/researchViewX</xpath>
       <value>
-        <researchViewX>88.83</researchViewX>
+        <researchViewX>42</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_BeamRepeater"]</xpath>
       <value>
-        <researchViewX>88.83</researchViewX>
+        <researchViewX>42</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -173,13 +173,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_BeamRepeater"]/researchViewY</xpath>
       <value>
-        <researchViewY>1.83</researchViewY>
+        <researchViewY>4.2</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_BeamRepeater"]</xpath>
       <value>
-        <researchViewY>1.83</researchViewY>
+        <researchViewY>4.2</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -203,13 +203,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_GravshipImplants"]/researchViewX</xpath>
       <value>
-        <researchViewX>83.12</researchViewX>
+        <researchViewX>40</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_GravshipImplants"]</xpath>
       <value>
-        <researchViewX>83.12</researchViewX>
+        <researchViewX>40</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -218,13 +218,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_GravshipImplants"]/researchViewY</xpath>
       <value>
-        <researchViewY>2.44</researchViewY>
+        <researchViewY>7</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_GravshipImplants"]</xpath>
       <value>
-        <researchViewY>2.44</researchViewY>
+        <researchViewY>7</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -248,13 +248,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_HunterPack"]/researchViewX</xpath>
       <value>
-        <researchViewX>63.59</researchViewX>
+        <researchViewX>28</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_HunterPack"]</xpath>
       <value>
-        <researchViewX>63.59</researchViewX>
+        <researchViewX>28</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -263,13 +263,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_HunterPack"]/researchViewY</xpath>
       <value>
-        <researchViewY>6.1</researchViewY>
+        <researchViewY>1.4</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_HunterPack"]</xpath>
       <value>
-        <researchViewY>6.1</researchViewY>
+        <researchViewY>1.4</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -293,13 +293,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Fishing"]/researchViewX</xpath>
       <value>
-        <researchViewX>5</researchViewX>
+        <researchViewX>6</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Fishing"]</xpath>
       <value>
-        <researchViewX>5</researchViewX>
+        <researchViewX>6</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -308,13 +308,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Fishing"]/researchViewY</xpath>
       <value>
-        <researchViewY>2.8</researchViewY>
+        <researchViewY>5.6</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Fishing"]</xpath>
       <value>
-        <researchViewY>2.8</researchViewY>
+        <researchViewY>5.6</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -338,13 +338,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="HeavyBridges"]/researchViewX</xpath>
       <value>
-        <researchViewX>10</researchViewX>
+        <researchViewX>19</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="HeavyBridges"]</xpath>
       <value>
-        <researchViewX>10</researchViewX>
+        <researchViewX>19</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -353,13 +353,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="HeavyBridges"]/researchViewY</xpath>
       <value>
-        <researchViewY>3.5</researchViewY>
+        <researchViewY>5.6</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="HeavyBridges"]</xpath>
       <value>
-        <researchViewY>3.5</researchViewY>
+        <researchViewY>5.6</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -383,13 +383,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="HunterDrones"]/researchViewX</xpath>
       <value>
-        <researchViewX>18</researchViewX>
+        <researchViewX>25</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="HunterDrones"]</xpath>
       <value>
-        <researchViewX>18</researchViewX>
+        <researchViewX>25</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -398,13 +398,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="HunterDrones"]/researchViewY</xpath>
       <value>
-        <researchViewY>7.7</researchViewY>
+        <researchViewY>4.9</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="HunterDrones"]</xpath>
       <value>
-        <researchViewY>7.7</researchViewY>
+        <researchViewY>4.9</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -434,13 +434,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]/researchViewX</xpath>
             <value>
-              <researchViewX>19</researchViewX>
+              <researchViewX>18</researchViewX>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]</xpath>
             <value>
-              <researchViewX>19</researchViewX>
+              <researchViewX>18</researchViewX>
             </value>
           </nomatch>
         </li>
@@ -449,13 +449,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]/researchViewY</xpath>
             <value>
-              <researchViewY>2.4</researchViewY>
+              <researchViewY>1.4</researchViewY>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="OrbitalTech"]</xpath>
             <value>
-              <researchViewY>2.4</researchViewY>
+              <researchViewY>1.4</researchViewY>
             </value>
           </nomatch>
         </li>
@@ -482,13 +482,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Shuttles"]/researchViewX</xpath>
       <value>
-        <researchViewX>22</researchViewX>
+        <researchViewX>39</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Shuttles"]</xpath>
       <value>
-        <researchViewX>22</researchViewX>
+        <researchViewX>39</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -497,13 +497,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Shuttles"]/researchViewY</xpath>
       <value>
-        <researchViewY>4.2</researchViewY>
+        <researchViewY>2.1</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Shuttles"]</xpath>
       <value>
-        <researchViewY>4.2</researchViewY>
+        <researchViewY>2.1</researchViewY>
       </value>
     </nomatch>
   </Operation>
@@ -533,13 +533,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ResearchProjectDef[defName="StandardGravtech"]/researchViewX</xpath>
             <value>
-              <researchViewX>16</researchViewX>
+              <researchViewX>40</researchViewX>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="StandardGravtech"]</xpath>
             <value>
-              <researchViewX>16</researchViewX>
+              <researchViewX>40</researchViewX>
             </value>
           </nomatch>
         </li>
@@ -548,13 +548,13 @@
           <match Class="PatchOperationReplace">
             <xpath>/Defs/ResearchProjectDef[defName="StandardGravtech"]/researchViewY</xpath>
             <value>
-              <researchViewY>4.8</researchViewY>
+              <researchViewY>0</researchViewY>
             </value>
           </match>
           <nomatch Class="PatchOperationAdd">
             <xpath>/Defs/ResearchProjectDef[defName="StandardGravtech"]</xpath>
             <value>
-              <researchViewY>4.8</researchViewY>
+              <researchViewY>0</researchViewY>
             </value>
           </nomatch>
         </li>

@@ -85,7 +85,7 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>Cruesoe_BasicStorage</defName>
-    <label>Basic storage</label>
+    <label>basic storage</label>
     <description>Build shelves, pallets, racks, baskets and other simple storage.</description>
     <baseCost>400</baseCost>
     <techLevel>Neolithic</techLevel>

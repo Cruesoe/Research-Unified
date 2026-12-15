@@ -5,13 +5,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="CE_PoweredMelee"]/researchViewX</xpath>
       <value>
-        <researchViewX>20</researchViewX>
+        <researchViewX>39</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="CE_PoweredMelee"]</xpath>
       <value>
-        <researchViewX>20</researchViewX>
+        <researchViewX>39</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -20,13 +20,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="CE_PoweredMelee"]/researchViewY</xpath>
       <value>
-        <researchViewY>5.4</researchViewY>
+        <researchViewY>5.6</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="CE_PoweredMelee"]</xpath>
       <value>
-        <researchViewY>5.4</researchViewY>
+        <researchViewY>5.6</researchViewY>
       </value>
     </nomatch>
   </Operation>

@@ -28,18 +28,6 @@
     <researchViewY>4.20</researchViewY>
   </ResearchProjectDef>
   <ResearchProjectDef>
-    <defName>Cruesoe_Storage</defName>
-    <label>storage</label>
-    <description>Build shelves, crates, pallets and weapon racks to keep goods off the ground.</description>
-    <baseCost>300</baseCost>
-    <techLevel>Neolithic</techLevel>
-    <tags>
-      <li>ClassicStart</li>
-    </tags>
-    <researchViewX>1.00</researchViewX>
-    <researchViewY>3.50</researchViewY>
-  </ResearchProjectDef>
-  <ResearchProjectDef>
     <defName>Cruesoe_FineFurnishings</defName>
     <label>fine furnishings</label>
     <description>Build ornate doors, royal beds, thrones, braziers, sarcophagi and display cases.</description>

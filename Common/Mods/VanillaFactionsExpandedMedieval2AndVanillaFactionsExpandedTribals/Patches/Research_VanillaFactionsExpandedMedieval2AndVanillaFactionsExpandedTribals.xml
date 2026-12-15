@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="Glowstool"]/plant</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="Glowstool"]/plant/sowResearchPrerequisites</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="Glowstool"]/plant/sowResearchPrerequisites</xpath>
+            <value>
+              <sowResearchPrerequisites Inherit="False">
+                <li>VFEM2_Alchemy</li>
+                <li>VFET_Agriculture</li>
+              </sowResearchPrerequisites>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="Glowstool"]/plant</xpath>
+            <value>
+              <sowResearchPrerequisites Inherit="False">
+                <li>VFEM2_Alchemy</li>
+                <li>VFET_Agriculture</li>
+              </sowResearchPrerequisites>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="Glowstool"]</xpath>
+      <value>
+        <plant>
+          <sowResearchPrerequisites Inherit="False">
+            <li>VFEM2_Alchemy</li>
+            <li>VFET_Agriculture</li>
+          </sowResearchPrerequisites>
+        </plant>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

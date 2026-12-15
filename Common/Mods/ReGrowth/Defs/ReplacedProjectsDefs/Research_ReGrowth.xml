@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchUnified.ReplacedProjectsDef>
+    <defName>Cruesoe_Emptied_ReGrowth</defName>
+    <label>research projects with nothing left to unlock</label>
+    <replacements>
+      <li>
+        <from>RG_BerryCultivation</from>
+        <to>VFET_Agriculture</to>
+      </li>
+      <li>
+        <from>RG_MushroomCultivation</from>
+        <to>VFET_Agriculture</to>
+      </li>
+    </replacements>
+  </ResearchUnified.ReplacedProjectsDef>
+</Defs>

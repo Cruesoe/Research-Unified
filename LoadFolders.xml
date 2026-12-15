@@ -45,6 +45,7 @@
     <li IfModActive="rabiosus.ExtinguisherDrone">Common/Mods/ExtinguisherDrone</li>
     <li IfModActive="NuanKi.GarageDoorsExpanded">Common/Mods/GarageDoorsExpanded</li>
     <li IfModActive="Ludeon.RimWorld.Ideology">Common/Mods/Ideology</li>
+    <li IfModActiveAll="Ludeon.RimWorld.Ideology,OskarPotocki.VFE.Tribals">Common/Mods/IdeologyAndVanillaFactionsExpandedTribals</li>
     <li IfModActive="Kharshuf.JusticeForFlagstone">Common/Mods/JusticeForFlagstone</li>
     <li IfModActive="sd.leafskirt">Common/Mods/LeafSkirt</li>
     <li IfModActive="Pal5k.LogisticsMechanoid">Common/Mods/LogisticsMechanoid</li>
@@ -75,8 +76,11 @@
     <li IfModActive="OskarPotocki.VFE.Deserters">Common/Mods/VanillaFactionsExpandedDeserters</li>
     <li IfModActive="OskarPotocki.VFE.Empire">Common/Mods/VanillaFactionsExpandedEmpire</li>
     <li IfModActive="OskarPotocki.VFE.Medieval2">Common/Mods/VanillaFactionsExpandedMedieval2</li>
+    <li IfModActiveAll="OskarPotocki.VFE.Medieval2,OskarPotocki.VFE.Tribals">Common/Mods/VanillaFactionsExpandedMedieval2AndVanillaFactionsExpandedTribals</li>
     <li IfModActive="OskarPotocki.VFE.Pirates">Common/Mods/VanillaFactionsExpandedPirates</li>
     <li IfModActive="OskarPotocki.VanillaFactionsExpanded.SettlersModule">Common/Mods/VanillaFactionsExpandedSettlers</li>
+    <li IfModActive="OskarPotocki.VFE.Tribals">Common/Mods/VanillaFactionsExpandedTribals</li>
+    <li IfModActiveAll="OskarPotocki.VFE.Tribals,ReGrowth.BOTR.Core">Common/Mods/VanillaFactionsExpandedTribalsAndReGrowth2</li>
     <li IfModActive="VanillaExpanded.VFECore">Common/Mods/VanillaFurnitureExpanded</li>
     <li IfModActive="VanillaExpanded.VFEArchitect">Common/Mods/VanillaFurnitureExpandedArchitect</li>
     <li IfModActive="VanillaExpanded.VFEArt">Common/Mods/VanillaFurnitureExpandedArt</li>

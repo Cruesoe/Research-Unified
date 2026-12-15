@@ -48,7 +48,7 @@
     <xpath>/Defs/ThingDef[defName="Shelf_WeaponRack"]/researchPrerequisites</xpath>
     <value>
       <researchPrerequisites>
-        <li>Cruesoe_Storage</li>
+        <li>Cruesoe_BasicStorage</li>
       </researchPrerequisites>
     </value>
   </Operation>

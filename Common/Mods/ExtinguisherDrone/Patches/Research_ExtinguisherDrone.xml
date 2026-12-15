@@ -5,13 +5,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_ExtinguisherDrone"]/researchViewX</xpath>
       <value>
-        <researchViewX>63.59</researchViewX>
+        <researchViewX>27</researchViewX>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_ExtinguisherDrone"]</xpath>
       <value>
-        <researchViewX>63.59</researchViewX>
+        <researchViewX>27</researchViewX>
       </value>
     </nomatch>
   </Operation>
@@ -20,13 +20,13 @@
     <match Class="PatchOperationReplace">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_ExtinguisherDrone"]/researchViewY</xpath>
       <value>
-        <researchViewY>4.88</researchViewY>
+        <researchViewY>6.3</researchViewY>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>/Defs/ResearchProjectDef[defName="Cruesoe_ExtinguisherDrone"]</xpath>
       <value>
-        <researchViewY>4.88</researchViewY>
+        <researchViewY>6.3</researchViewY>
       </value>
     </nomatch>
   </Operation>
