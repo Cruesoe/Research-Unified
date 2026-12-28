@@ -26,7 +26,7 @@
     <li IfModActive="Ludeon.RimWorld.Anomaly">Common/Mods/Anomaly</li>
     <li IfModActive="Mortis.ApexMechanoids">Common/Mods/ApexMechanoids</li>
     <li IfModActive="Ludeon.RimWorld.Biotech">Common/Mods/Biotech</li>
-    <li IfModActive="WhoUp.TweakingThey.BalanceRn">Common/Mods/BuffsNNerfsForTheGenericAmmoExperience</li>
+    <li IfModActive="WhoUp.TweakingThey.BalanceRn,Rosaline.BuffsAndNerfs">Common/Mods/BuffsNNerfsForTheGenericAmmoExperience</li>
     <li IfModActive="CETeam.CombatExtended">Common/Mods/CombatExtended</li>
     <li IfModActive="CETeam.CombatExtendedMelee">Common/Mods/CombatExtendedMelee</li>
     <li IfModActive="LoveyDovey.FeralMating.WithFoxgirlWife">Common/Mods/ExoticToysForCombatExtended</li>
@@ -35,7 +35,7 @@
     <li IfModActive="Ludeon.RimWorld.Odyssey">Common/Mods/Odyssey</li>
     <li IfModActive="forti.rimmarket">Common/Mods/RimMarket</li>
     <li IfModActive="Ludeon.RimWorld.Royalty">Common/Mods/Royalty</li>
-    <li IfModActive="Rosalina.Mating.Press">Common/Mods/TheGenericAmmoExperienceForCombatExtended</li>
+    <li IfModActive="Rosalina.Mating.Press,Rosaline.GenericAmmoExperience">Common/Mods/TheGenericAmmoExperienceForCombatExtended</li>
     <li IfModActive="OskarPotocki.VFE.Empire">Common/Mods/VanillaFactionsExpandedEmpire</li>
     <li IfModActive="VanillaExpanded.VFEArchitect">Common/Mods/VanillaFurnitureExpandedArchitect</li>
     <li IfModActive="VanillaExpanded.VHE">Common/Mods/VanillaHairExpanded</li>
