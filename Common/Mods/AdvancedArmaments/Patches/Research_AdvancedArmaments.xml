@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="SEX_GrenadierRifles"]/researchViewX</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="SEX_GrenadierRifles"]/researchViewX</xpath>
+      <value>
+        <researchViewX>18</researchViewX>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="SEX_GrenadierRifles"]</xpath>
+      <value>
+        <researchViewX>18</researchViewX>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="SEX_GrenadierRifles"]/researchViewY</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="SEX_GrenadierRifles"]/researchViewY</xpath>
+      <value>
+        <researchViewY>6.4</researchViewY>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="SEX_GrenadierRifles"]</xpath>
+      <value>
+        <researchViewY>6.4</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="SEX_GrenadierRifles"]/tab</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="SEX_GrenadierRifles"]/tab</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="SEX_GrenadierRifles"]</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="SEX_PoweredWeapons"]/researchViewX</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="SEX_PoweredWeapons"]/researchViewX</xpath>
+      <value>
+        <researchViewX>20</researchViewX>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="SEX_PoweredWeapons"]</xpath>
+      <value>
+        <researchViewX>20</researchViewX>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="SEX_PoweredWeapons"]/researchViewY</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="SEX_PoweredWeapons"]/researchViewY</xpath>
+      <value>
+        <researchViewY>4.5</researchViewY>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="SEX_PoweredWeapons"]</xpath>
+      <value>
+        <researchViewY>4.5</researchViewY>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ResearchProjectDef[defName="SEX_PoweredWeapons"]/tab</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/ResearchProjectDef[defName="SEX_PoweredWeapons"]/tab</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/ResearchProjectDef[defName="SEX_PoweredWeapons"]</xpath>
+      <value>
+        <tab>Main</tab>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

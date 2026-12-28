@@ -30,6 +30,19 @@ foreach ($file in Get-ChildItem (Join-Path $root 'Common') -Recurse -Filter '*.x
     if ([IO.File]::ReadAllText($file.FullName).Contains('ResearchUnified.ResearchLevelExtension')) { $failures.Add("$($file.Name) sets a research level") }
 }
 
+# A file at the same path in two load folders replaces the other
+[xml]$loadFolders = [IO.File]::ReadAllText((Join-Path $root 'LoadFolders.xml'))
+$owner = @{}
+foreach ($li in $loadFolders.SelectNodes('/loadFolders/v1.7/li')) {
+    $folder = Join-Path $root ($li.InnerText.Trim().TrimStart('/'))
+    if (-not (Test-Path $folder)) { continue }
+    foreach ($file in Get-ChildItem $folder -Recurse -File -Include '*.xml' | Where-Object { $_.FullName.Substring($folder.Length) -match '^\\(Defs|Patches)\\' }) {
+        $rel = $file.FullName.Substring($folder.Length).ToLowerInvariant()
+        if ($owner.ContainsKey($rel) -and $owner[$rel] -ne $li.InnerText) { $failures.Add("$rel is in both $($owner[$rel]) and $($li.InnerText)") }
+        $owner[$rel] = $li.InnerText
+    }
+}
+
 # Translation keys use the mod's prefix
 [xml]$keys = [IO.File]::ReadAllText((Join-Path $root 'Languages\English\Keyed\ResearchUnified.xml'))
 foreach ($k in $keys.LanguageData.ChildNodes) { if ($k.NodeType -eq 'Element' -and -not $k.get_Name().StartsWith('ResearchUnified_')) { $failures.Add("Translation key $($k.get_Name()) lacks the ResearchUnified_ prefix") } }

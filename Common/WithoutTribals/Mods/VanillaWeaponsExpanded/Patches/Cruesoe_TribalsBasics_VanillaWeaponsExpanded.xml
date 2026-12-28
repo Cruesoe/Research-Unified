@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="VWE_Throwing_Rocks" or defName="VWE_MeleeWeapon_Axe"]/recipeMaker</xpath>
+    <value>
+      <researchPrerequisite>VFET_Weapons</researchPrerequisite>
+    </value>
+  </Operation>
+</Patch>

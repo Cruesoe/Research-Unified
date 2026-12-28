@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Bed_StoneSlab" or defName="Seat_Cushion"]</xpath>
+    <value>
+      <researchPrerequisites>
+        <li>VFET_Furniture</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+</Patch>

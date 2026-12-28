@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="VWE_MeleeWeapon_HeavyClub" or defName="VWE_MeleeWeapon_LightClub" or defName="VWE_MeleeWeapon_TribalAxe" or defName="VWE_MeleeWeapon_Shiv" or defName="VWE_Sling" or defName="VWE_Throwing_Shards"]/recipeMaker</xpath>
+    <value>
+      <researchPrerequisite>VFET_Weapons</researchPrerequisite>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="VWE_Weapon_FireBomb"]/recipeMaker/researchPrerequisite</xpath>
+    <value>
+      <researchPrerequisite>VFET_Weapons</researchPrerequisite>
+    </value>
+  </Operation>
+</Patch>

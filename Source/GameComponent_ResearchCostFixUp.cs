@@ -1,6 +1,5 @@
 using System;
 using System.Collections.Generic;
-using System.Reflection;
 using RimWorld;
 using Verse;
 
@@ -11,8 +10,6 @@ public class GameComponent_ResearchCostFixUp : GameComponent
 {
     // Progress within this of the old cost counts as finished
     private const float Tolerance = 0.5f;
-
-    private static readonly FieldInfo ProgressField = typeof(ResearchManager).GetField("progress", BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
 
     // Each project's cost at the last save, by defName
     private Dictionary<string, float> savedCosts = new Dictionary<string, float>();
@@ -40,7 +37,7 @@ public class GameComponent_ResearchCostFixUp : GameComponent
 
     public override void LoadedGame()
     {
-        if (!(ProgressField?.GetValue(Find.ResearchManager) is Dictionary<ResearchProjectDef, float> progress))
+        if (!(ResearchProgress.Get() is Dictionary<ResearchProjectDef, float> progress))
         {
             Log.Error("[Research: Unified] Couldn't read research progress; finished research in this save wasn't checked.");
             return;
